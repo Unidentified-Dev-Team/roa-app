@@ -1,0 +1,52 @@
+"use client";
+import Link from "next/link";
+import { useEffect, useState } from "react";
+
+export function NavBar() {
+  const [scrollY, setScrollY] = useState(0);
+
+  const navLinks = [
+    { link: "/", name: "โลกของเรา" },
+    { link: "/", name: "มุมมองต่ออนาคต" },
+    { link: "/", name: "พื้นที่แห่งผลงาน" },
+    { link: "/", name: "ต้องการพัฒนาศักยภาพ?" },
+    { link: "/", name: "รู้จักเรา" },
+  ];
+
+  useEffect(() => {
+    const handleScroll = () => setScrollY(window.scrollY);
+
+    window.addEventListener("scroll", handleScroll);
+    handleScroll(); // initialize on load
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
+
+  const isScrolled = scrollY > 0; // threshold to trigger shrink
+
+  return (
+    <div className="sticky top-0 z-50">
+      {/* upper logos — shrink on scroll */}
+      <div
+        className={`bg-[#E6F2FF] overflow-hidden transition-all duration-500 ease-in-out
+          ${isScrolled ? "max-h-0 opacity-0" : "max-h-20 opacity-100"}
+        `}
+      >
+        <p className="font-semibold text-xl text-center pt-1">
+          บริษัท โรจน์ วัฒนเทวา จำกัด
+        </p>
+        <p className="text-xs text-center pb-1">ROAWATTHANATHEWA CO., LTD</p>
+      </div>
+
+      {/* main nav */}
+      <div className="flex justify-around py-4 bg-white shadow-sm transition-all duration-300">
+        <div className="flex gap-5">
+          {navLinks.map((link) => (
+            <Link href={link.link} className="font-bold" key={link.name}>
+              {link.name}
+            </Link>
+          ))}
+        </div>
+      </div>
+    </div>
+  );
+}
