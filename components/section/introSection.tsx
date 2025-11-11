@@ -3,14 +3,11 @@ import { CSSProperties } from "react";
 
 export function IntroSection() {
   return (
-    <div
-      className="py-46 mx-auto flex flex-col justify-center"
-      style={containerStyles}
-    >
-      <p className="text-center text-3xl font-bold mb-4">
+    <div className="py-56 flex flex-col justify-center" style={containerStyles}>
+      <p className="text-center mx-auto text-4xl font-bold mb-2 bg-linear-to-r from-[#007BFF] via-[#D9D9D9] to-[#007BFF] text-transparent bg-clip-text">
         ต้นทางของแรงบันดาลใจ
       </p>
-      <p className="text-center mb-4 text-white">
+      <p className="text-center mb-4 font-semibold">
         บริษัท โรจน์วัฒนเทวา จำกัด (“บริษัท”) ได้ก่อตั้งในปี 2568
         จวบจนถึงปัจจุบัน ซึ่งก่อตั้งจากเด็กรุ่นใหม่ <br />
         ในยุคที่มีความสามารถด้าน Digital Business and Inonovation

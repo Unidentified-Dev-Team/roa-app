@@ -18,16 +18,16 @@ export function ValueSection() {
     },
   ];
   return (
-    <div className="min-w-full py-32">
+    <div className="min-w-full py-18">
       {/* header with line */}
       <div className="flex justify-center items-center mb-4">
         <div className="w-[60px] border-t-2 border-black/50"></div>
-        <p className="text-center mx-3 text-xl font-bold">คุณค่าแก่สังคม</p>
+        <p className="text-center mx-3 text-3xl font-bold">คุณค่าแก่สังคม</p>
         <div className="w-[60px] border-t-2 border-black/50"></div>
       </div>
 
       {/* descriptions */}
-      <p className="text-center mb-4">
+      <p className="text-center mb-4 text-lg">
         เราใช้ความเชี่ยวชาญด้านเทคโนโลยีและนวัตกรรม
         เพื่อสร้างผลลัพธ์ที่เป็นประโยชน์ต่อผู้คนและสิ่งแวดล้อม
         <br />
@@ -43,8 +43,8 @@ export function ValueSection() {
           <div key={index} className="w-[340] mx-auto">
             <img
               src={item.imageUrl}
-              className="w-[320] h-[400] mb-3 rounded-b-2xl rounded-tr-4xl mx-auto"
-              style={{ objectFit: "cover" }}
+              className="w-[320] h-[400] mb-3 rounded-b-2xl rounded-tr-4xl mx-auto object-cover"
+              // style={{ objectFit: "cover" }}
             />
             <p className="text-center text-xl font-semibold">{item.title}</p>
             <p className="text-center">{item.description}</p>

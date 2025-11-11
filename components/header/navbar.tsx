@@ -38,7 +38,7 @@ export function NavBar() {
       </div>
 
       {/* main nav */}
-      <div className="flex justify-around py-4 bg-white shadow-sm transition-all duration-300">
+      <div className="flex justify-around py-4 bg-white shadow-sm">
         <div className="flex gap-5">
           {navLinks.map((link) => (
             <Link href={link.link} className="font-bold" key={link.name}>
