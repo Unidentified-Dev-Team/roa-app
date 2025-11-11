@@ -1,0 +1,45 @@
+import Link from "next/link";
+import { CSSProperties } from "react";
+
+export function IntroSection() {
+  return (
+    <div className="py-56 flex flex-col justify-center" style={containerStyles}>
+      <p className="text-center mx-auto text-4xl font-bold mb-2 bg-linear-to-r from-[#007BFF] via-[#D9D9D9] to-[#007BFF] text-transparent bg-clip-text">
+        ต้นทางของแรงบันดาลใจ
+      </p>
+      <p className="text-center mb-4 font-semibold">
+        บริษัท โรจน์วัฒนเทวา จำกัด (“บริษัท”) ได้ก่อตั้งในปี 2568
+        จวบจนถึงปัจจุบัน ซึ่งก่อตั้งจากเด็กรุ่นใหม่ <br />
+        ในยุคที่มีความสามารถด้าน Digital Business and Inonovation
+        โดยประสบการณ์ส่งมองสืบทอดจากรุ่น <br /> บรรพบุรุษ
+        ที่มีประสบการณ์ด้านการวางแผนธุรกิจ Business Management
+        <br />
+        นวัตกรรมด้านสื่อโฆษณานวัตกรรมด้านการแพทย์
+        นวัตกรรมด้านหุ่นยนต์นวัตกรรมพัฒนาด้านการเกษตรและสิ่งแวดล้อม
+        <br />
+        บริษัทได้พัฒนาบุคลากรและองค์กรเพื่อส่งมอบบริการและผลิตภัณฑ์ที่มีคุณภาพและประโยชน์อย่างไม่หยุดยั้ง
+        <br />
+        เพื่อตอบสนองต่อความต้องการของผู้บริโภค ผู้ใช้บริการ
+        <br />
+        อีกทั้งยังให้ทันต่อเทคโนโลยีที่เปลี่ยนแปลงไปอย่างรวดเร็ว
+        และยังพร้อมเป็นเพื่อนคู่คิดด้านธุรกิจ
+        <br />
+        เพื่อเพิ่มและเสริมความแข็งแกร่ง
+        รองรับความพร้อมที่จะก้าวไปสู่ยุคที่ต้องใช้ Digital Business and
+        Inonovation
+      </p>
+      <Link
+        href={"/"}
+        className="rounded-tr-3xl rounded-bl-3xl px-4 py-2 text-xl border-3 border-[#9A9A9A] font-medium mx-auto bg-white text-center"
+      >
+        เราสร้างอะไร?
+      </Link>
+    </div>
+  );
+}
+
+const containerStyles: CSSProperties = {
+  backgroundImage: "url('/images/introbackgroundimage.png')",
+  backgroundRepeat: "no-repeat",
+  backgroundSize: "100% 100%",
+};

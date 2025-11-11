@@ -1,15 +1,12 @@
-import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import type { Metadata } from "next";
+import { IBM_Plex_Sans_Thai } from "next/font/google";
+import { NavBar } from "@/components/header/navbar";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
+const ibmPlexSansThai = IBM_Plex_Sans_Thai({
+  variable: "--font-ibm-plex-sans-thai",
+  subsets: ["latin", "thai"],
+  weight: ["400"],
 });
 
 export const metadata: Metadata = {
@@ -23,11 +20,9 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
-        <div></div>
+    <html lang="en" className={`${ibmPlexSansThai.variable} scroll-smooth`}>
+      <body className={`antialiased`}>
+        <NavBar />
         {children}
       </body>
     </html>
