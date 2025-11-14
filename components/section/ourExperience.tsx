@@ -27,7 +27,7 @@ export function OurExperience() {
   ];
 
   return (
-    <div className="min-w-full py-18 mx-auto flex flex-col bg-gradient-to-b from-white via-[#007BFF]/15 to-white">
+    <div className="min-w-full py-18 px-36 mx-auto flex flex-col bg-gradient-to-b from-white via-[#007BFF]/15 to-white">
       {/* headers */}
       <p className="text-center mx-3 text-3xl font-bold">เราเคยทำอะไร?</p>
       <p className="text-center mb-4 text-lg">

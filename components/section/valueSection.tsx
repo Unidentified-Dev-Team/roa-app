@@ -18,7 +18,7 @@ export function ValueSection() {
     },
   ];
   return (
-    <div className="min-w-full py-18">
+    <div className="min-w-full py-18 px-38">
       {/* header with line */}
       <div className="flex justify-center items-center mb-4">
         <div className="w-[60px] border-t-2 border-black/50"></div>
@@ -38,13 +38,12 @@ export function ValueSection() {
       </p>
 
       {/* details */}
-      <div className="flex gap-6 max-w-4xl mx-auto">
+      <div className="flex gap-8 max-w-6xl mx-auto">
         {valueItems.map((item, index: number) => (
-          <div key={index} className="w-[340] mx-auto">
+          <div key={index} className="w-[400]">
             <img
               src={item.imageUrl}
-              className="w-[320] h-[400] mb-3 rounded-b-2xl rounded-tr-4xl mx-auto object-cover"
-              // style={{ objectFit: "cover" }}
+              className="w-[400] h-[510] mb-3 rounded-b-2xl rounded-tr-4xl object-cover"
             />
             <p className="text-center text-xl font-semibold">{item.title}</p>
             <p className="text-center">{item.description}</p>
