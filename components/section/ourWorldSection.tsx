@@ -1,10 +1,10 @@
-"use client";
+import { OurWorldCarousel } from "../carousel/ourWorldCarousel/ourWorldCarousel";
 
 export function OurWorldSection() {
   return (
-    <div className="bg-[#007BFF]/10 py-12">
+    <div className="bg-[#007BFF]/10 py-20">
       {/* content */}
-      <div className="flex bg-white mx-32 border-4 border-[#9A9A9A]">
+      <div className="flex h-100 bg-white mx-20 border-4 border-[#9A9A9A] relative overflow-visible">
         {/* left panel */}
         <div className="w-[30%] relative">
           {/* header text */}
@@ -12,9 +12,15 @@ export function OurWorldSection() {
             <p className="text-white px-26 py-3 text-2xl font-bold">
               โลกของเรา
             </p>
+            <button className="absolute z-10 top-3 right-3 bg-white border border-[#007BFF] p-2 rounded-full cursor-pointer">
+              <img
+                src={"/images/next.png"}
+                className="size-4 translate-x-0.5"
+              />
+            </button>
           </div>
           {/* main text */}
-          <p className="text-center text-lg font-semibold py-26 px-6">
+          <p className="text-center text-lg font-semibold pb-26 pt-36 px-6 h-full">
             เรามุ่งมั่นผสานพลังระหว่าง
             {/* <br /> */}
             “เทคโนโลยี นวัตกรรม และความเชี่ยวชาญ”
@@ -27,28 +33,9 @@ export function OurWorldSection() {
           </p>
         </div>
 
-        {/* images panel */}
-        <div className="w-[70%]"></div>
-      </div>
-
-      {/* images indicator */}
-      <div className="flex justify-center items-center mt-6">
-        {/* to left button*/}
-        <div className="size-8 bg-white rounded-full mr-4 cursor-pointer">
-          <img className="p-1" src={"/images/leftarrow.png"} />
-        </div>
-
-        {/* image indicator */}
-        <div className="flex gap-2">
-          <div className="size-5 bg-[#676767] rounded-full cursor-pointer"></div>
-          <div className="size-5 bg-[#D9D9D9] rounded-full cursor-pointer"></div>
-          <div className="size-5 bg-[#D9D9D9] rounded-full cursor-pointer"></div>
-          <div className="size-5 bg-[#D9D9D9] rounded-full cursor-pointer"></div>
-        </div>
-
-        {/* to right button*/}
-        <div className="size-8 bg-white rounded-full ml-4 cursor-pointer">
-          <img className="p-1" src={"/images/rightarrow.png"} />
+        {/* carouesel panel */}
+        <div className="absolute left-[30%] -top-4 w-[72%] h-[105%]">
+          <OurWorldCarousel />
         </div>
       </div>
     </div>

@@ -1,0 +1,105 @@
+"use client";
+import { useState, useRef } from "react";
+import Carousel from "react-multi-carousel";
+import "react-multi-carousel/lib/styles.css";
+import { OurWorldSectionCard } from "@/components/card/ourWorldSectionCard/ourWorldSectionCard";
+
+const sections = [
+  {
+    title: "Construction",
+    description: "กลุ่มผู้รับเหมาและการก่อสร้าง",
+    imagePath: "/images/construction.png",
+  },
+  {
+    title: "Innovation Check up",
+    description: "กลุ่มด้านเทคโนโลยี นวัตกรรม",
+    imagePath: "/images/innovation.png",
+  },
+  {
+    title: "Consultant",
+    description: "งานด้านที่ปรึกษาด้านธุรกิจ",
+    imagePath: "/images/consultant.png",
+  },
+  {
+    title: "Health and Drink",
+    description: "กลุ่มธุรกิจด้านสุขภาพและเครื่องดื่ม",
+    imagePath: "/images/healthanddrink.png",
+  },
+  {
+    title: "Organizer",
+    description: "กลุ่มธุรกิจด้านการจัดงาน",
+    imagePath: "/images/organizer.png",
+  },
+];
+
+export function OurWorldCarousel() {
+  const [current, setCurrent] = useState(0);
+  const carouselRef = useRef<any>(null);
+
+  return (
+    <div className="h-full relative">
+      {/* Carousel */}
+      <Carousel
+        ref={carouselRef}
+        infinite
+        autoPlay
+        arrows={false} // we use custom arrows
+        containerClass="carousel-container h-full"
+        itemClass="px-0"
+        responsive={{
+          largeDesktop: { breakpoint: { max: 4000, min: 1900 }, items: 4 },
+          midDesktop: { breakpoint: { max: 1440, min: 1024 }, items: 3 },
+          tablet: { breakpoint: { max: 1024, min: 640 }, items: 2 },
+          mobile: { breakpoint: { max: 640, min: 0 }, items: 1 },
+        }}
+        afterChange={(prev, { currentSlide }) =>
+          setCurrent(currentSlide % sections.length)
+        }
+      >
+        {sections.map((item, index) => (
+          <div key={index}>
+            <OurWorldSectionCard
+              title={item.title}
+              description={item.description}
+              isSelected={index === current}
+            >
+              <img
+                src={item.imagePath}
+                className="object-cover w-full h-60 sm:h-72 md:h-80 lg:h-105 rounded-xl"
+              />
+            </OurWorldSectionCard>
+          </div>
+        ))}
+      </Carousel>
+
+      {/* Custom indicator with arrows */}
+      <div className="flex justify-center items-center mt-6 gap-3">
+        {/* Prev button */}
+        <button
+          onClick={() => carouselRef.current?.previous()}
+          className="bg-white p-2 rounded-full shadow cursor-pointer hover:bg-gray-100 shadow-[0_4px_12px_rgba(0,0,0,0.15)]"
+        >
+          <img src="/images/leftarrow.png" className="size-6" />
+        </button>
+
+        {/* Dots */}
+        {sections.map((_, index) => (
+          <div
+            key={index}
+            className={`w-4 h-4 rounded-full mx-1 ${
+              index === current ? "bg-[#676767]" : "bg-[#D9D9D9]"
+            }`}
+          ></div>
+        ))}
+
+        {/* Next button */}
+        <button
+          onClick={() => carouselRef.current?.next()}
+          className="bg-white p-2 rounded-full shadow cursor-pointer hover:bg-gray-100 shadow-[0_4px_12px_rgba(0,0,0,0.15)]"
+        >
+          <img src="/images/rightarrow.png" className="size-6" />
+        </button>
+      </div>
+    </div>
+  );
+}

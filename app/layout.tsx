@@ -2,6 +2,8 @@ import "./globals.css";
 import type { Metadata } from "next";
 import { IBM_Plex_Sans_Thai } from "next/font/google";
 import { NavBar } from "@/components/header/navbar";
+import { CustomersFooter } from "@/components/footer/customersFooter";
+import { InfoFooter } from "@/components/footer/infoFooter";
 
 const ibmPlexSansThai = IBM_Plex_Sans_Thai({
   variable: "--font-ibm-plex-sans-thai",
@@ -24,6 +26,8 @@ export default function RootLayout({
       <body className={`antialiased`}>
         <NavBar />
         {children}
+        <CustomersFooter />
+        <InfoFooter />
       </body>
     </html>
   );

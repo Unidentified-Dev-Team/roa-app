@@ -21,3 +21,25 @@
 body {
   font-family: var(--font-ibm-plex-sans-thai);
 }
+
+@keyframes slide {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee-track {
+  width: max-content;
+  animation: slide 50s linear infinite;
+  padding-left: 4.8rem;
+}
+
+.marquee-track:hover {
+  animation-play-state: paused;
+}
+
+.ourworld-track {
+  width: max-content;
+  animation: slide 10s linear infinite;
+  /* padding-left: 4.8rem; */
+}
