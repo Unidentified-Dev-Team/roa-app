@@ -17,7 +17,7 @@ export default function FutureVisionPage() {
             {/* HERO IMAGE */}
             <section className="relative w-full h-[380px] md:h-[480px]">
                 <Image
-                    src="/images/intothefuture/futurebg.png" /* replace with your own */
+                    src="/images/intothefuture/futurebg.png" 
                     alt="future vision"
                     fill
                     className="object-cover"
@@ -37,13 +37,13 @@ export default function FutureVisionPage() {
                 <p className="mt-4 text-sm text-gray-700 leading-6 max-w-3xl mx-auto">
                     ให้บริการและคุณภาพต่อการเรียนรู้ เพิ่มพูนมูลค่าธุรกิจ สร้างประโยชน์ต่อสังคมทรัพยากรและสิ่งแวดล้อม
                     อย่างคุ้มค่า เพิ่มคุณภาพต่อชีวิต ด้วยประสิทธิภาพด้านเทคโนโลยี เชิงดิจิทัลอย่างสร้างสรรค์
-                    ตั้งแต่การพัฒนานวัตกรรม การประยุกต์ใช้ AI ไปจนถึงการนำเสนอบริการที่ตอบโจทย์ลูกค้า
+                    ตั้งแต่การพัฒนานวัตกรรม การประยุกต์ใช้ AI ไปจนถึงการนำผลิตภัณฑ์และบริการส่งมอบ
                 </p>
 
                 {/* 3 FEATURE CARDS */}
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
                     <FeatureCard
-                        img="/images/intothefuture/future1.png" /* replace with yours */
+                        img="/images/intothefuture/future1.png" 
                         title="เป็นผู้นำด้านการเปลี่ยนแปลง"
                     />
                     <FeatureCard
