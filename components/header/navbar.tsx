@@ -7,7 +7,7 @@ export function NavBar() {
 
   const navLinks = [
     { link: "/", name: "โลกของเรา" },
-    { link: "/futureVision", name: "มุมมองต่ออนาคต" },
+    { link: "/futurevision", name: "มุมมองต่ออนาคต" },
     { link: "/", name: "พื้นที่แห่งผลงาน" },
     { link: "/", name: "ต้องการพัฒนาศักยภาพ?" },
     { link: "/", name: "รู้จักเรา" },
