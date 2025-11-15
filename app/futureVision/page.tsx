@@ -63,13 +63,13 @@ export default function FutureVisionPage() {
             </section>
             <section className="w-full mt-4 bg-white py-10 px-4 text-center">
                 <div className="flex flex-wrap gap-6 justify-center items-center">
-                    <PartnerLogo src="/images/intothefuture/partner/aisfiber.png" />
-                    <PartnerLogo src="/images/intothefuture/partner/suzuki.png" />
-                    <PartnerLogo src="/images/intothefuture/partner/gsb.png" />
-                    <PartnerLogo src="/images/intothefuture/partner/okamoto.png" />
-                    <PartnerLogo src="/images/intothefuture/partner/redcross.png" />
-                    <PartnerLogo src="/images/intothefuture/partner/scb.png" />
-                    <PartnerLogo src="/images/intothefuture/partner/phyathai.jpg" />
+                    <PartnerLogo src="/images/logos/3bbais.jgp" />
+                    <PartnerLogo src="/images/logos/suzukilogo.png" />
+                    <PartnerLogo src="/images/logos/aomsin.jpg" />
+                    <PartnerLogo src="/images/logos/okamoto.png" />
+                    <PartnerLogo src="/images/logos/redcross.jpg" />
+                    <PartnerLogo src="/images/logos/scb.png" />
+                    <PartnerLogo src="/images/logos/payathaihospital.jpg" />
                 </div>
             </section>
 
@@ -96,10 +96,10 @@ export default function FutureVisionPage() {
                         <p className="text-sm text-gray-500">Follow us</p>
                         <div className="flex gap-4 mt-4">
                             <div className="w-10 h-10 relative rounded-full overflow-hidden">
-                                <Image src="/images/intothefuture/line-banner.webp" alt="Line" fill className="object-cover" />
+                                <Image src="/images/line.png" alt="Line" fill className="object-cover" />
                             </div>
                             <div className="w-10 h-10 relative rounded-full overflow-hidden">
-                                <Image src="/images/intothefuture/facebook.jpg" alt="Facebook" fill className="object-cover" />
+                                <Image src="/images/facebook.png" alt="Facebook" fill className="object-cover" />
                             </div>
                         </div>
                     </div>
