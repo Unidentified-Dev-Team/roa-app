@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { OurWorldCarousel } from "../carousel/ourWorldCarousel/ourWorldCarousel";
 
 export function OurWorldSection() {
@@ -9,9 +10,11 @@ export function OurWorldSection() {
         <div className="w-[30%] relative">
           {/* header text */}
           <div className="bg-linear-to-r from-[#007BFF] to-[#9A9A9A] absolute rounded-br-3xl rounded-tl-3xl -top-7 -left-1 border-4 border-[#9A9A9A]">
-            <p className="text-white px-26 py-3 text-2xl font-bold">
-              โลกของเรา
-            </p>
+            <Link href={"ourworld"}>
+              <p className="text-white px-26 py-3 text-2xl font-bold">
+                โลกของเรา
+              </p>
+            </Link>
             <button className="absolute z-10 top-3 right-3 bg-white border border-[#007BFF] p-2 rounded-full cursor-pointer">
               <img
                 src={"/images/next.png"}

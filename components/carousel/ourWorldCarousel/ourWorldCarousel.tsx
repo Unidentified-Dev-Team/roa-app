@@ -4,35 +4,34 @@ import Carousel from "react-multi-carousel";
 import "react-multi-carousel/lib/styles.css";
 import { OurWorldSectionCard } from "@/components/card/ourWorldSectionCard/ourWorldSectionCard";
 
-const sections = [
-  {
-    title: "Construction",
-    description: "กลุ่มผู้รับเหมาและการก่อสร้าง",
-    imagePath: "/images/construction.png",
-  },
-  {
-    title: "Innovation Check up",
-    description: "กลุ่มด้านเทคโนโลยี นวัตกรรม",
-    imagePath: "/images/innovation.png",
-  },
-  {
-    title: "Consultant",
-    description: "งานด้านที่ปรึกษาด้านธุรกิจ",
-    imagePath: "/images/consultant.png",
-  },
-  {
-    title: "Health and Drink",
-    description: "กลุ่มธุรกิจด้านสุขภาพและเครื่องดื่ม",
-    imagePath: "/images/healthanddrink.png",
-  },
-  {
-    title: "Organizer",
-    description: "กลุ่มธุรกิจด้านการจัดงาน",
-    imagePath: "/images/organizer.png",
-  },
-];
-
 export function OurWorldCarousel() {
+  const sections = [
+    {
+      title: "Construction",
+      description: "กลุ่มผู้รับเหมาและการก่อสร้าง",
+      imagePath: "/images/construction.png",
+    },
+    {
+      title: "Innovation Check up",
+      description: "กลุ่มด้านเทคโนโลยี นวัตกรรม",
+      imagePath: "/images/innovation.png",
+    },
+    {
+      title: "Consultant",
+      description: "งานด้านที่ปรึกษาด้านธุรกิจ",
+      imagePath: "/images/consultant.png",
+    },
+    {
+      title: "Health and Drink",
+      description: "กลุ่มธุรกิจด้านสุขภาพและเครื่องดื่ม",
+      imagePath: "/images/healthanddrink.png",
+    },
+    {
+      title: "Organizer",
+      description: "กลุ่มธุรกิจด้านการจัดงาน",
+      imagePath: "/images/organizer.png",
+    },
+  ];
   const [current, setCurrent] = useState(0);
   const carouselRef = useRef<any>(null);
 
@@ -61,7 +60,6 @@ export function OurWorldCarousel() {
             <OurWorldSectionCard
               title={item.title}
               description={item.description}
-              isSelected={index === current}
             >
               <img
                 src={item.imagePath}

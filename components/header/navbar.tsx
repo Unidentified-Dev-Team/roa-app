@@ -6,7 +6,8 @@ export function NavBar() {
   const [scrollY, setScrollY] = useState(0);
 
   const navLinks = [
-    { link: "/", name: "โลกของเรา" },
+    { link: "/", name: "หน้าแรก" },
+    { link: "/ourworld", name: "โลกของเรา" },
     { link: "/futurevision", name: "มุมมองต่ออนาคต" },
     { link: "/", name: "พื้นที่แห่งผลงาน" },
     { link: "/", name: "ต้องการพัฒนาศักยภาพ?" },
