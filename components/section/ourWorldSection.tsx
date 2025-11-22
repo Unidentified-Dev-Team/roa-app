@@ -15,26 +15,11 @@ export function OurWorldSection() {
                 โลกของเรา
               </p>
             </Link>
-            <button
-              className="absolute z-10 top-3 right-3 bg-white border border-[#007BFF] p-2 rounded-full cursor-pointer"
-              aria-label="Go to our world"
-            >
-              <svg
-                className="h-4 w-4 translate-x-0.5"
-                viewBox="0 0 24 24"
-                xmlns="http://www.w3.org/2000/svg"
-                role="img"
-                aria-hidden="true"
-              >
-                <defs>
-                  <linearGradient id="ourworld-next-gradient" x1="0" x2="1">
-                    <stop offset="0%" stopColor="#06b6d4" />
-                    <stop offset="100%" stopColor="#7c3aed" />
-                  </linearGradient>
-                </defs>
-
-                <path d="M8 5l8 7-8 7V5z" fill="url(#ourworld-next-gradient)" />
-              </svg>
+            <button className="absolute z-10 top-3 right-3 bg-white border border-[#007BFF] p-2 rounded-full cursor-pointer">
+              <img
+                src={"/images/next.png"}
+                className="size-4 translate-x-0.5"
+              />
             </button>
           </div>
           {/* main text */}
