@@ -27,7 +27,7 @@ export default function OurWorldPage() {
     },
   ];
   return (
-    <div className=" bg-gradient-to-b from-white via-[#007BFF]/15 to-white">
+    <div className="bg-gradient-to-b from-white via-[#007BFF]/15 to-white">
       {/* header */}
       <div className="flex justify-center items-center mb-4 mt-18">
         <div className="w-[60px] border-t-2 border-black/50"></div>
