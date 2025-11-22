@@ -5,7 +5,6 @@ export function OurWorldSectionCard({
   title,
   description,
   children,
-  isSelected,
 }: OurWorldSectionCardProps) {
   return (
     <div
