@@ -3,6 +3,7 @@ import { useState, useRef } from "react";
 import Carousel from "react-multi-carousel";
 import "react-multi-carousel/lib/styles.css";
 import { OurWorldSectionCard } from "@/components/card/ourWorldSectionCard/ourWorldSectionCard";
+import { useRouter } from "next/navigation";
 
 export function OurWorldCarousel() {
   const sections = [
@@ -10,28 +11,34 @@ export function OurWorldCarousel() {
       title: "Construction",
       description: "กลุ่มผู้รับเหมาและการก่อสร้าง",
       imagePath: "/images/construction.png",
+      path: "/ourworld/construction",
     },
     {
       title: "Innovation Check up",
       description: "กลุ่มด้านเทคโนโลยี นวัตกรรม",
       imagePath: "/images/innovation.png",
+      path: "/ourworld/innovation",
     },
     {
       title: "Consultant",
       description: "งานด้านที่ปรึกษาด้านธุรกิจ",
       imagePath: "/images/consultant.png",
+      path: "/ourworld/consultant",
     },
     {
       title: "Health and Drink",
       description: "กลุ่มธุรกิจด้านสุขภาพและเครื่องดื่ม",
       imagePath: "/images/healthanddrink.png",
+      path: "/ourworld/healthanddrink",
     },
     {
       title: "Organizer",
       description: "กลุ่มธุรกิจด้านการจัดงาน",
       imagePath: "/images/organizer.png",
+      path: "/ourworld/organizer",
     },
   ];
+  const router = useRouter();
   const [current, setCurrent] = useState(0);
   const carouselRef = useRef<any>(null);
 
@@ -56,7 +63,7 @@ export function OurWorldCarousel() {
         }
       >
         {sections.map((item, index) => (
-          <div key={index}>
+          <div key={index} onClick={() => router.push(item.path)}>
             <OurWorldSectionCard
               title={item.title}
               description={item.description}

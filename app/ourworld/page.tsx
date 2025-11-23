@@ -1,29 +1,36 @@
+import Link from "next/link";
+
 export default function OurWorldPage() {
   const sections = [
     {
       title: "Construction",
       description: "กลุ่มผู้รับเหมาและการก่อสร้าง",
       imagePath: "/images/construction.png",
+      path: "/ourworld/construction",
     },
     {
       title: "Innovation Check up",
       description: "กลุ่มด้านเทคโนโลยี นวัตกรรม",
       imagePath: "/images/innovation.png",
+      path: "/ourworld/innovation",
     },
     {
       title: "Consultant",
       description: "งานด้านที่ปรึกษาด้านธุรกิจ",
       imagePath: "/images/consultant.png",
+      path: "/ourworld/consultant",
     },
     {
       title: "Health and Drink",
       description: "กลุ่มธุรกิจด้านสุขภาพและเครื่องดื่ม",
       imagePath: "/images/healthanddrink.png",
+      path: "/ourworld/healthanddrink",
     },
     {
       title: "Organizer",
       description: "กลุ่มธุรกิจด้านการจัดงาน",
       imagePath: "/images/organizer.png",
+      path: "/ourworld/organizer",
     },
   ];
   return (
@@ -43,45 +50,50 @@ export default function OurWorldPage() {
       </p>
 
       {/* image grid */}
-      <div className="grid grid-cols-2 gap-5 px-64 my-10">
-        {sections.map(({ title, description }, index) => (
-          <div
-            className="
-                overflow-hidden 
-                flex-shrink-0 
-                relative 
-                cursor-pointer 
-                group
-                overflow-hidden
-                "
-            key={index}
-          >
-            {
-              <img
-                src={sections[index].imagePath}
-                className="w-full h-full rounded-xl "
-              />
-            }
-            {/* shadow mask */}
+      <div className="flex flex-wrap justify-center gap-5 my-10">
+        {sections.map(({ title, description, path }, index) => (
+          <Link href={path} key={index}>
             <div
-              className={`w-full h-full absolute top-0 left-0 bg-black opacity-20 transition-transform duration-500 ease-in-out group-hover:translate-y-full rounded-xl`}
-            ></div>
+              className={`
+              overflow-hidden 
+              flex-shrink-0 
+              relative 
+              cursor-pointer 
+              group
+              overflow-hidden
+              xl:w-[750px]
+              xl:h-[500px]
+              md:w-[500px]
+              md:h-[350px]
+              `}
+            >
+              {
+                <img
+                  src={sections[index].imagePath}
+                  className="w-full h-full rounded-xl "
+                />
+              }
+              {/* shadow mask */}
+              <div
+                className={`w-full h-full absolute top-0 left-0 bg-black opacity-20 transition-transform duration-500 ease-in-out group-hover:translate-y-full rounded-xl`}
+              ></div>
 
-            <p className="z-10 absolute bottom-6 left-1/2 -translate-x-1/2 text-white text-2xl font-semibold text-center w-full">
-              {title}
-            </p>
+              <p className="z-10 absolute bottom-6 left-1/2 -translate-x-1/2 text-white text-2xl font-semibold text-center w-full">
+                {title}
+              </p>
 
-            <p className="z-10 absolute bottom-1 left-1/2 -translate-x-1/2 text-white text-center w-full">
-              {description}
-            </p>
+              <p className="z-10 absolute bottom-1 left-1/2 -translate-x-1/2 text-white text-center w-full">
+                {description}
+              </p>
 
-            <button className="absolute z-10 top-3 right-3 bg-white border border-[#007BFF] p-2 rounded-full cursor-pointer">
-              <img
-                src={"/images/next.png"}
-                className="size-4 translate-x-0.5"
-              />
-            </button>
-          </div>
+              <button className="absolute z-10 top-3 right-3 bg-white border border-[#007BFF] p-2 rounded-full cursor-pointer">
+                <img
+                  src={"/images/next.png"}
+                  className="size-4 translate-x-0.5"
+                />
+              </button>
+            </div>
+          </Link>
         ))}
       </div>
     </div>
