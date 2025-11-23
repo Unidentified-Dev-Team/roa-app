@@ -39,8 +39,16 @@ export function NavBar() {
       </div>
 
       {/* main nav */}
-      <div className="flex justify-around py-4 bg-white shadow-sm">
-        <div className="flex gap-5">
+      <div className="flex gap-60 justify-around py-2 bg-white shadow-sm">
+        {/* logo */}
+        <div>
+          <p className="font-semibold text-l pt-1">
+            บริษัท โรจน์ วัฒนเทวา จำกัด
+          </p>
+          <p className="text-xs pb-1">ROAWATTHANATHEWA CO., LTD</p>
+        </div>
+        {/* navigations */}
+        <div className="flex gap-5 items-center">
           {navLinks.map((link) => (
             <Link href={link.link} className="font-bold" key={link.name}>
               {link.name}
