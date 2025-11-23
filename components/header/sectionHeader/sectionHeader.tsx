@@ -1,0 +1,26 @@
+import { SectionHeaderProps } from "./interface";
+
+export function SectionHeader({
+  title,
+  description,
+  imageUrl,
+}: SectionHeaderProps) {
+  return (
+    <div className="relative w-full h-80 overflow-hidden">
+      {/* shadow mask */}
+      <div className="absolute inset-0 bg-black/25 z-10"></div>
+
+      {/* Background Image */}
+      <img
+        src={imageUrl}
+        className="w-full min-h-full object-cover translate-y-[-300px]"
+      />
+
+      {/* Text overlay */}
+      <div className="absolute top-30 left-0 w-full p-4 text-white z-20">
+        <p className="text-3xl text-center font-bold">{title}</p>
+        <p className="text-base text-center">{description}</p>
+      </div>
+    </div>
+  );
+}
