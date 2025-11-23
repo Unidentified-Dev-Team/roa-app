@@ -6,7 +6,6 @@ export function NavBar() {
   const [scrollY, setScrollY] = useState(0);
 
   const navLinks = [
-    { link: "/", name: "หน้าแรก" },
     { link: "/ourworld", name: "โลกของเรา" },
     { link: "/futurevision", name: "มุมมองต่ออนาคต" },
     { link: "/", name: "พื้นที่แห่งผลงาน" },
@@ -27,25 +26,34 @@ export function NavBar() {
   return (
     <div className="sticky top-0 z-50">
       {/* upper logos — shrink on scroll */}
-      <div
-        className={`bg-[#E6F2FF] overflow-hidden transition-all duration-500 ease-in-out
+      <Link href={"/"}>
+        <div
+          className={`bg-[#E6F2FF] overflow-hidden transition-all duration-500 ease-in-out
           ${isScrolled ? "max-h-0 opacity-0" : "max-h-20 opacity-100"}
         `}
-      >
-        <p className="font-semibold text-xl text-center pt-1">
-          บริษัท โรจน์ วัฒนเทวา จำกัด
-        </p>
-        <p className="text-xs text-center pb-1">ROAWATTHANATHEWA CO., LTD</p>
-      </div>
-
-      {/* main nav */}
-      <div className="flex gap-60 justify-around py-2 bg-white shadow-sm">
-        {/* logo */}
-        <div>
-          <p className="font-semibold text-l pt-1">
+        >
+          <p className="font-semibold text-xl text-center pt-1">
             บริษัท โรจน์ วัฒนเทวา จำกัด
           </p>
-          <p className="text-xs pb-1">ROAWATTHANATHEWA CO., LTD</p>
+          <p className="text-xs text-center pb-1">ROAWATTHANATHEWA CO., LTD</p>
+        </div>
+      </Link>
+
+      {/* main nav */}
+      <div className="flex gap-60 justify-around h-15 py-2 bg-white shadow-sm">
+        {/* logo */}
+        <div
+          className={`${
+            isScrolled ? "block" : "hidden"
+            // isScrolled ? "max-h-20 opacity-100" : "max-h-0 opacity-0"
+          }`}
+        >
+          <Link href={"/"}>
+            <p className="font-semibold text-l pt-1">
+              บริษัท โรจน์ วัฒนเทวา จำกัด
+            </p>
+            <p className="text-xs pb-1">ROAWATTHANATHEWA CO., LTD</p>
+          </Link>
         </div>
         {/* navigations */}
         <div className="flex gap-5 items-center">
