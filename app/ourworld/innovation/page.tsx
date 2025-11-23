@@ -24,7 +24,7 @@ export default function InnovationPage() {
         </p>
 
         {/* main content */}
-        <div className="flex px-70 2xl:px-110 my-6">
+        <div className="flex px-70 2xl:px-110 my-12">
           <div className="w-1/2">
             <img
               src="/images/works/innovation/14.png"
@@ -52,7 +52,9 @@ export default function InnovationPage() {
         </div>
 
         {/* works */}
-        <p className="text-center font-bold text-2xl">ผลงานจากความมุ่งมั่น</p>
+        <p className="text-center font-bold text-2xl mb-6">
+          ผลงานจากความมุ่งมั่น
+        </p>
         <div className="grid grid-cols-3 w-full">
           <div>
             <img
