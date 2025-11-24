@@ -6,47 +6,48 @@ export default function ConstructionPage() {
     <>
       {/* header */}
       <SectionHeader
-        imageUrl="/images/innovation.png"
-        title="Innovation Check Up"
-        description="กลุ่มด้านเทคโนโลยี นวัตกรรม"
+        imageUrl="/images/construction.png"
+        title="Construction"
+        description="กลุ่มผู้รับเหมาและการก่อสร้าง"
       />
 
       <div className="mt-10">
         <p className="text-center font-bold text-2xl">
-          กลุ่มด้านเทคโนโลยีนวัตกรรม
+          กลุ่มผู้รับเหมาและการก่อสร้าง
         </p>
         <div className="mx-auto my-4 w-160 border"></div>
         <p className="text-center">
-          เราใช้ความเชี่ยวชาญด้านเทคโนโลยีและนวัตกรรมเพื่อสร้างผลลัพธ์ที่เป็นประโยชน์ต่อผู้คนและสิ่งแวดล้อมเป้าหมาย
+            เรามุ่งมั่นพัฒนาโครงการด้วยการวางแผนที่ละเอียดและแม่นยำ
           <br />
-          ของเราไม่เพียงแค่สร้างโครงสร้างที่แข็งแรงแต่ยังสร้าง“คุณค่า”ที่คงอยู่ในสังคมอย่างยั่งยืนเพราะเราเชื่อว่าเทคโนโลยี
+            ควบคู่ไปกับมาตรฐานงานก่อสร้างที่เชื่อถือได้ทุกขั้นตอน เพื่อส่งมอบโครงสร้างที่แข็งแรง ปลอดภัย
           <br />
-          จะมีความหมายก็ต่อเมื่อมันทำให้ชีวิตผู้คนดีขึ้น
+          และตอบสนองความต้องการของชุมชน พร้อมสร้างประโยชน์อย่างยั่งยืนในระยะยาว
         </p>
 
         {/* main content */}
         <div className="flex px-70 2xl:px-110 my-6">
           <div className="w-1/2">
             <img
-              src="/images/works/innovation/14.png"
+              src="/images/works/construction/17.jpg"
               className="mx-auto w-100 h-110  2xl:w-120 2xl:h-130 object-cover rounded-tl-3xl"
             />
             <p className="text-center font-semibold text-xl my-8">
-              นำความรู้ด้านเทคโนโลยีมาสร้างสรรค์
+              มุ่งมั่นพัฒนาโครงการด้วยทีมงานมืออาชีพ
               <br />
-              ให้ตอบโจทย์และเกิดประโยชน์
+              และเพื่อส่งมอบผลงาน
               <br />
-              อย่างแท้จริง
+              ที่มีประสิทธิภาพ
             </p>
           </div>
           <div className="w-1/2">
             <p className="text-center font-semibold text-xl my-8">
-              เราใช้ความเชี่ยวชาญด้านเทคโนโลยี <br />
-              และนวัตกรรมเพื่อสร้างผลลัพธ์ที่ <br />
-              เป็นประโยชน์ต่อผู้คน
+              ผสานความเชี่ยวชาญ <br />
+              ด้านวิศวกรรมและการออกแบบ<br />
+              เพื่อสร้างโครงสร้างที่แม่นยำและตอบโจทย์ <br />
+              ทุกความต้องการ
             </p>
             <img
-              src="/images/works/innovation/15.jpg"
+              src="/images/works/construction/18.png"
               className="mx-auto w-100 h-110 2xl:w-120 2xl:h-130 object-cover rounded-br-3xl"
             />
           </div>
@@ -57,11 +58,11 @@ export default function ConstructionPage() {
         <div className="grid grid-cols-3 w-full">
           <div>
             <img
-              src="/images/works/innovation/3.png"
+              src="/images/works/construction/"
               className="w-full h-120 object-cover"
             />
             <p className="text-center text-xl font-semibold mt-3">
-              หุ่นยนต์เสริฟอาหาร
+              หุ่นยนต์เสริฟอาหาร รอรูปตัวอย่าง
             </p>
             <p className="text-center mb-3">
               Lorem Ipsum is simply dummy text of the printing and typesetting
@@ -70,11 +71,11 @@ export default function ConstructionPage() {
           </div>
           <div className="border-l border-r ">
             <img
-              src="/images/works/innovation/2.png"
+              src="/images/works/construction"
               className="w-full h-120 object-cover"
             />
             <p className="text-center text-xl font-semibold mt-3">
-              หุ่นยนต์เสริฟอาหาร
+              หุ่นยนต์เสริฟอาหาร รอรูปตัวอย่าง
             </p>
             <p className="text-center">
               Lorem Ipsum is simply dummy text of the printing and typesetting
@@ -83,11 +84,11 @@ export default function ConstructionPage() {
           </div>
           <div>
             <img
-              src="/images/works/innovation/1.png"
+              src="/images/works/construction"
               className="w-full h-120 object-cover"
             />
             <p className="text-center text-xl font-semibold mt-3">
-              หุ่นยนต์เสริฟอาหาร
+              หุ่นยนต์เสริฟอาหาร รอรูปตัวอย่าง
             </p>
             <p className="text-center">
               Lorem Ipsum is simply dummy text of the printing and typesetting

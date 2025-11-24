@@ -6,9 +6,9 @@ export default function ConstructionPage() {
     <>
       {/* header */}
       <SectionHeader
-        imageUrl="/images/innovation.png"
-        title="Innovation Check Up"
-        description="กลุ่มด้านเทคโนโลยี นวัตกรรม"
+        imageUrl="/images/organizer.png"
+        title="Organizer"
+        description="ออแกไนซ์/งานเอ็กซิบิชัน/จำหน่ายพื้นที่ร้านค้า"
       />
 
       <div className="mt-10">
@@ -28,15 +28,13 @@ export default function ConstructionPage() {
         <div className="flex px-70 2xl:px-110 my-6">
           <div className="w-1/2">
             <img
-              src="/images/works/innovation/14.png"
+              src="/images/works/organizer/21.png"
               className="mx-auto w-100 h-110  2xl:w-120 2xl:h-130 object-cover rounded-tl-3xl"
             />
             <p className="text-center font-semibold text-xl my-8">
-              นำความรู้ด้านเทคโนโลยีมาสร้างสรรค์
-              <br />
-              ให้ตอบโจทย์และเกิดประโยชน์
-              <br />
-              อย่างแท้จริง
+            เราใช้ความเชี่ยวชาญด้านเทคโนโลยี <br />
+              และนวัตกรรมเพื่อสร้างผลลัพธ์ที่ <br />
+              เป็นประโยชน์ต่อผู้คน
             </p>
           </div>
           <div className="w-1/2">
@@ -46,7 +44,7 @@ export default function ConstructionPage() {
               เป็นประโยชน์ต่อผู้คน
             </p>
             <img
-              src="/images/works/innovation/15.jpg"
+              src="/images/works/organizer/22.png"
               className="mx-auto w-100 h-110 2xl:w-120 2xl:h-130 object-cover rounded-br-3xl"
             />
           </div>
