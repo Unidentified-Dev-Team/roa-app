@@ -9,7 +9,7 @@ export function NavBar() {
     { link: "/ourworld", name: "โลกของเรา" },
     { link: "/futurevision", name: "มุมมองต่ออนาคต" },
     { link: "/workCredits", name: "พื้นที่แห่งผลงาน" },
-    { link: "/", name: "ต้องการพัฒนาศักยภาพ?" },
+    { link: "/improvement", name: "ต้องการพัฒนาศักยภาพ?" },
     { link: "/contact", name: "รู้จักเรา" },
   ];
 

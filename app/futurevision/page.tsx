@@ -5,11 +5,11 @@ export default function FutureVisionPage() {
     <main className="w-full font-sans text-gray-800">
       {/* TITLE HEADER */}
       <section className="w-full text-center py-6 border-b bg-white">
-      <div className="flex justify-center items-center mt-16 mb-4">
-                <div className="w-[60px] border-t-2 border-black/50"></div>
-                <p className="mx-3 text-3xl font-bold">มุมมองต่ออนาคต</p>
-                <div className="w-[60px] border-t-2 border-black/50"></div>
-            </div>
+        <div className="flex justify-center items-center mt-16 mb-4">
+          <div className="w-[60px] border-t-2 border-black/50"></div>
+          <p className="mx-3 text-3xl font-bold">มุมมองต่ออนาคต</p>
+          <div className="w-[60px] border-t-2 border-black/50"></div>
+        </div>
       </section>
 
       {/* HERO IMAGE */}
