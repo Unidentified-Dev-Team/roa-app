@@ -3,11 +3,12 @@ import Link from "next/link";
 export default function OurWorldPage() {
   const sections = [
     {
-      title: "Construction",
-      description: "กลุ่มผู้รับเหมาและการก่อสร้าง",
-      imagePath: "/images/construction.png",
-      path: "/ourworld/construction",
+      title: "Consultant",
+      description: "งานด้านที่ปรึกษาด้านธุรกิจ",
+      imagePath: "/images/consultant.png",
+      path: "/ourworld/consultant",
     },
+
     {
       title: "Innovation Check up",
       description: "กลุ่มด้านเทคโนโลยี นวัตกรรม",
@@ -15,10 +16,10 @@ export default function OurWorldPage() {
       path: "/ourworld/innovation",
     },
     {
-      title: "Consultant",
-      description: "งานด้านที่ปรึกษาด้านธุรกิจ",
-      imagePath: "/images/consultant.png",
-      path: "/ourworld/consultant",
+      title: "Construction",
+      description: "กลุ่มผู้รับเหมาและการก่อสร้าง",
+      imagePath: "/images/construction.png",
+      path: "/ourworld/construction",
     },
     {
       title: "Health and Drink",
