@@ -28,7 +28,7 @@ export default function ConstructionPage() {
         <div className="flex px-70 2xl:px-110 my-6">
           <div className="w-1/2">
             <img
-              src="/images/works/works/healthdrink/"
+              src="/images/works/healthdrink/purecacao.png"
               className="mx-auto w-100 h-110  2xl:w-120 2xl:h-130 object-cover rounded-tl-3xl"
             />
             <p className="text-center font-semibold text-xl my-8">
@@ -51,7 +51,7 @@ export default function ConstructionPage() {
               ในทุกวันของผู้บริโภค
             </p>
             <img
-              src="/images/works/healthdrink/"
+              src="/images/works/healthdrink/purepremiumchocolate.png"
               className="mx-auto w-100 h-110 2xl:w-120 2xl:h-130 object-cover rounded-br-3xl"
             />
           </div>
@@ -62,37 +62,35 @@ export default function ConstructionPage() {
         <div className="grid grid-cols-3 w-full">
           <div>
             <img
-              src="/images/works/healthdrink/"
+              src="/images/works/healthdrink/drink1.jpg"
               className="w-full h-120 object-cover"
             />
             <p className="text-center text-xl font-semibold mt-3">
-              หุ่นยนต์เสริฟอาหาร รอรูปตัวอย่าง
+              บูธขายโกโก้และชาเปลือกโกโก้
             </p>
             <p className="text-center mb-3">
-              Lorem Ipsum is simply dummy text of the printing and typesetting
-              industry.
+              เราออกบูธตามงานต่างๆเพื่อเสิร์ฟความสดใหม่ของโกโก้
             </p>
           </div>
           <div className="border-l border-r ">
             <img
-              src="/images/works/healthdrink"
+              src="/images/works/healthdrink/drink2.jpg"
               className="w-full h-120 object-cover"
             />
             <p className="text-center text-xl font-semibold mt-3">
-              หุ่นยนต์เสริฟอาหาร รอรูปตัวอย่าง
+              ผลิตภัณฑ์โกโก้แท้ 100 %
             </p>
             <p className="text-center">
-              Lorem Ipsum is simply dummy text of the printing and typesetting
-              industry.
+              โกโก้และชาเปลือกโกโก้ของเราเป็นแบบเพียว ไม่มีผสมน้ำตาล เหบาะกับคนรักสุขภาพ
             </p>
           </div>
           <div>
             <img
-              src="/images/works/innovation/1.png"
+              src="/images/works/healthdrink/drink3.jpg"
               className="w-full h-120 object-cover"
             />
             <p className="text-center text-xl font-semibold mt-3">
-              อุปกรณ์ทางการแพทย์
+              ได้รับความสนใจจากลูกค้า
             </p>
             <p className="text-center">
               Lorem Ipsum is simply dummy text of the printing and typesetting

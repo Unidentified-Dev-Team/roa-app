@@ -17,11 +17,9 @@ export default function ConstructionPage() {
         </p>
         <div className="mx-auto my-4 w-160 border"></div>
         <p className="text-center">
-          เราใช้ความเชี่ยวชาญด้านเทคโนโลยีและนวัตกรรมเพื่อสร้างผลลัพธ์ที่เป็นประโยชน์ต่อผู้คนและสิ่งแวดล้อมเป้าหมาย
+          เรานำความเชี่ยวชาญด้านพื้นที่จัดแสดงและนวัตกรรมงานเอ็กซิบิชั่นมาสร้างประสบการณ์ที่เป็นประโยชน์ต่อผู้ประกอบการและ
           <br />
-          ของเราไม่เพียงแค่สร้างโครงสร้างที่แข็งแรงแต่ยังสร้าง“คุณค่า”ที่คงอยู่ในสังคมอย่างยั่งยืนเพราะเราเชื่อว่าเทคโนโลยี
-          <br />
-          จะมีความหมายก็ต่อเมื่อมันทำให้ชีวิตผู้คนดีขึ้น
+          ผู้เข้าชม เพราะพื้นที่จะแข็งแรงและมีคุณค่าจริง ก็ต่อเมื่อช่วยยกระดับโอกาสทางธุรกิจและประสบการณ์ของผู้คน
         </p>
 
         {/* main content */}
@@ -32,16 +30,18 @@ export default function ConstructionPage() {
               className="mx-auto w-100 h-110  2xl:w-120 2xl:h-130 object-cover rounded-tl-3xl"
             />
             <p className="text-center font-semibold text-xl my-8">
-            เราใช้ความเชี่ยวชาญด้านเทคโนโลยี <br />
-              และนวัตกรรมเพื่อสร้างผลลัพธ์ที่ <br />
-              เป็นประโยชน์ต่อผู้คน
+            ออกแบบพื้นที่ขายและโซนจัดแสดง<br />
+              ตอบโจทย์ทั้งฟังก์ชันและคุณค่า <br />
+              เพื่อสร้างผลลัพธ์ที่ชัดเจน
             </p>
           </div>
           <div className="w-1/2">
             <p className="text-center font-semibold text-xl my-8">
-              เราใช้ความเชี่ยวชาญด้านเทคโนโลยี <br />
-              และนวัตกรรมเพื่อสร้างผลลัพธ์ที่ <br />
-              เป็นประโยชน์ต่อผู้คน
+              เรานำความเชี่ยวชาญด้านพื้นที่จัดแสดง <br />
+              และนวัตกรรมงานเอ็กซิบิชัน <br />
+              มาช่วยสร้างประสบการณ์ <br />
+              ที่เป็นประโยชน์ต่อ<br />
+              ผู้ประกอบการและผู้เข้าชม<br />
             </p>
             <img
               src="/images/works/organizer/22.png"
@@ -55,7 +55,7 @@ export default function ConstructionPage() {
         <div className="grid grid-cols-3 w-full">
           <div>
             <img
-              src="/images/works/innovation/3.png"
+              src="/images/works/organizer/ex1.jpg"
               className="w-full h-120 object-cover"
             />
             <p className="text-center text-xl font-semibold mt-3">
@@ -68,7 +68,7 @@ export default function ConstructionPage() {
           </div>
           <div className="border-l border-r ">
             <img
-              src="/images/works/innovation/2.png"
+              src="/images/works/organizer/ex2.jpg"
               className="w-full h-120 object-cover"
             />
             <p className="text-center text-xl font-semibold mt-3">
@@ -81,7 +81,7 @@ export default function ConstructionPage() {
           </div>
           <div>
             <img
-              src="/images/works/innovation/1.png"
+              src="/images/works/organizer/ex3.jpg"
               className="w-full h-120 object-cover"
             />
             <p className="text-center text-xl font-semibold mt-3">

@@ -54,7 +54,7 @@ export default function ConstructionPage() {
         </div>
 
         {/* works */}
-        <p className="text-center font-bold text-2xl">ผลงานจากความมุ่งมั่น</p>
+        {/* <p className="text-center font-bold text-2xl">ผลงานจากความมุ่งมั่น</p>
         <div className="grid grid-cols-3 w-full">
           <div>
             <img
@@ -95,7 +95,7 @@ export default function ConstructionPage() {
               industry.
             </p>
           </div>
-        </div>
+        </div> */}
       </div>
     </>
   );
