@@ -28,7 +28,7 @@ export default function ConstructionPage() {
         <div className="flex px-70 2xl:px-110 my-6">
           <div className="w-1/2">
             <img
-              src="/images/works/healthdrink/purecacao.png"
+              src="/images/works/healthdrink/23.png"
               className="mx-auto w-100 h-110  2xl:w-120 2xl:h-130 object-cover rounded-tl-3xl"
             />
             <p className="text-center font-semibold text-xl my-8">
@@ -51,7 +51,7 @@ export default function ConstructionPage() {
               ในทุกวันของผู้บริโภค
             </p>
             <img
-              src="/images/works/healthdrink/purepremiumchocolate.png"
+              src="/images/works/healthdrink/24.png"
               className="mx-auto w-100 h-110 2xl:w-120 2xl:h-130 object-cover rounded-br-3xl"
             />
           </div>

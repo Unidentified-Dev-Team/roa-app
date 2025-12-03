@@ -59,11 +59,10 @@ export default function ConstructionPage() {
               className="w-full h-120 object-cover"
             />
             <p className="text-center text-xl font-semibold mt-3">
-              หุ่นยนต์เสริฟอาหาร
+              ใส่ใจในทุกงาน
             </p>
             <p className="text-center mb-3">
-              Lorem Ipsum is simply dummy text of the printing and typesetting
-              industry.
+              เราทุ่มเทและใส่ใจในทุกๆงานอีกทั้งเก็บทุกรายละเอียดให้ออกมาดีที่สุด
             </p>
           </div>
           <div className="border-l border-r ">
@@ -72,11 +71,10 @@ export default function ConstructionPage() {
               className="w-full h-120 object-cover"
             />
             <p className="text-center text-xl font-semibold mt-3">
-              หุ่นยนต์เสริฟอาหาร
+              พร้อมออกแบบและแนะนำ
             </p>
             <p className="text-center">
-              Lorem Ipsum is simply dummy text of the printing and typesetting
-              industry.
+              แนะนำและช่วยในการออกแบบตลอดการร่วมงานกับเรา
             </p>
           </div>
           <div>
@@ -85,11 +83,10 @@ export default function ConstructionPage() {
               className="w-full h-120 object-cover"
             />
             <p className="text-center text-xl font-semibold mt-3">
-              หุ่นยนต์เสริฟอาหาร
+              รองรับทุกงาน exhibition
             </p>
             <p className="text-center">
-              Lorem Ipsum is simply dummy text of the printing and typesetting
-              industry.
+              พร้อมรับงานทุกประเภทตั้งแต่พื้นที่จำหน่ายร้านค้าจนถึงเอ็กซิบิชัน
             </p>
           </div>
         </div>

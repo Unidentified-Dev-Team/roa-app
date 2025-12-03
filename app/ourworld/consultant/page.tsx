@@ -62,10 +62,10 @@ export default function ConstructionPage() {
               className="w-full h-120 object-cover"
             />
             <p className="text-center text-xl font-semibold mt-3">
-              text
+              ลูกค้าแบบกลุ่ม
             </p>
             <p className="text-center mb-3">
-              text
+              พัฒนากันไปแบบเป็นกลุ่มที่ต้องทิ้งใครไว้ข้างหลัง
             </p>
           </div>
           <div className="border-l border-r ">
@@ -74,10 +74,10 @@ export default function ConstructionPage() {
               className="w-full h-120 object-cover"
             />
             <p className="text-center text-xl font-semibold mt-3">
-              text
+              หรือจะแบบตัวต่อตัว
             </p>
             <p className="text-center">
-              text
+              ลงลึกแบบละเอียดและมีความเป็นส่วนตัว
             </p>
           </div>
           <div>
@@ -86,10 +86,10 @@ export default function ConstructionPage() {
               className="w-full h-120 object-cover"
             />
             <p className="text-center text-xl font-semibold mt-3">
-              text
+              เหมาแบบบริษัทก็ยังได้
             </p>
             <p className="text-center">
-              text
+              ยิ่งซื้อเยอะยิ่งคุ้มค่า
             </p>
           </div>
         </div>
