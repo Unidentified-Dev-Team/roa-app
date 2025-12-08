@@ -3,25 +3,26 @@ import Link from "next/link";
 export function OurExperience() {
   const imageDatas = [
     {
-      path: "/images/contributions/exp1.jpg",
+      path: "/images/works/innovation/2.png",
       option: "rounded-tl-4xl",
     },
     {
-      path: "/images/contributions/exp2.jpg",
+      path: "/images/works/workCredits/consultant/consultant5.jpg",
     },
     {
-      path: "/images/contributions/exp3.jpg",
+      path: "/images/works/workCredits/healthdrink/healthdrink28.jpg",
       option: "rounded-tr-4xl",
     },
     {
-      path: "/images/contributions/exp4.jpg",
+      path: "/images/works/workCredits/exhibition/exhibition8.jpg",
       option: "rounded-bl-4xl",
     },
     {
-      path: "/images/contributions/exp5.jpg",
+      path: "/images/works/innovation/3.jpg",
+      option: "object-[65%_0%]",
     },
     {
-      path: "/images/contributions/exp6.jpg",
+      path: "/images/works/workCredits/healthdrink/healthdrink27.jpg",
       option: "rounded-br-4xl",
     },
   ];

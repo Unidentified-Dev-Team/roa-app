@@ -106,7 +106,7 @@ export default function ConstructionPage() {
         </div>
         <div className="flex justify-center my-10">
           <Link
-            href={"/ourworld"}
+            href={"/workcredits?sec=health"}
             className="rounded-tr-3xl rounded-bl-3xl px-4 py-2 text-xl border-1 border-[#007BFF] font-medium bg-white text-center"
           >
             ชมพื้นที่แห่งผลงาน

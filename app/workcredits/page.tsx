@@ -1,7 +1,8 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Image from "next/image";
+import { useSearchParams } from "next/navigation";
 
 type Photo = {
   id: number;
@@ -527,17 +528,28 @@ const PHOTO_DATA: Record<string, Photo[]> = {
       alt: "Exhibition 32",
     },
   ],
+  construction: [],
 };
 
 export default function WorkCreditsPage() {
   const [active, setActive] = useState<Photo | null>(null);
+  const [category, setCategory] = useState<string>("");
+  const [photoData, setPhotoData] = useState<Photo[]>();
 
-  // ⭐ 2) SELECTED CATEGORY
-  const [category, setCategory] =
-    useState<keyof typeof PHOTO_DATA>("innovation");
+  const searchParams = useSearchParams();
 
-  // ⭐ 3) PHOTOS THAT WILL BE DISPLAYED
-  const PHOTOS = PHOTO_DATA[category];
+  useEffect(() => {
+    const sec = searchParams.get("sec");
+    if (sec) {
+      setCategory(sec);
+    } else {
+      setCategory("consultant");
+    }
+  }, []);
+
+  useEffect(() => {
+    setPhotoData(PHOTO_DATA[category]);
+  }, [category]);
 
   return (
     <main className="w-full font-sans text-gray-800 bg-gradient-to-b from-white via-[#007BFF]/15 to-white">
@@ -557,17 +569,19 @@ export default function WorkCreditsPage() {
       </div>
 
       {/* CATEGORY BUTTONS */}
-      <div className="flex flex-wrap justify-center gap-3 mb-8">
+      {/* <div className="grid grid-cols-3 place-content-evenly px-110 2xl:px-150 justify-around gap-3 mb-8"> */}
+      <div className="flex justify-center flex-wrap gap-4 mb-8 px-150">
         {[
           { label: "Consultant", value: "consultant" },
           { label: "Health Drink", value: "health" },
           { label: "Innovation Check up", value: "innovation" },
           { label: "Organizer", value: "organizer" },
+          { label: "Construction", value: "construction" },
         ].map((item) => (
           <button
             key={item.value}
             onClick={() => setCategory(item.value as any)}
-            className={`px-4 py-2 rounded-full border text-sm shadow-sm transition
+            className={`w-[200px] px-4 py-2 rounded-full border text-sm shadow-sm transition
                         ${
                           category === item.value
                             ? "bg-blue-600 text-white border-blue-600"
@@ -587,31 +601,33 @@ export default function WorkCreditsPage() {
             {category === "consultant" && "Consultant"}
             {category === "health" && "Health Drink"}
             {category === "organizer" && "Organizer"}
+            {category === "construction" && "Construction"}
           </h3>
 
           <p className="text-xs text-gray-500">แสดงตามหมวดหมู่</p>
         </div>
         <div className="text-sm text-gray-600">
-          ทั้งหมด ({PHOTOS.length}) รูปภาพ
+          ทั้งหมด ({photoData && photoData.length}) รูปภาพ
         </div>
       </div>
 
       {/* GRID */}
       <section className="grid grid-cols-2 gap-4 place-items-center px-60 2xl:px-70 mb-20">
-        {PHOTOS.map((p) => (
-          <article
-            key={p.id}
-            className="relative h-[250px] w-[450px] 2xl:h-[450px] 2xl:w-[650px] rounded-2xl overflow-hidden cursor-pointer shadow-sm hover:shadow-lg transition"
-            onClick={() => setActive(p)}
-          >
-            <Image
-              src={p.src}
-              alt={p.alt ?? ""}
-              fill
-              className="object-cover h-[250px] w-[450px] 2xl:h-[450px] 2xl:w-[650px] rounded-2xl"
-            />
-          </article>
-        ))}
+        {photoData &&
+          photoData.map((p) => (
+            <article
+              key={p.id}
+              className="relative h-[250px] w-[450px] 2xl:h-[450px] 2xl:w-[650px] rounded-2xl overflow-hidden cursor-pointer shadow-sm hover:shadow-lg transition"
+              onClick={() => setActive(p)}
+            >
+              <Image
+                src={p.src}
+                alt={p.alt ?? ""}
+                fill
+                className="object-cover h-[250px] w-[450px] 2xl:h-[450px] 2xl:w-[650px] rounded-2xl"
+              />
+            </article>
+          ))}
       </section>
 
       {/* LIGHTBOX MODAL */}
