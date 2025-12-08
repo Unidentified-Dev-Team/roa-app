@@ -49,11 +49,14 @@ export function OurWorldCarousel() {
         ref={carouselRef}
         infinite
         autoPlay
-        arrows={false} // we use custom arrows
+        arrows={false}
         containerClass="carousel-container h-full"
-        itemClass="px-0"
+        itemClass="px-1"
         responsive={{
-          largeDesktop: { breakpoint: { max: 4000, min: 1900 }, items: 4 },
+          largeDesktop: {
+            breakpoint: { max: 4000, min: 1900 },
+            items: 3,
+          },
           midDesktop: { breakpoint: { max: 1440, min: 1024 }, items: 3 },
           tablet: { breakpoint: { max: 1024, min: 640 }, items: 2 },
           mobile: { breakpoint: { max: 640, min: 0 }, items: 1 },

@@ -40,7 +40,11 @@ export function NavBar() {
       </Link>
 
       {/* main nav */}
-      <div className="flex gap-60 justify-around h-15 py-2 bg-white shadow-sm">
+      <div
+        className={`flex gap-60 px-30 h-15 py-2 bg-white shadow-sm
+        ${isScrolled ? "justify-between" : "justify-around"}
+        `}
+      >
         {/* logo */}
         <div
           className={`${

@@ -9,7 +9,7 @@ export function OurWorldSectionCard({
   return (
     <div
       className="
-        w-75 
+        w-full
         overflow-hidden 
         flex-shrink-0 
         relative 

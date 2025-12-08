@@ -17,6 +17,7 @@ export function ValueSection() {
       imageUrl: "/images/handandtree.jpg",
     },
   ];
+
   return (
     <div className="min-w-full py-18 px-38">
       {/* header with line */}
@@ -38,12 +39,12 @@ export function ValueSection() {
       </p>
 
       {/* details */}
-      <div className="flex gap-8 max-w-6xl mx-auto">
+      <div className="flex justify-between gap-8">
         {valueItems.map((item, index: number) => (
-          <div key={index} className="w-[400]">
+          <div key={index} className="w-[700px]">
             <img
               src={item.imageUrl}
-              className="w-[400] h-[510] mb-3 rounded-b-2xl rounded-tr-4xl object-cover"
+              className="w-[400] 2xl:w-[600] h-[510] 2xl:h-[710] mb-3 rounded-b-2xl rounded-tr-4xl object-cover mx-auto"
             />
             <p className="text-center text-xl font-semibold">{item.title}</p>
             <p className="text-center">{item.description}</p>

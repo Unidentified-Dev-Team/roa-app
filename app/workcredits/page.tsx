@@ -550,9 +550,9 @@ export default function WorkCreditsPage() {
 
       <div className="flex justify-center mb-6">
         <p className="text-sm text-gray-600 text-center">
-          simply dummy text of the printing and typesetting industry.
+          ผลงานจากแรงมุ่งมั่นที่เราตั้งใจทำมาโดยตลอดการเดินทาง
           <br />
-          Lorem Ipsum has been the industry's standard dummy text ever
+          จะถูกบันทึกเป็นความทรงจำและเป็นหนึ่งเดียวกันกับเรา
         </p>
       </div>
 
