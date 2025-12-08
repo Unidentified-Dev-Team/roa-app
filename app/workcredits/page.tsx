@@ -1,7 +1,5 @@
 "use client";
-
 import { useEffect, useState } from "react";
-import Image from "next/image";
 import { useSearchParams } from "next/navigation";
 
 type Photo = {
@@ -183,147 +181,147 @@ const PHOTO_DATA: Record<string, Photo[]> = {
   health: [
     {
       id: 34,
-      src: "/images/works/workCredits/healthdrink/healthdrink/healthdrink1.jpg",
+      src: "/images/works/workCredits/healthdrink/healthdrink1.jpg",
       alt: "Health 1",
     },
     {
       id: 35,
-      src: "/images/works/workCredits/healthdrink/healthdrink/healthdrink2.jpg",
+      src: "/images/works/workCredits/healthdrink/healthdrink2.jpg",
       alt: "Health 2",
     },
     {
       id: 36,
-      src: "/images/works/workCredits/healthdrink/healthdrink/healthdrink3.jpg",
+      src: "/images/works/workCredits/healthdrink/healthdrink3.jpg",
       alt: "Health 3",
     },
     {
       id: 37,
-      src: "/images/works/workCredits/healthdrink/healthdrink/healthdrink4.jpg",
+      src: "/images/works/workCredits/healthdrink/healthdrink4.jpg",
       alt: "Health 4",
     },
     {
       id: 38,
-      src: "/images/works/workCredits/healthdrink/healthdrink/healthdrink5.jpg",
+      src: "/images/works/workCredits/healthdrink/healthdrink5.jpg",
       alt: "Health 5",
     },
     {
       id: 39,
-      src: "/images/works/workCredits/healthdrink/healthdrink/healthdrink6.jpg",
+      src: "/images/works/workCredits/healthdrink/healthdrink6.jpg",
       alt: "Health 6",
     },
     {
       id: 40,
-      src: "/images/works/workCredits/healthdrink/healthdrink/healthdrink7.jpg",
+      src: "/images/works/workCredits/healthdrink/healthdrink7.jpg",
       alt: "Health 7",
     },
     {
       id: 41,
-      src: "/images/works/workCredits/healthdrink/healthdrink/healthdrink8.jpg",
+      src: "/images/works/workCredits/healthdrink/healthdrink8.jpg",
       alt: "Health 8",
     },
     {
       id: 42,
-      src: "/images/works/workCredits/healthdrink/healthdrink/healthdrink9.jpg",
+      src: "/images/works/workCredits/healthdrink/healthdrink9.jpg",
       alt: "Health 9",
     },
     {
       id: 43,
-      src: "/images/works/workCredits/healthdrink/healthdrink/healthdrink10.jpg",
+      src: "/images/works/workCredits/healthdrink/healthdrink10.jpg",
       alt: "Health 10",
     },
     {
       id: 44,
-      src: "/images/works/workCredits/healthdrink/healthdrink/healthdrink11.jpg",
+      src: "/images/works/workCredits/healthdrink/healthdrink11.jpg",
       alt: "Health 11",
     },
     {
       id: 45,
-      src: "/images/works/workCredits/healthdrink/healthdrink/healthdrink12.jpg",
+      src: "/images/works/workCredits/healthdrink/healthdrink12.jpg",
       alt: "Health 12",
     },
     {
       id: 46,
-      src: "/images/works/workCredits/healthdrink/healthdrink/healthdrink13.jpg",
+      src: "/images/works/workCredits/healthdrink/healthdrink13.jpg",
       alt: "Health 13",
     },
     {
       id: 47,
-      src: "/images/works/workCredits/healthdrink/healthdrink/healthdrink14.jpg",
+      src: "/images/works/workCredits/healthdrink/healthdrink14.jpg",
       alt: "Health 14",
     },
     {
       id: 48,
-      src: "/images/works/workCredits/healthdrink/healthdrink/healthdrink15.jpg",
+      src: "/images/works/workCredits/healthdrink/healthdrink15.jpg",
       alt: "Health 15",
     },
     {
       id: 49,
-      src: "/images/works/workCredits/healthdrink/healthdrink/healthdrink16.jpg",
+      src: "/images/works/workCredits/healthdrink/healthdrink16.jpg",
       alt: "Health 16",
     },
     {
       id: 50,
-      src: "/images/works/workCredits/healthdrink/healthdrink/healthdrink17.jpg",
+      src: "/images/works/workCredits/healthdrink/healthdrink17.jpg",
       alt: "Health 17",
     },
     {
       id: 51,
-      src: "/images/works/workCredits/healthdrink/healthdrink/healthdrink18.jpg",
+      src: "/images/works/workCredits/healthdrink/healthdrink18.jpg",
       alt: "Health 18",
     },
     {
       id: 52,
-      src: "/images/works/workCredits/healthdrink/healthdrink/healthdrink19.jpg",
+      src: "/images/works/workCredits/healthdrink/healthdrink19.jpg",
       alt: "Health 19",
     },
     {
       id: 53,
-      src: "/images/works/workCredits/healthdrink/healthdrink/healthdrink20.jpg",
+      src: "/images/works/workCredits/healthdrink/healthdrink20.jpg",
       alt: "Health 20",
     },
     {
       id: 54,
-      src: "/images/works/workCredits/healthdrink/healthdrink/healthdrink21.jpg",
+      src: "/images/works/workCredits/healthdrink/healthdrink21.jpg",
       alt: "Health 21",
     },
     {
       id: 55,
-      src: "/images/works/workCredits/healthdrink/healthdrink/healthdrink22.jpg",
+      src: "/images/works/workCredits/healthdrink/healthdrink22.jpg",
       alt: "Health 22",
     },
     {
       id: 56,
-      src: "/images/works/workCredits/healthdrink/healthdrink/healthdrink23.jpg",
+      src: "/images/works/workCredits/healthdrink/healthdrink23.jpg",
       alt: "Health 23",
     },
     {
       id: 57,
-      src: "/images/works/workCredits/healthdrink/healthdrink/healthdrink24.jpg",
+      src: "/images/works/workCredits/healthdrink/healthdrink24.jpg",
       alt: "Health 24",
     },
     {
       id: 58,
-      src: "/images/works/workCredits/healthdrink/healthdrink/healthdrink25.jpg",
+      src: "/images/works/workCredits/healthdrink/healthdrink25.jpg",
       alt: "Health 25",
     },
     {
       id: 59,
-      src: "/images/works/workCredits/healthdrink/healthdrink/healthdrink26.jpg",
+      src: "/images/works/workCredits/healthdrink/healthdrink26.jpg",
       alt: "Health 26",
     },
     {
       id: 60,
-      src: "/images/works/workCredits/healthdrink/healthdrink/healthdrink27.jpg",
+      src: "/images/works/workCredits/healthdrink/healthdrink27.jpg",
       alt: "Health 27",
     },
     {
       id: 61,
-      src: "/images/works/workCredits/healthdrink/healthdrink/healthdrink28.jpg",
+      src: "/images/works/workCredits/healthdrink/healthdrink28.jpg",
       alt: "Health 28",
     },
     {
       id: 62,
-      src: "/images/works/workCredits/healthdrink/healthdrink/healthdrink29.jpg",
+      src: "/images/works/workCredits/healthdrink/healthdrink29.jpg",
       alt: "Health 29",
     },
   ],
@@ -536,14 +534,16 @@ export default function WorkCreditsPage() {
   const [category, setCategory] = useState<string>("");
   const [photoData, setPhotoData] = useState<Photo[]>();
 
+  const searchParams = useSearchParams();
   useEffect(() => {
-    const searchParams = useSearchParams();
-    const sec = searchParams.get("sec");
-    if (sec) {
-      setCategory(sec);
-    } else {
-      setCategory("consultant");
-    }
+    try {
+      const sec = searchParams.get("sec");
+      if (sec) {
+        setCategory(sec);
+      } else {
+        setCategory("consultant");
+      }
+    } catch (err) {}
   }, []);
 
   useEffect(() => {
@@ -616,52 +616,17 @@ export default function WorkCreditsPage() {
           photoData.map((p) => (
             <article
               key={p.id}
-              className="relative h-[250px] w-[450px] 2xl:h-[450px] 2xl:w-[650px] rounded-2xl overflow-hidden cursor-pointer shadow-sm hover:shadow-lg transition"
+              className="relative h-[250px] w-[450px] 2xl:h-[450px] 2xl:w-[650px] rounded-2xl overflow-hidden shadow-sm transition"
               onClick={() => setActive(p)}
             >
-              <Image
+              <img
                 src={p.src}
                 alt={p.alt ?? ""}
-                fill
                 className="object-cover h-[250px] w-[450px] 2xl:h-[450px] 2xl:w-[650px] rounded-2xl"
               />
             </article>
           ))}
       </section>
-
-      {/* LIGHTBOX MODAL */}
-      {active && (
-        <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-black/60"
-          onClick={() => setActive(null)}
-        >
-          <div
-            className="relative max-w-4xl w-full mx-4 rounded-lg overflow-hidden"
-            onClick={(e) => e.stopPropagation()}
-          >
-            <button
-              aria-label="close"
-              onClick={() => setActive(null)}
-              className="absolute top-3 right-3 z-50 bg-white/90 rounded-full p-2 shadow-md"
-            >
-              ✕
-            </button>
-
-            <div className="w-full aspect-[16/9] relative bg-black">
-              <Image
-                src={active.src}
-                alt={active.alt ?? ""}
-                fill
-                className="object-contain"
-              />
-            </div>
-
-            <div className="p-4 bg-white">
-              <p className="text-sm text-gray-700">{active.alt}</p>
-            </div>
-          </div>
-        </div>
-      )}
     </main>
   );
 }

@@ -4,6 +4,7 @@ import { IBM_Plex_Sans_Thai } from "next/font/google";
 import { NavBar } from "@/components/header/navbar";
 import { CustomersFooter } from "@/components/footer/customersFooter";
 import { InfoFooter } from "@/components/footer/infoFooter";
+import { Suspense } from "react";
 
 const ibmPlexSansThai = IBM_Plex_Sans_Thai({
   variable: "--font-ibm-plex-sans-thai",
@@ -25,7 +26,7 @@ export default function RootLayout({
     <html lang="en" className={`${ibmPlexSansThai.variable} scroll-smooth`}>
       <body className={`antialiased`}>
         <NavBar />
-        {children}
+        <Suspense>{children}</Suspense>
         <CustomersFooter />
         <InfoFooter />
       </body>
