@@ -1,0 +1,103 @@
+import { SectionHeader } from "@/components/header/sectionHeader/sectionHeader";
+import Link from "next/link";
+
+// TODO: update content
+export default function ConstructionPage() {
+  return (
+    <>
+      {/* header */}
+      <SectionHeader
+        imageUrl="/images/courseImages/16.2.png"
+        title="หัวข้อปิดงบ สำหรับคนทำเป็นจนถึง GL/Reconcile"
+        imageStyle="translate-y-[-620px]"
+      />
+
+      <div className="bg-linear-to-b from-white to-white via-[#007BFF]/15">
+        <div className="mx-40 my-10 bg-white rounded-lg shadow-md py-4">
+          <div className="px-20 mb-6">
+            <p className="text-xl font-bold mb-4">เกี่ยวกับคอร์สนี้</p>
+            <p>
+              คอร์สนี้ออกแบบมาให้ตรงกับประเภทธุรกิจของคุณจริงๆเพื่อให้สามารถนำความรู้ไปใช้ได้ทันที
+              เนื้อหาถูกปรับให้เข้ากับการสร้างโครงสร้างธุรกิจของผู้เรียนครอบคลุมตั้งแต่การจัดทำงบประมาณการจัดการบัญชี
+              การเงินที่จำเป็นไปจนถึงการเตรียมเอกสารประกอบงบอย่างครบถ้วนเพื่อให้คุณมีเครื่องมือในการบริหารกิจการได้อย่างมีประสิทธิภาพมากที่สุด
+            </p>
+          </div>
+
+          {/* horizontal line */}
+          <div className="border mx-10"></div>
+
+          <div className="grid grid-cols-2 px-20 mt-6">
+            <div className="border-r">
+              <div className="flex items-center gap-4 mb-6">
+                <img src={"/images/bulbandbook.png"} className="size-12" />
+                <p className="font-bold text-xl">สิ่งที่จะได้เรียนรู้</p>
+              </div>
+              <div className="grid grid-cols-2">
+                <p className="font-semibold my-1">-งบทดลอง TB/BAL</p>
+                <p className="font-semibold my-1">-ค่าใช้จ่ายขาย</p>
+                <p className="font-semibold my-1">-รายละเอียดประกอบงบทดลอง</p>
+                <p className="font-semibold my-1">
+                  -ทรัพย์สินค่าเสื่อมหนี้สินทุน
+                </p>
+                <p className="font-semibold my-1">-งบกำไรขาดทุน</p>
+                <p className="font-semibold my-1">
+                  -ปิดบันทึกภาษีซื้อขายและ ภงด
+                </p>
+                <p className="font-semibold my-1">-ต้นทุนซื้อและขาย</p>
+                <p className="font-semibold my-1">-งบแสดงสถานะการเงิน</p>
+                <p className="font-semibold my-1">-ค่าใช้จ่ายบริหาร</p>
+                <p className="font-semibold my-1">-งบดุล</p>
+                <p className="font-semibold my-1">
+                  -ทรัพย์สินค่าเสื่อมหนี้สินทุน
+                </p>
+                <p className="font-semibold my-1">-เอกสารและดีเทลประกอบงบ</p>
+              </div>
+            </div>
+
+            <div>
+              <div className="flex gap-4 pl-20 my-10">
+                <img src={"/images/money.png"} className="size-12" />
+                <p className="font-bold text-xl">
+                  สิ่งที่จะได้เรียนรู้
+                  <br />
+                  <span className="font-normal">3,210 บาท (รวมภาษีแล้ว) </span>
+                </p>
+              </div>
+              <div className="flex gap-4 pl-20 my-10">
+                <img src={"/images/chronometer.png"} className="size-12" />
+                <p className="font-bold text-xl">
+                  สิ่งที่จะได้เรียนรู้
+                  <br />
+                  <span className="font-normal">6 ชั่วโมง</span>
+                </p>
+              </div>
+              {/* horizontal line */}
+              <div className="border mx-10"></div>
+              <div>
+                <p className="text-center font-bold text-xl my-6">
+                  สนใจคอร์สติดต่อ
+                </p>
+                <a
+                  className="bg-[#3975EA] flex items-center justify-center rounded-full border border-white gap-1 mx-[150px] 2xl:mx-[250px] py-1"
+                  href="https://www.facebook.com/derek.cough"
+                  target="_blank"
+                >
+                  <img src={"/images/facebook.png"} className="size-10" />
+                  <p className="text-white text-lg">Pathum Wat</p>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="flex justify-center my-10">
+        <Link
+          href={"/improvement"}
+          className="rounded-tr-3xl rounded-bl-3xl px-4 py-2 text-xl border-1 border-[#007BFF] font-medium bg-white text-center"
+        >
+          ดูคอร์สอื่นๆ
+        </Link>
+      </div>
+    </>
+  );
+}

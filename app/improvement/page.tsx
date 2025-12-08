@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function ImprovementPage() {
   const courses = [
     {
@@ -15,6 +17,7 @@ export default function ImprovementPage() {
       ],
       imageUrl: "/images/courseImages/16.3.png",
       customCss: "bg-[#FFAC9A]",
+      link: "/improvement/accountandfinancecourse",
     },
     {
       title: "สอนตั้งแต่เริ่มต้นจนถึงปิดงบ",
@@ -31,6 +34,7 @@ export default function ImprovementPage() {
       ],
       imageUrl: "/images/courseImages/16.1.png",
       customCss: "bg-[#A8FFB2]",
+      link: "/improvement/beginnercourse",
     },
     {
       title: "สอนงาน การเงิน",
@@ -46,6 +50,7 @@ export default function ImprovementPage() {
       ],
       imageUrl: "/images/courseImages/16.4.png",
       customCss: "bg-[#FFA9DD]",
+      link: "/improvement/financeandbusinesscourse",
     },
     {
       title: "หัวข้อปิดงบ สำหรับคนทำเป็น",
@@ -61,6 +66,7 @@ export default function ImprovementPage() {
       ],
       imageUrl: "/images/courseImages/16.2.png",
       customCss: "bg-[#73F3FF]",
+      link: "/improvement/amaturecourse",
     },
   ];
 
@@ -88,45 +94,53 @@ export default function ImprovementPage() {
       <div className="grid grid-cols-2 gap-3 px-75 2xl:px-120">
         {courses.map(
           (
-            { title, subTitle, duration, descriptions, imageUrl, customCss },
+            {
+              title,
+              subTitle,
+              duration,
+              descriptions,
+              imageUrl,
+              customCss,
+              link,
+            },
             index
           ) => (
-            <div
-              className={` h-[350px] w-[410px] 2xl:h-[400px] 2xl:w-[460px] mx-auto rounded-xl relative ${customCss} group overflow-hidden`}
-              key={index}
-            >
-              {/* title */}
-              <p className="text-white text-xl absolute left-5 bottom-15 z-3 group-hover:hidden">
-                {title}
-              </p>
-              <p className="text-white text-xl absolute left-5 bottom-5 z-3 group-hover:hidden">
-                {subTitle}
-              </p>
-
-              {/* image */}
-              <img src={imageUrl} className="absolute w-full z-0 bottom-10" />
-
-              {/* shadow mask */}
+            <Link href={link} key={index}>
               <div
-                className="
+                className={` h-[350px] w-[410px] 2xl:h-[400px] 2xl:w-[460px] mx-auto rounded-xl relative ${customCss} group overflow-hidden`}
+              >
+                {/* title */}
+                <p className="text-white text-xl absolute left-5 bottom-15 z-3 group-hover:hidden">
+                  {title}
+                </p>
+                <p className="text-white text-xl absolute left-5 bottom-5 z-3 group-hover:hidden">
+                  {subTitle}
+                </p>
+
+                {/* image */}
+                <img src={imageUrl} className="absolute w-full z-0 bottom-10" />
+
+                {/* shadow mask */}
+                <div
+                  className="
                 w-full h-full absolute top-0 left-0 
                 bg-black opacity-20 
                 rounded-xl
                 z-2
                 "
-              ></div>
+                ></div>
 
-              {/* floating button */}
-              <button className="absolute z-10 top-3 right-3 bg-white border border-[#007BFF] p-2 rounded-full cursor-pointer">
-                <img
-                  src={"/images/next.png"}
-                  className="size-4 translate-x-0.5"
-                />
-              </button>
+                {/* floating button */}
+                <button className="absolute z-10 top-3 right-3 bg-white border border-[#007BFF] p-2 rounded-full cursor-pointer">
+                  <img
+                    src={"/images/next.png"}
+                    className="size-4 translate-x-0.5"
+                  />
+                </button>
 
-              {/* sliding description overlay */}
-              <div
-                className="
+                {/* sliding description overlay */}
+                <div
+                  className="
                 absolute bottom-0 left-0 w-full h-full 
                 bg-black/60 text-white p-5 rounded-xl
                 translate-y-full group-hover:translate-y-0
@@ -134,20 +148,21 @@ export default function ImprovementPage() {
                 z-20
                 pt-10
                 "
-              >
-                <p className="text-white text-xl">{title}</p>
-                <p className="text-white text-xl">{subTitle}</p>
-                <p className="text-sm/0 text-end">คอร์ส {duration} ชั่วโมง</p>
-                {/* line */}
-                <div className="border my-3"></div>
+                >
+                  <p className="text-white text-xl">{title}</p>
+                  <p className="text-white text-xl">{subTitle}</p>
+                  <p className="text-sm/0 text-end">คอร์ส {duration} ชั่วโมง</p>
+                  {/* line */}
+                  <div className="border my-3"></div>
 
-                {descriptions.map((line, i) => (
-                  <p key={i} className=" mb-1">
-                    {line}
-                  </p>
-                ))}
+                  {descriptions.map((line, i) => (
+                    <p key={i} className=" mb-1">
+                      {line}
+                    </p>
+                  ))}
+                </div>
               </div>
-            </div>
+            </Link>
           )
         )}
       </div>

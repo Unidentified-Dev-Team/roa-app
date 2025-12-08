@@ -4,6 +4,7 @@ export function SectionHeader({
   title,
   description,
   imageUrl,
+  imageStyle,
 }: SectionHeaderProps) {
   return (
     <div className="relative w-full h-80 overflow-hidden">
@@ -13,13 +14,15 @@ export function SectionHeader({
       {/* Background Image */}
       <img
         src={imageUrl}
-        className="w-full min-h-full object-cover translate-y-[-300px]"
+        className={`w-full min-h-full object-cover translate-y-[-300px] ${
+          imageStyle || ""
+        }`}
       />
 
       {/* Text overlay */}
       <div className="absolute top-30 left-0 w-full p-4 text-white z-20">
         <p className="text-3xl text-center font-bold">{title}</p>
-        <p className="text-base text-center">{description}</p>
+        {description && <p className="text-base text-center">{description}</p>}
       </div>
     </div>
   );
