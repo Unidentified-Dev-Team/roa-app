@@ -1,4 +1,5 @@
 import { SectionHeader } from "@/components/header/sectionHeader/sectionHeader";
+import Link from "next/link";
 
 export default function InnovationPage() {
   return (
@@ -52,21 +53,21 @@ export default function InnovationPage() {
         </div>
 
         {/* works */}
-        <p className="text-center font-bold text-2xl mb-6">
+        <p className="text-center font-bold text-2xl mb-4">
           ผลงานจากความมุ่งมั่น
         </p>
         <div className="grid grid-cols-3 w-full">
           <div>
             <img
-              src="/images/works/innovation/3.png"
-              className="w-full h-120 object-cover"
+              src="/images/works/innovation/3.jpg"
+              className="w-full h-120 object-cover object-[65%_0%] 2xl:object-[80%_0%]"
             />
             <p className="text-center text-xl font-semibold mt-3">
-              หุ่นยนต์เสริฟอาหาร
+              นำเข้าหุ่นยนต์บริการ
             </p>
             <p className="text-center mb-3">
-              Lorem Ipsum is simply dummy text of the printing and typesetting
-              industry.
+              เราได้นำเข้าหุ่นยนต์บริการจาก PUDU เพื่อเพิ่มระยะ ห่างของคนในช่วง
+              Covid-19
             </p>
           </div>
           <div className="border-l border-r ">
@@ -77,24 +78,28 @@ export default function InnovationPage() {
             <p className="text-center text-xl font-semibold mt-3">
               หุ่นยนต์เสริฟอาหาร
             </p>
-            <p className="text-center">
-              Lorem Ipsum is simply dummy text of the printing and typesetting
-              industry.
-            </p>
+            <p className="text-center">ส่งมอบให้กับร้านค้าและร้านอาหารมากมาย</p>
           </div>
           <div>
             <img
-              src="/images/works/innovation/1.png"
+              src="/images/works/innovation/1.jpg"
               className="w-full h-120 object-cover"
             />
             <p className="text-center text-xl font-semibold mt-3">
-              หุ่นยนต์เสริฟอาหาร
+              หุ่นเสิร์ฟอาหารที่นิยมที่สุด
             </p>
             <p className="text-center">
-              Lorem Ipsum is simply dummy text of the printing and typesetting
-              industry.
+              เป็นผู้บุกเบิกหุ่นยนต์เสิร์ฟอาหารที่คุ้นหน้าคุ้นตาที่สุดในไทย
             </p>
           </div>
+        </div>
+        <div className="flex justify-center my-10">
+          <Link
+            href={"/ourworld"}
+            className="rounded-tr-3xl rounded-bl-3xl px-4 py-2 text-xl border-1 border-[#007BFF] font-medium bg-white text-center"
+          >
+            ชมพื้นที่แห่งผลงาน
+          </Link>
         </div>
       </div>
     </>

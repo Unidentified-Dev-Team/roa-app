@@ -49,10 +49,10 @@ export function OurExperience() {
 
       {/* nav button */}
       <Link
-        href={"/"}
-        className="rounded-tr-3xl rounded-bl-3xl px-4 py-2 text-xl border-3 border-[#9A9A9A] font-medium mx-auto bg-white text-center"
+        href={"/workcredits"}
+        className="rounded-tr-3xl rounded-bl-3xl px-4 py-2 text-xl border-1 border-[#007BFF] font-medium mx-auto bg-white text-center"
       >
-        เราสร้างอะไร?
+        พื้นที่แห่งผลงาน
       </Link>
     </div>
   );
