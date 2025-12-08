@@ -20,7 +20,6 @@ export default function ConstructionPage() {
           ด้วยทีมผู้เชี่ยวชาญที่เข้าใจทั้งผู้ประกอบการมือใหม่และองค์กรระดับมืออาชีพ
           <br />
           เราจึงสามารถออกแบบแนวทางด้านบัญชีและการเงินที่ตอบโจทย์ทุกระดับได้อย่างตรงจุด
-        
         </p>
 
         {/* main content */}
@@ -35,7 +34,7 @@ export default function ConstructionPage() {
               <br />
               เพื่อยกระดับการจัดการทางการเงิน
               <br />
-              ให้เกิดผลลัพธ์ที่ชัดเจนและยั่งยืน 
+              ให้เกิดผลลัพธ์ที่ชัดเจนและยั่งยืน
             </p>
           </div>
           <div className="w-1/2">
@@ -43,8 +42,10 @@ export default function ConstructionPage() {
               เรานำความเชี่ยวชาญด้านบัญชีและ <br />
               การเงินมาช่วยสร้างแนวทางที่ <br />
               เป็นประโยชน์ต่อผู้ประกอบการทุกระดับ <br />
-              เพื่อเสริมความมั่นใจในการบริหารธุรกิจ<br />
-              อย่างมีประสิทธิภาพ<br />
+              เพื่อเสริมความมั่นใจในการบริหารธุรกิจ
+              <br />
+              อย่างมีประสิทธิภาพ
+              <br />
             </p>
             <img
               src="/images/works/consultant/20.png"
@@ -54,7 +55,9 @@ export default function ConstructionPage() {
         </div>
 
         {/* works */}
-        <p className="text-center font-bold text-2xl">ผลงานจากความมุ่งมั่น</p>
+        <p className="text-center font-bold text-2xl mb-4">
+          ผลงานจากความมุ่งมั่น
+        </p>
         <div className="grid grid-cols-3 w-full">
           <div>
             <img
@@ -76,9 +79,7 @@ export default function ConstructionPage() {
             <p className="text-center text-xl font-semibold mt-3">
               หรือจะแบบตัวต่อตัว
             </p>
-            <p className="text-center">
-              ลงลึกแบบละเอียดและมีความเป็นส่วนตัว
-            </p>
+            <p className="text-center">ลงลึกแบบละเอียดและมีความเป็นส่วนตัว</p>
           </div>
           <div>
             <img
@@ -89,7 +90,7 @@ export default function ConstructionPage() {
               เหมาแบบบริษัทก็ยังได้
             </p>
             <p className="text-center">
-              ยิ่งซื้อเยอะยิ่งคุ้มค่า
+              ยิ่งซื้อเยอะยิ่งคุ้มค่า เรียนรู้และพัฒนาไปพร้อมกัน
             </p>
           </div>
         </div>

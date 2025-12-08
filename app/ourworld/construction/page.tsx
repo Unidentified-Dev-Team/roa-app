@@ -1,4 +1,5 @@
 import { SectionHeader } from "@/components/header/sectionHeader/sectionHeader";
+import Link from "next/link";
 
 // TODO: update content
 export default function ConstructionPage() {
@@ -17,9 +18,10 @@ export default function ConstructionPage() {
         </p>
         <div className="mx-auto my-4 w-160 border"></div>
         <p className="text-center">
-            เรามุ่งมั่นพัฒนาโครงการด้วยการวางแผนที่ละเอียดและแม่นยำ
+          เรามุ่งมั่นพัฒนาโครงการด้วยการวางแผนที่ละเอียดและแม่นยำ
           <br />
-            ควบคู่ไปกับมาตรฐานงานก่อสร้างที่เชื่อถือได้ทุกขั้นตอน เพื่อส่งมอบโครงสร้างที่แข็งแรง ปลอดภัย
+          ควบคู่ไปกับมาตรฐานงานก่อสร้างที่เชื่อถือได้ทุกขั้นตอน
+          เพื่อส่งมอบโครงสร้างที่แข็งแรง ปลอดภัย
           <br />
           และตอบสนองความต้องการของชุมชน พร้อมสร้างประโยชน์อย่างยั่งยืนในระยะยาว
         </p>
@@ -42,7 +44,8 @@ export default function ConstructionPage() {
           <div className="w-1/2">
             <p className="text-center font-semibold text-xl my-8">
               ผสานความเชี่ยวชาญ <br />
-              ด้านวิศวกรรมและการออกแบบ<br />
+              ด้านวิศวกรรมและการออกแบบ
+              <br />
               เพื่อสร้างโครงสร้างที่แม่นยำและตอบโจทย์ <br />
               ทุกความต้องการ
             </p>
@@ -96,6 +99,14 @@ export default function ConstructionPage() {
             </p>
           </div>
         </div> */}
+        <div className="flex justify-center my-10">
+          <Link
+            href={"/ourworld"}
+            className="rounded-tr-3xl rounded-bl-3xl px-4 py-2 text-xl border-1 border-[#007BFF] font-medium bg-white text-center"
+          >
+            ชมพื้นที่แห่งผลงาน
+          </Link>
+        </div>
       </div>
     </>
   );

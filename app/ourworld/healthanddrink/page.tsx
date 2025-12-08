@@ -1,4 +1,5 @@
 import { SectionHeader } from "@/components/header/sectionHeader/sectionHeader";
+import Link from "next/link";
 
 // TODO: update content
 export default function ConstructionPage() {
@@ -19,7 +20,8 @@ export default function ConstructionPage() {
         <p className="text-center">
           เราคัดสรรวัตถุดิบจากเกษตรกรท้อถิ่นที่ปลูกด้วยวิธีธรรมชาติ
           <br />
-          พร้อมพัฒนาสูตรอาหารและเครื่องดื่มอย่างพิธีพิถัน เพื่อสร้างผลิดภัณฑ์ที่ดีต่อสุขภาพ
+          พร้อมพัฒนาสูตรอาหารและเครื่องดื่มอย่างพิธีพิถัน
+          เพื่อสร้างผลิดภัณฑ์ที่ดีต่อสุขภาพ
           <br />
           และช่วยขับเคลื่อนความเป็นอยู่อย่างยั่งยืนทั้งต่อผู้บริโภคและขุมชนเกษตรกรไปพร้อมกัน
         </p>
@@ -58,7 +60,9 @@ export default function ConstructionPage() {
         </div>
 
         {/* works */}
-        <p className="text-center font-bold text-2xl">ผลงานจากความมุ่งมั่น</p>
+        <p className="text-center font-bold text-2xl mb-4">
+          ผลงานจากความมุ่งมั่น
+        </p>
         <div className="grid grid-cols-3 w-full">
           <div>
             <img
@@ -69,7 +73,8 @@ export default function ConstructionPage() {
               บูธขายโกโก้และชาเปลือกโกโก้
             </p>
             <p className="text-center mb-3">
-              เราออกบูธตามงานต่างๆเพื่อเสิร์ฟความสดใหม่ของโกโก้
+              เราออกบูธตามงานต่างๆเพื่อเสริฟความสดใหม่ของโกโก้
+              จากเกษตรกรไทยสู่ผู้คนมากมาย
             </p>
           </div>
           <div className="border-l border-r ">
@@ -81,7 +86,8 @@ export default function ConstructionPage() {
               ผลิตภัณฑ์โกโก้แท้ 100 %
             </p>
             <p className="text-center">
-              โกโก้และชาเปลือกโกโก้ของเราเป็นแบบเพียว ไม่มีผสมน้ำตาล เหบาะกับคนรักสุขภาพ
+              โกโก้และชาเปลือกโกโก้ของเราเป็นแบบเพียวไม่มีผสมนมน้ำตาล
+              ปลูกและผลิตเองเหมาะกับคนรักสุขภาพทดแทนการดื่มกาแฟ
             </p>
           </div>
           <div>
@@ -93,10 +99,18 @@ export default function ConstructionPage() {
               ได้รับความสนใจจากลูกค้า
             </p>
             <p className="text-center">
-              Lorem Ipsum is simply dummy text of the printing and typesetting
-              industry.
+              ฐานลูกค้ามากมายชื่นชอบและสนใจในผลิตภัณฑ์ของเรา
+              และยังพร้อมสนับสนุนเกษตรกรไทย
             </p>
           </div>
+        </div>
+        <div className="flex justify-center my-10">
+          <Link
+            href={"/ourworld"}
+            className="rounded-tr-3xl rounded-bl-3xl px-4 py-2 text-xl border-1 border-[#007BFF] font-medium bg-white text-center"
+          >
+            ชมพื้นที่แห่งผลงาน
+          </Link>
         </div>
       </div>
     </>

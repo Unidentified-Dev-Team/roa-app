@@ -19,7 +19,8 @@ export default function ConstructionPage() {
         <p className="text-center">
           เรานำความเชี่ยวชาญด้านพื้นที่จัดแสดงและนวัตกรรมงานเอ็กซิบิชั่นมาสร้างประสบการณ์ที่เป็นประโยชน์ต่อผู้ประกอบการและ
           <br />
-          ผู้เข้าชม เพราะพื้นที่จะแข็งแรงและมีคุณค่าจริง ก็ต่อเมื่อช่วยยกระดับโอกาสทางธุรกิจและประสบการณ์ของผู้คน
+          ผู้เข้าชม เพราะพื้นที่จะแข็งแรงและมีคุณค่าจริง
+          ก็ต่อเมื่อช่วยยกระดับโอกาสทางธุรกิจและประสบการณ์ของผู้คน
         </p>
 
         {/* main content */}
@@ -30,7 +31,8 @@ export default function ConstructionPage() {
               className="mx-auto w-100 h-110  2xl:w-120 2xl:h-130 object-cover rounded-tl-3xl"
             />
             <p className="text-center font-semibold text-xl my-8">
-            ออกแบบพื้นที่ขายและโซนจัดแสดง<br />
+              ออกแบบพื้นที่ขายและโซนจัดแสดง
+              <br />
               ตอบโจทย์ทั้งฟังก์ชันและคุณค่า <br />
               เพื่อสร้างผลลัพธ์ที่ชัดเจน
             </p>
@@ -40,8 +42,10 @@ export default function ConstructionPage() {
               เรานำความเชี่ยวชาญด้านพื้นที่จัดแสดง <br />
               และนวัตกรรมงานเอ็กซิบิชัน <br />
               มาช่วยสร้างประสบการณ์ <br />
-              ที่เป็นประโยชน์ต่อ<br />
-              ผู้ประกอบการและผู้เข้าชม<br />
+              ที่เป็นประโยชน์ต่อ
+              <br />
+              ผู้ประกอบการและผู้เข้าชม
+              <br />
             </p>
             <img
               src="/images/works/organizer/22.png"
@@ -51,7 +55,9 @@ export default function ConstructionPage() {
         </div>
 
         {/* works */}
-        <p className="text-center font-bold text-2xl">ผลงานจากความมุ่งมั่น</p>
+        <p className="text-center font-bold text-2xl mb-4">
+          ผลงานจากความมุ่งมั่น
+        </p>
         <div className="grid grid-cols-3 w-full">
           <div>
             <img
@@ -86,7 +92,7 @@ export default function ConstructionPage() {
               รองรับทุกงาน exhibition
             </p>
             <p className="text-center">
-              พร้อมรับงานทุกประเภทตั้งแต่พื้นที่จำหน่ายร้านค้าจนถึงเอ็กซิบิชัน
+              พร้อมรับงานทุกประเภทตั้งแต่พื้นที่จำหน่ายร้านค้าจนถึงเอ็กซิบิชั่น
             </p>
           </div>
         </div>
