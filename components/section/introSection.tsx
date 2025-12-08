@@ -1,9 +1,12 @@
-import Link from "next/link";
-import { CSSProperties } from "react";
+import { MouseEventHandler } from "react";
 
-export function IntroSection() {
+interface IntroSectionProps {
+  onClick: MouseEventHandler;
+}
+
+export function IntroSection({ onClick }: IntroSectionProps) {
   return (
-    <div className="py-56 flex flex-col justify-center relative">
+    <div className="py-56 flex flex-col h-screen justify-center relative">
       {/* backgroun image */}
       <img
         className="w-full h-full z-0 absolute"
@@ -38,18 +41,12 @@ export function IntroSection() {
         รองรับความพร้อมที่จะก้าวไปสู่ยุคที่ต้องใช้ Digital Business and
         Inonovation
       </p>
-      <Link
-        href={"/workcredits"}
+      <p
         className="rounded-tr-3xl rounded-bl-3xl px-4 py-2 text-xl border-1 border-[#007BFF] font-medium mx-auto bg-white text-center z-20"
+        onClick={onClick}
       >
         เราสร้างอะไร?
-      </Link>
+      </p>
     </div>
   );
 }
-
-const containerStyles: CSSProperties = {
-  backgroundImage: "url('/images/introbackgroundimage.png')",
-  backgroundRepeat: "no-repeat",
-  backgroundSize: "100% 100%",
-};

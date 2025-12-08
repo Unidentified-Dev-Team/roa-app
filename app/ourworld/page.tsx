@@ -62,8 +62,8 @@ export default function OurWorldPage() {
               cursor-pointer 
               group
               overflow-hidden
-              xl:w-[750px]
-              xl:h-[500px]
+              2xl:w-[750px]
+              2xl:h-[500px]
               md:w-[500px]
               md:h-[350px]
               `}

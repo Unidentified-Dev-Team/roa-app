@@ -13,7 +13,7 @@ export default function ConstructionPage() {
       />
 
       <div className="bg-linear-to-b from-white to-white via-[#007BFF]/15">
-        <div className="mx-40 my-10 bg-white rounded-lg shadow-md py-4">
+        <div className="mx-50 my-10 bg-white rounded-lg shadow-md py-4">
           <div className="px-20 mb-6">
             <p className="text-xl font-bold mb-4">เกี่ยวกับคอร์สนี้</p>
             <p>

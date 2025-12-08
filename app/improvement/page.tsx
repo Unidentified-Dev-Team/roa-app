@@ -105,7 +105,7 @@ export default function ImprovementPage() {
             },
             index
           ) => (
-            <Link href={link} key={index}>
+            <Link href={link} key={index} className="relative">
               <div
                 className={` h-[350px] w-[410px] 2xl:h-[400px] 2xl:w-[460px] mx-auto rounded-xl relative ${customCss} group overflow-hidden`}
               >
@@ -162,6 +162,11 @@ export default function ImprovementPage() {
                   ))}
                 </div>
               </div>
+              {index == 0 && (
+                <p className="absolute z-10 bg-[#FF4C4C] text-white -top-3 -left-3  rounded-tl-2xl rounded-br-2xl p-2">
+                  คอร์สแนะนำ
+                </p>
+              )}
             </Link>
           )
         )}

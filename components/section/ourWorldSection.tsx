@@ -1,11 +1,16 @@
 import Link from "next/link";
 import { OurWorldCarousel } from "../carousel/ourWorldCarousel/ourWorldCarousel";
+import { Ref } from "react";
 
-export function OurWorldSection() {
+interface OurWorldSectionProps {
+  sectionRef: Ref<HTMLDivElement>;
+}
+
+export function OurWorldSection({ sectionRef }: OurWorldSectionProps) {
   return (
-    <div className="bg-[#007BFF]/10 py-20">
+    <div className="bg-[#007BFF]/10 py-20 px-50" ref={sectionRef}>
       {/* content */}
-      <div className="flex h-100 bg-white mx-20 border-4 border-[#9A9A9A] relative overflow-visible">
+      <div className="flex h-100 bg-white  border-4 border-[#9A9A9A] relative overflow-visible">
         {/* left panel */}
         <div className="w-[30%] relative">
           {/* header text */}
@@ -37,7 +42,7 @@ export function OurWorldSection() {
         </div>
 
         {/* carouesel panel */}
-        <div className="absolute left-[30%] -top-4 w-[72%] h-[105%]">
+        <div className="absolute left-[28.5%] -top-4 w-[72%] h-[105%]">
           <OurWorldCarousel />
         </div>
       </div>

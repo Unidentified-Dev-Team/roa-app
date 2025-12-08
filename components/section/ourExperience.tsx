@@ -3,31 +3,32 @@ import Link from "next/link";
 export function OurExperience() {
   const imageDatas = [
     {
-      path: "/images/contributions/exp1.jpg",
+      path: "/images/works/innovation/2.png",
       option: "rounded-tl-4xl",
     },
     {
-      path: "/images/contributions/exp2.jpg",
+      path: "/images/works/workCredits/consultant/consultant5.jpg",
     },
     {
-      path: "/images/contributions/exp3.jpg",
+      path: "/images/works/workCredits/healthdrink/healthdrink28.jpg",
       option: "rounded-tr-4xl",
     },
     {
-      path: "/images/contributions/exp4.jpg",
+      path: "/images/works/workCredits/exhibition/exhibition8.jpg",
       option: "rounded-bl-4xl",
     },
     {
-      path: "/images/contributions/exp5.jpg",
+      path: "/images/works/innovation/3.jpg",
+      option: "object-[65%_0%]",
     },
     {
-      path: "/images/contributions/exp6.jpg",
+      path: "/images/works/workCredits/healthdrink/healthdrink27.jpg",
       option: "rounded-br-4xl",
     },
   ];
 
   return (
-    <div className="min-w-full py-18 px-36 mx-auto flex flex-col bg-gradient-to-b from-white via-[#007BFF]/15 to-white">
+    <div className="min-w-full py-18 px-50 flex flex-col bg-gradient-to-b from-white via-[#007BFF]/15 to-white">
       {/* headers */}
       <p className="text-center mx-3 text-3xl font-bold">เราเคยทำอะไร?</p>
       <p className="text-center mb-4 text-lg">
@@ -37,12 +38,12 @@ export function OurExperience() {
       </p>
 
       {/* images */}
-      <div className="grid grid-cols-3 gap-4 mb-4 mx-auto">
+      <div className="grid grid-cols-3 gap-4 mb-4">
         {imageDatas.map(({ path, option }, index: number) => (
           <img
             key={index}
             src={path}
-            className={`size-104 object-cover mx-auto ${option}`}
+            className={`size-104 2xl:size-120 object-cover mx-auto ${option}`}
           />
         ))}
       </div>
