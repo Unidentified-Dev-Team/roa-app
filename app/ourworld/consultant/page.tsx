@@ -1,4 +1,5 @@
 import { SectionHeader } from "@/components/header/sectionHeader/sectionHeader";
+import Link from "next/link";
 
 // TODO: update content
 export default function ConstructionPage() {
@@ -93,6 +94,14 @@ export default function ConstructionPage() {
               ยิ่งซื้อเยอะยิ่งคุ้มค่า เรียนรู้และพัฒนาไปพร้อมกัน
             </p>
           </div>
+        </div>
+        <div className="flex justify-center my-10">
+          <Link
+            href={"/ourworld"}
+            className="rounded-tr-3xl rounded-bl-3xl px-4 py-2 text-xl border-1 border-[#007BFF] font-medium bg-white text-center"
+          >
+            ชมพื้นที่แห่งผลงาน
+          </Link>
         </div>
       </div>
     </>

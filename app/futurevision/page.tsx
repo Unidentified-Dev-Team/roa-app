@@ -30,9 +30,11 @@ export default function FutureVisionPage() {
       </section>
 
       {/* PURPOSE SECTION */}
-      <section className="w-full max-w-5xl mx-auto py-12 px-4 text-center">
-        <h2 className="text-2xl font-extrabold">จุดมุ่งหมายทางธุรกิจ</h2>
-        <p className="mt-4 text-sm text-gray-700 leading-6 max-w-3xl mx-auto">
+      <section className="w-full py-12">
+        <p className="text-2xl text-center font-extrabold">
+          จุดมุ่งหมายทางธุรกิจ
+        </p>
+        <p className="mt-4 text-center text-sm text-gray-700 leading-6 max-w-3xl mx-auto">
           ให้บริการและคุณภาพต่อการเรียนรู้ เพิ่มพูนมูลค่าธุรกิจ
           สร้างประโยชน์ต่อสังคมทรัพยากรและสิ่งแวดล้อม อย่างคุ้มค่า
           เพิ่มคุณภาพต่อชีวิต ด้วยประสิทธิภาพด้านเทคโนโลยี
@@ -41,7 +43,7 @@ export default function FutureVisionPage() {
         </p>
 
         {/* 3 FEATURE CARDS */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12 px-[200px]">
           <FeatureCard
             img="/images/intothefuture/future1.png"
             title="เป็นผู้นำด้านการเปลี่ยนแปลง"
@@ -152,7 +154,7 @@ export default function FutureVisionPage() {
 function FeatureCard({ img, title }: { img: string; title: string }) {
   return (
     <div className="text-center">
-      <div className="w-full h-100 relative mb-4 overflow-hidden rounded shadow">
+      <div className="w-full h-100 2xl:h-150 relative mb-4 overflow-hidden rounded shadow">
         <Image src={img} alt={title} fill className="object-cover" />
       </div>
       <h3 className="font-semibold text-sm md:text-base leading-6">{title}</h3>

@@ -580,7 +580,7 @@ export default function WorkCreditsPage() {
       </div>
 
       {/* CATEGORY TITLE */}
-      <div className="flex items-center justify-between mt-4 mb-6 px-2 md:px-0 max-w-4xl mx-auto">
+      <div className="flex items-center justify-between mt-4 mb-6 px-2 mx-50 border-b">
         <div>
           <h3 className="text-lg font-semibold">
             {category === "innovation" && "Innovation Check up"}
@@ -597,18 +597,18 @@ export default function WorkCreditsPage() {
       </div>
 
       {/* GRID */}
-      <section className="grid grid-cols-2 gap-4 place-items-center mx-auto max-w-4xl mb-20">
+      <section className="grid grid-cols-2 gap-4 place-items-center px-60 2xl:px-70 mb-20">
         {PHOTOS.map((p) => (
           <article
             key={p.id}
-            className="relative w-[220px] h-[160px] md:w-[400px] md:h-[250px] rounded-2xl overflow-hidden cursor-pointer shadow-sm hover:shadow-lg transition"
+            className="relative h-[250px] w-[450px] 2xl:h-[450px] 2xl:w-[650px] rounded-2xl overflow-hidden cursor-pointer shadow-sm hover:shadow-lg transition"
             onClick={() => setActive(p)}
           >
             <Image
               src={p.src}
               alt={p.alt ?? ""}
               fill
-              className="object-cover"
+              className="object-cover h-[250px] w-[450px] 2xl:h-[450px] 2xl:w-[650px] rounded-2xl"
             />
           </article>
         ))}

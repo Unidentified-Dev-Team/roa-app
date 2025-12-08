@@ -27,7 +27,7 @@ export function OurExperience() {
   ];
 
   return (
-    <div className="min-w-full py-18 px-38 flex flex-col bg-gradient-to-b from-white via-[#007BFF]/15 to-white">
+    <div className="min-w-full py-18 px-50 flex flex-col bg-gradient-to-b from-white via-[#007BFF]/15 to-white">
       {/* headers */}
       <p className="text-center mx-3 text-3xl font-bold">เราเคยทำอะไร?</p>
       <p className="text-center mb-4 text-lg">
@@ -37,12 +37,12 @@ export function OurExperience() {
       </p>
 
       {/* images */}
-      <div className="grid grid-cols-3 gap-4 mb-4 ">
+      <div className="grid grid-cols-3 gap-4 mb-4">
         {imageDatas.map(({ path, option }, index: number) => (
           <img
             key={index}
             src={path}
-            className={`size-104 2xl:size-150 object-cover mx-auto ${option}`}
+            className={`size-104 2xl:size-120 object-cover mx-auto ${option}`}
           />
         ))}
       </div>

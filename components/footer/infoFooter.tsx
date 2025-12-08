@@ -7,7 +7,7 @@ export function InfoFooter() {
   return (
     <div>
       {/* infos */}
-      <div className="flex px-30 justify-between py-4 border-t">
+      <div className="flex px-50 justify-between py-4 border-t">
         {/* name and logo */}
         <div>
           <p className="text-lg font-semibold">บริษัท โรจน์ วัฒนเทวา จำกัด</p>
@@ -37,7 +37,7 @@ export function InfoFooter() {
       <div className="border-3"></div>
 
       {/* copy rights */}
-      <div className="flex py-2 px-30 justify-between">
+      <div className="flex py-2 px-50 justify-between">
         <p className="text-sm">© 2025 ROA | All Rights Reserved</p>
         <p className="text-sm">Legal Info | Cookies Policy</p>
       </div>

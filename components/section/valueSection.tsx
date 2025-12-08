@@ -19,7 +19,7 @@ export function ValueSection() {
   ];
 
   return (
-    <div className="min-w-full py-18 px-38">
+    <div className="min-w-full py-18 px-50">
       {/* header with line */}
       <div className="flex justify-center items-center mb-4">
         <div className="w-[60px] border-t-2 border-black/50"></div>
@@ -44,7 +44,7 @@ export function ValueSection() {
           <div key={index} className="w-[700px]">
             <img
               src={item.imageUrl}
-              className="w-[400] 2xl:w-[600] h-[510] 2xl:h-[710] mb-3 rounded-b-2xl rounded-tr-4xl object-cover mx-auto"
+              className="w-[300] 2xl:w-[500] h-[410] 2xl:h-[610] mb-3 rounded-b-2xl rounded-tr-4xl object-cover mx-auto"
             />
             <p className="text-center text-xl font-semibold">{item.title}</p>
             <p className="text-center">{item.description}</p>

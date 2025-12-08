@@ -80,7 +80,7 @@ export function CustomersFooter() {
     <>
       {/* header text */}
       <div>
-        <p className="text-2xl px-30 py-2 bg-[#E6F2FF] font-semibold">
+        <p className="text-2xl px-50 py-2 bg-[#E6F2FF] font-semibold">
           ผู้ร่วมสร้างคุณค่า
         </p>
       </div>

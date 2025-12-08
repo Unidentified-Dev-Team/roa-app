@@ -8,7 +8,7 @@ interface OurWorldSectionProps {
 
 export function OurWorldSection({ sectionRef }: OurWorldSectionProps) {
   return (
-    <div className="bg-[#007BFF]/10 py-20 px-38" ref={sectionRef}>
+    <div className="bg-[#007BFF]/10 py-20 px-50" ref={sectionRef}>
       {/* content */}
       <div className="flex h-100 bg-white  border-4 border-[#9A9A9A] relative overflow-visible">
         {/* left panel */}
