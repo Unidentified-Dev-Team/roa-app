@@ -536,9 +536,8 @@ export default function WorkCreditsPage() {
   const [category, setCategory] = useState<string>("");
   const [photoData, setPhotoData] = useState<Photo[]>();
 
-  const searchParams = useSearchParams();
-
   useEffect(() => {
+    const searchParams = useSearchParams();
     const sec = searchParams.get("sec");
     if (sec) {
       setCategory(sec);
