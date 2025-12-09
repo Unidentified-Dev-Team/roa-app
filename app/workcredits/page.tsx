@@ -569,7 +569,7 @@ export default function WorkCreditsPage() {
 
       {/* CATEGORY BUTTONS */}
       {/* <div className="grid grid-cols-3 place-content-evenly px-110 2xl:px-150 justify-around gap-3 mb-8"> */}
-      <div className="flex justify-center flex-wrap gap-4 mb-8 px-150">
+      <div className="flex justify-center flex-wrap gap-4 mb-8 px-100 2xl:px-150">
         {[
           { label: "Consultant", value: "consultant" },
           { label: "Health Drink", value: "health" },
