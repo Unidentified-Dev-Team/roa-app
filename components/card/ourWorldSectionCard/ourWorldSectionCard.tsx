@@ -1,4 +1,3 @@
-"use client";
 import { OurWorldSectionCardProps } from "./interface";
 
 export function OurWorldSectionCard({
@@ -15,6 +14,7 @@ export function OurWorldSectionCard({
         relative 
         cursor-pointer 
         group
+        h-full
       "
     >
       {children}

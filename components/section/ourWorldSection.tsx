@@ -10,13 +10,13 @@ export function OurWorldSection({ sectionRef }: OurWorldSectionProps) {
   return (
     <div className="bg-[#007BFF]/10 py-20 px-50" ref={sectionRef}>
       {/* content */}
-      <div className="flex h-100 bg-white  border-4 border-[#9A9A9A] relative overflow-visible">
+      <div className="flex h-90 2xl:h-100 bg-white  border-4 border-[#9A9A9A] relative overflow-visible">
         {/* left panel */}
         <div className="w-[30%] relative">
           {/* header text */}
           <div className="bg-linear-to-r from-[#007BFF] to-[#9A9A9A] absolute rounded-br-3xl rounded-tl-3xl -top-7 -left-1 border-4 border-[#9A9A9A]">
             <Link href={"ourworld"}>
-              <p className="text-white px-26 py-3 text-2xl font-bold">
+              <p className="text-white px-[90px] py-3 text-2xl font-bold">
                 โลกของเรา
               </p>
             </Link>
@@ -28,7 +28,7 @@ export function OurWorldSection({ sectionRef }: OurWorldSectionProps) {
             </button>
           </div>
           {/* main text */}
-          <p className="text-center text-lg font-semibold pb-26 pt-36 px-6 h-full">
+          <p className="text-center text-lg font-semibold flex flex-col justify-center px-10 h-full">
             เรามุ่งมั่นผสานพลังระหว่าง
             {/* <br /> */}
             “เทคโนโลยี นวัตกรรม และความเชี่ยวชาญ”
@@ -42,7 +42,7 @@ export function OurWorldSection({ sectionRef }: OurWorldSectionProps) {
         </div>
 
         {/* carouesel panel */}
-        <div className="absolute left-[28.5%] -top-4 w-[72%] h-[105%]">
+        <div className="absolute  left-[28.5%] -top-4 w-[72%] h-[105%]">
           <OurWorldCarousel />
         </div>
       </div>

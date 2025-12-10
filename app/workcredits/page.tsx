@@ -171,11 +171,6 @@ const PHOTO_DATA: Record<string, Photo[]> = {
       src: "/images/works/workCredits/consultant/consultant32.jpg",
       alt: "Consultant 32",
     },
-    {
-      id: 33,
-      src: "/images/works/workCredits/consultant/consultant33.jpg",
-      alt: "Consultant 33",
-    },
   ],
 
   health: [

@@ -83,16 +83,21 @@ export default function ConstructionPage() {
               {/* horizontal line */}
               <div className="border mx-10"></div>
               <div>
-                <p className="text-center font-bold text-xl my-6">
+                <p className="text-center font-bold text-xl mb-3 mt-6">
                   สนใจคอร์สติดต่อ
                 </p>
                 <a
-                  className="bg-[#3975EA] flex items-center justify-center rounded-full border border-white gap-1 mx-[150px] 2xl:mx-[250px] py-1"
+                  className="bg-[#1877F2] flex items-center justify-center rounded-full border border-white mx-[130px] 2xl:mx-[240px] py-2"
                   href="https://www.facebook.com/derek.cough"
                   target="_blank"
                 >
-                  <img src={"/images/facebook.png"} className="size-10" />
-                  <p className="text-white text-lg">Pathum Wat</p>
+                  <img
+                    src={"/images/facebook.png"}
+                    className="size-9 mr-5 -translate-y-1"
+                  />
+                  <p className="text-white text-lg -translate-x-2">
+                    Pathum Wat
+                  </p>
                 </a>
               </div>
             </div>

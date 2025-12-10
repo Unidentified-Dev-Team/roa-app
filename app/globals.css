@@ -1,3 +1,4 @@
+@import "react-multi-carousel/lib/styles.css";
 @import "tailwindcss";
 
 :root {
@@ -43,4 +44,8 @@ body {
   width: max-content;
   animation: slide 10s linear infinite;
   /* padding-left: 4.8rem; */
+}
+
+.react-multi-carousel-item {
+  min-width: 248px !important;
 }

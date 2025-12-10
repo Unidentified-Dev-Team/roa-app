@@ -51,15 +51,20 @@ export function OurWorldCarousel() {
         autoPlay
         arrows={false}
         containerClass="carousel-container h-full"
-        itemClass="px-1"
+        itemClass="carousel-item px-1"
         responsive={{
-          largeDesktop: {
-            breakpoint: { max: 4000, min: 1900 },
+          desktop: {
+            breakpoint: { max: 3000, min: 1024 },
             items: 3,
           },
-          midDesktop: { breakpoint: { max: 1440, min: 1024 }, items: 3 },
-          tablet: { breakpoint: { max: 1024, min: 640 }, items: 2 },
-          mobile: { breakpoint: { max: 640, min: 0 }, items: 1 },
+          tablet: {
+            breakpoint: { max: 1024, min: 640 },
+            items: 2,
+          },
+          mobile: {
+            breakpoint: { max: 640, min: 0 },
+            items: 1,
+          },
         }}
         afterChange={(prev, { currentSlide }) =>
           setCurrent(currentSlide % sections.length)
@@ -73,7 +78,7 @@ export function OurWorldCarousel() {
             >
               <img
                 src={item.imagePath}
-                className="object-cover w-full h-60 sm:h-72 md:h-80 lg:h-105 rounded-xl"
+                className="object-cover w-full h-60 sm:h-72 md:h-80 lg:h-92 2xl:h-105 rounded-xl"
               />
             </OurWorldSectionCard>
           </div>
