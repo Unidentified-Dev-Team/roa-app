@@ -174,10 +174,10 @@ export default function ImprovementPage() {
 
       <div className="mt-8 px-75 2xl:px-120">
         <p className="text-center text-lg">สนใจคอร์สติดต่อที่เฟชบุ๊ค</p>
-        <div className="border mx-[300px] 2xl:mx-[350px] my-2"></div>
+        <div className="border mx-auto w-[250px]  my-2"></div>
         {/* facebook link */}
         <a
-          className="bg-[#1877F2] flex items-center justify-center rounded-full border border-white gap-1 mx-[320px] 2xl:mx-[370px] py-1"
+          className="bg-[#1877F2] flex items-center justify-center mx-auto rounded-full border border-white gap-1  w-[25%] py-1"
           href="https://www.facebook.com/derek.cough"
           target="_blank"
         >

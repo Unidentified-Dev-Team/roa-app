@@ -87,7 +87,7 @@ export default function ConstructionPage() {
                   สนใจคอร์สติดต่อ
                 </p>
                 <a
-                  className="bg-[#1877F2] flex items-center justify-center rounded-full border border-white mx-[130px] 2xl:mx-[240px] py-2"
+                  className="bg-[#1877F2] flex items-center justify-center rounded-full border border-white w-[40%] mx-auto py-2"
                   href="https://www.facebook.com/derek.cough"
                   target="_blank"
                 >
