@@ -25,7 +25,7 @@ export default function InnovationPage() {
         </p>
 
         {/* main content */}
-        <div className="flex px-70 2xl:px-110 my-12">
+        <div className="flex gap-5 px-70 2xl:px-110 my-6">
           <div className="w-1/2">
             <img
               src="/images/works/innovation/14.png"

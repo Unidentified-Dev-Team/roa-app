@@ -564,7 +564,7 @@ export default function WorkCreditsPage() {
 
       {/* CATEGORY BUTTONS */}
       {/* <div className="grid grid-cols-3 place-content-evenly px-110 2xl:px-150 justify-around gap-3 mb-8"> */}
-      <div className="flex justify-center flex-wrap gap-4 mb-8 px-100 2xl:px-150">
+      <div className="flex justify-center flex-wrap gap-4 mb-8 px-80 2xl:px-[30%]">
         {[
           { label: "Consultant", value: "consultant" },
           { label: "Health Drink", value: "health" },
@@ -606,18 +606,18 @@ export default function WorkCreditsPage() {
       </div>
 
       {/* GRID */}
-      <section className="grid grid-cols-2 gap-4 place-items-center px-60 2xl:px-70 mb-20">
+      <section className="grid grid-cols-2 gap-4 px-50 mb-20">
         {photoData &&
           photoData.map((p) => (
             <article
               key={p.id}
-              className="relative h-[250px] w-[450px] 2xl:h-[450px] 2xl:w-[650px] rounded-2xl overflow-hidden shadow-sm transition"
+              className="relative h-[250px] 2xl:h-[450px] w-full rounded-2xl overflow-hidden shadow-sm transition"
               onClick={() => setActive(p)}
             >
               <img
                 src={p.src}
                 alt={p.alt ?? ""}
-                className="object-cover h-[250px] w-[450px] 2xl:h-[450px] 2xl:w-[650px] rounded-2xl"
+                className="object-cover h-full w-full rounded-2xl"
               />
             </article>
           ))}

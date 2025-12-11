@@ -91,7 +91,7 @@ export default function ImprovementPage() {
       </p>
 
       {/* course grid */}
-      <div className="grid grid-cols-2 gap-3 px-75 2xl:px-120">
+      <div className="grid grid-cols-2 gap-5 px-50">
         {courses.map(
           (
             {
@@ -107,7 +107,7 @@ export default function ImprovementPage() {
           ) => (
             <Link href={link} key={index} className="relative">
               <div
-                className={` h-[350px] w-[410px] 2xl:h-[400px] 2xl:w-[460px] mx-auto rounded-xl relative ${customCss} group overflow-hidden`}
+                className={`h-[400px]  2xl:h-[500px] w-full rounded-xl relative ${customCss} group overflow-hidden`}
               >
                 {/* title */}
                 <p className="text-white text-xl absolute left-5 bottom-15 z-3 group-hover:hidden">
