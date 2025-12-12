@@ -54,7 +54,13 @@ export default function ConstructionPage() {
             />
           </div>
         </div>
-
+        <div className="w-sm my-10 mx-auto bg-[#3975EA] rounded-4xl border border-white shadow-sm shadow-black">
+          <Link href={"/improvement"}>
+            <p className="text-center text-white round-3xl text-2xl py-3">
+              ต้องการพัฒนาศักยภาพ?
+            </p>
+          </Link>
+        </div>
         {/* works */}
         <p className="text-center font-bold text-2xl mb-4">
           ผลงานจากความมุ่งมั่น
