@@ -9,7 +9,7 @@ export default function ConstructionPage() {
       <SectionHeader
         imageUrl="/images/courseImages/16.2.png"
         title="หัวข้อปิดงบ สำหรับคนทำเป็นจนถึง GL/Reconcile"
-        imageStyle="translate-y-[-620px]"
+        imageStyle="translate-y-[-30%] xl:translate-y-[-55%] 2xl:translate-y-[-55%]"
       />
 
       <div className="bg-linear-to-b from-white to-white via-[#007BFF]/15">
@@ -58,7 +58,7 @@ export default function ConstructionPage() {
               <div className="flex gap-4 pl-20 my-10">
                 <img src={"/images/money.png"} className="size-12" />
                 <p className="font-bold text-xl">
-                  สิ่งที่จะได้เรียนรู้
+                  ราคาคอร์ส
                   <br />
                   <span className="font-normal">3,210 บาท (รวมภาษีแล้ว) </span>
                 </p>
@@ -73,12 +73,18 @@ export default function ConstructionPage() {
               </div>
               {/* horizontal line */}
               <div className="border mx-10"></div>
+              <Link
+                className=" flex items-center mt-6 justify-center rounded-full w-[10vw] mx-auto py-2 text-lg border border-[#007BFF]"
+                href={"/improvement"}
+              >
+                ดูคอร์สอื่นๆ
+              </Link>
               <div>
                 <p className="text-center font-bold text-xl mb-3 mt-6">
                   สนใจคอร์สติดต่อ
                 </p>
                 <a
-                  className="bg-[#1877F2] flex items-center justify-center rounded-full border border-white w-[40%] mx-auto py-2"
+                  className="bg-[#1877F2] flex items-center justify-center rounded-full border border-white w-[15vw] mx-auto py-2"
                   href="https://www.facebook.com/derek.cough"
                   target="_blank"
                 >
@@ -94,14 +100,6 @@ export default function ConstructionPage() {
             </div>
           </div>
         </div>
-      </div>
-      <div className="flex justify-center my-10">
-        <Link
-          href={"/improvement"}
-          className="rounded-tr-3xl rounded-bl-3xl px-4 py-2 text-xl border-1 border-[#007BFF] font-medium bg-white text-center"
-        >
-          ดูคอร์สอื่นๆ
-        </Link>
       </div>
     </>
   );
