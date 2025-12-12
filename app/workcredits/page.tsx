@@ -555,7 +555,7 @@ export default function WorkCreditsPage() {
       </div>
 
       <div className="flex justify-center mb-6">
-        <p className="text-sm text-gray-600 text-center">
+        <p className="font-semibold text-gray-600 text-center">
           ผลงานจากแรงมุ่งมั่นที่เราตั้งใจทำมาโดยตลอดการเดินทาง
           <br />
           จะถูกบันทึกเป็นความทรงจำและเป็นหนึ่งเดียวกันกับเรา

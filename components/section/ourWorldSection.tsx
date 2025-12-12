@@ -30,11 +30,12 @@ export function OurWorldSection({ sectionRef }: OurWorldSectionProps) {
           {/* main text */}
           <p className="text-center text-lg font-semibold flex flex-col justify-center px-10 h-full">
             เรามุ่งมั่นผสานพลังระหว่าง
-            {/* <br /> */}
+            <br className="" />
             “เทคโนโลยี นวัตกรรม และความเชี่ยวชาญ”
-            {/* <br /> */}
-            เพื่อสร้างสรรค์โครงสร้างพื้นฐานและโซลูชันอัจฉริยะ
-            {/* <br /> */}
+            <br />
+            เพื่อสร้างสรรค์โครงสร้างพื้นฐาน
+            <br />
+            และโซลูชันอัจฉริยะ
             ที่ยกระดับคุณภาพชีวิตและขับเคลื่อนโลกธุรกิจให้ก้าว
             {/* <br /> */}
             ไปข้างหน้า
