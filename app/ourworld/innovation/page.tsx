@@ -9,6 +9,7 @@ export default function InnovationPage() {
         imageUrl="/images/innovation.png"
         title="Innovation Check Up"
         description="กลุ่มด้านเทคโนโลยี นวัตกรรม"
+        imageStyle="translate-y-[-30%] xl:translate-y-[-30%]"
       />
 
       <div className="mt-10">

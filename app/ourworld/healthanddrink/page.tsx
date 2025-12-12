@@ -7,9 +7,10 @@ export default function ConstructionPage() {
     <>
       {/* header */}
       <SectionHeader
-        imageUrl="/images/healthanddrink.png"
+        imageUrl="/images/healthanddrink.jpg"
         title="Health Drink"
         description="เครื่องดื่มด้านสุขภาพและอาหารเพื่อสุขภาพ"
+        imageStyle="translate-y-[-30%]"
       />
 
       <div className="mt-10">
