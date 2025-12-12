@@ -24,13 +24,13 @@ export default function OurWorldPage() {
     {
       title: "Health and Drink",
       description: "กลุ่มธุรกิจด้านสุขภาพและเครื่องดื่ม",
-      imagePath: "/images/healthanddrink.png",
+      imagePath: "/images/healthanddrink.jpg",
       path: "/ourworld/healthanddrink",
     },
     {
       title: "Organizer",
       description: "กลุ่มธุรกิจด้านการจัดงาน",
-      imagePath: "/images/organizer.png",
+      imagePath: "/images/organizer.jpg",
       path: "/ourworld/organizer",
     },
   ];
@@ -51,9 +51,9 @@ export default function OurWorldPage() {
       </p>
 
       {/* image grid */}
-      <div className="flex flex-wrap justify-center gap-5 my-10">
+      <div className="flex flex-wrap justify-center gap-5 my-10 px-50">
         {sections.map(({ title, description, path }, index) => (
-          <Link href={path} key={index}>
+          <Link href={path} key={index} className="w-[49%]">
             <div
               className={`
               overflow-hidden 
@@ -62,10 +62,8 @@ export default function OurWorldPage() {
               cursor-pointer 
               group
               overflow-hidden
-              2xl:w-[750px]
-              2xl:h-[500px]
-              md:w-[500px]
-              md:h-[350px]
+              h-full
+              w-full
               `}
             >
               {

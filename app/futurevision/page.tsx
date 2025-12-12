@@ -15,7 +15,7 @@ export default function FutureVisionPage() {
       {/* HERO IMAGE */}
       <section className="relative w-full h-[380px] md:h-[480px]">
         <Image
-          src="/images/intothefuture/futurebg.png"
+          src="/images/intothefuture/futurebg.jpg"
           alt="future vision"
           fill
           className="object-cover"
@@ -45,15 +45,15 @@ export default function FutureVisionPage() {
         {/* 3 FEATURE CARDS */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12 px-[200px]">
           <FeatureCard
-            img="/images/intothefuture/future1.png"
+            img="/images/intothefuture/future1.jpg"
             title="เป็นผู้นำด้านการเปลี่ยนแปลง"
           />
           <FeatureCard
-            img="/images/intothefuture/future2.png"
+            img="/images/intothefuture/future2.jpg"
             title="เป็นผู้พัฒนาไอเดียสู่ต้นแบบความเลิศล้ำ"
           />
           <FeatureCard
-            img="/images/intothefuture/future3.png"
+            img="/images/intothefuture/future3.jpg"
             title="เป็นผู้นำด้าน Innovation Digital Mindset"
           />
         </div>

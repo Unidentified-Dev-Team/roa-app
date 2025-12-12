@@ -14,9 +14,7 @@ export function SectionHeader({
       {/* Background Image */}
       <img
         src={imageUrl}
-        className={`w-full min-h-full object-cover translate-y-[-300px] ${
-          imageStyle || ""
-        }`}
+        className={`w-full min-h-full object-cover ${imageStyle || ""}`}
       />
 
       {/* Text overlay */}

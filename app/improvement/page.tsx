@@ -91,7 +91,7 @@ export default function ImprovementPage() {
       </p>
 
       {/* course grid */}
-      <div className="grid grid-cols-2 gap-3 px-75 2xl:px-120">
+      <div className="grid grid-cols-2 gap-5 px-50">
         {courses.map(
           (
             {
@@ -107,7 +107,7 @@ export default function ImprovementPage() {
           ) => (
             <Link href={link} key={index} className="relative">
               <div
-                className={` h-[350px] w-[410px] 2xl:h-[400px] 2xl:w-[460px] mx-auto rounded-xl relative ${customCss} group overflow-hidden`}
+                className={`h-[400px]  2xl:h-[500px] w-full rounded-xl relative ${customCss} group overflow-hidden`}
               >
                 {/* title */}
                 <p className="text-white text-xl absolute left-5 bottom-15 z-3 group-hover:hidden">
@@ -174,15 +174,18 @@ export default function ImprovementPage() {
 
       <div className="mt-8 px-75 2xl:px-120">
         <p className="text-center text-lg">สนใจคอร์สติดต่อที่เฟชบุ๊ค</p>
-        <div className="border mx-[300px] 2xl:mx-[350px] my-2"></div>
+        <div className="border mx-auto w-[250px]  my-2"></div>
         {/* facebook link */}
         <a
-          className="bg-[#3975EA] flex items-center justify-center rounded-full border border-white gap-1 mx-[320px] 2xl:mx-[370px] py-1"
+          className="bg-[#1877F2] flex items-center justify-center mx-auto rounded-full border border-white gap-1  w-[25%] py-1"
           href="https://www.facebook.com/derek.cough"
           target="_blank"
         >
-          <img src={"/images/facebook.png"} className="size-10" />
-          <p className="text-white text-lg">Pathum Wat</p>
+          <img
+            src={"/images/facebook.png"}
+            className="size-9 mr-5 -translate-y-1"
+          />
+          <p className="text-white text-lg -translate-x-2">Pathum Wat</p>
         </a>
         <p className="text-2xl font-bold text-center my-6">ผลงานการร่วมคอร์ส</p>
       </div>
@@ -235,7 +238,7 @@ export default function ImprovementPage() {
               src={
                 "/images/improvementImages/487882205_3932532347015513_8964019100023339778_n_0.jpg"
               }
-              className="h-full w-[300px] rounded-3xl object-cover"
+              className="h-[230px] w-[300px] rounded-3xl object-cover"
             />
             <img
               src={"/images/improvementImages/20210712_103527_0.jpg"}
@@ -243,11 +246,11 @@ export default function ImprovementPage() {
             />
             <img
               src={"/images/improvementImages/IMG_3618_0.jpg"}
-              className="h-full  rounded-3xl object-cover object-[20%_0%]"
+              className="h-[270px]  rounded-3xl object-cover object-[20%_0%]"
             />
             <img
               src={"/images/improvementImages/IMG_2588_0.jpg"}
-              className="h-full rounded-3xl object-cover"
+              className="h-[270px] rounded-3xl object-cover"
             />
           </div>
         </div>
