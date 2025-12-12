@@ -10,7 +10,7 @@ export function IntroSection({ onClick }: IntroSectionProps) {
       {/* backgroun image */}
       <img
         className="w-full h-full z-0 absolute"
-        src={"/images/introbackgroundimage.png"}
+        src={"/images/introbackgroundimage.jpg"}
       />
       {/* background image shadow mask */}
       <div
@@ -20,7 +20,7 @@ export function IntroSection({ onClick }: IntroSectionProps) {
       <p className="text-center mx-auto text-4xl font-bold mb-2 bg-linear-to-r from-[#007BFF] via-[#D9D9D9] to-[#007BFF] text-transparent bg-clip-text z-20">
         ต้นทางของแรงบันดาลใจ
       </p>
-      <p className="text-center mb-4 font-semibold z-20">
+      <p className="text-center mb-4 text-lg font-semibold z-20">
         บริษัท โรจน์วัฒนเทวา จำกัด (“บริษัท”) ได้ก่อตั้งในปี 2568
         จวบจนถึงปัจจุบัน ซึ่งก่อตั้งจากเด็กรุ่นใหม่ <br />
         ในยุคที่มีความสามารถด้าน Digital Business and Inonovation

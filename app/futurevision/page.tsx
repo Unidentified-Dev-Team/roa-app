@@ -34,7 +34,7 @@ export default function FutureVisionPage() {
         <p className="text-2xl text-center font-extrabold">
           จุดมุ่งหมายทางธุรกิจ
         </p>
-        <p className="mt-4 text-center text-sm text-gray-700 leading-6 max-w-3xl mx-auto">
+        <p className="mt-4 text-center font-semibold text-gray-700 leading-6 max-w-3xl mx-auto">
           ให้บริการและคุณภาพต่อการเรียนรู้ เพิ่มพูนมูลค่าธุรกิจ
           สร้างประโยชน์ต่อสังคมทรัพยากรและสิ่งแวดล้อม อย่างคุ้มค่า
           เพิ่มคุณภาพต่อชีวิต ด้วยประสิทธิภาพด้านเทคโนโลยี

@@ -34,8 +34,8 @@ function TextWithIcon({
 export default function ContactPage() {
   return (
     <div className="px-50 mt-18 bg-gradient-to-b from-white via-[#007BFF]/15 to-white">
-      <p className="text-center text-3xl font-bold">ติดต่อเรา</p>
-      <p className="text-center mb-10">
+      <p className="text-center text-3xl font-bold mb-4">ติดต่อเรา</p>
+      <p className="text-center mb-10 font-semibold">
         หากคุณต้องการสอบถามข้อมูลเพิ่มเติม แนะนำ ติชม
         หรือประสานงานกับหน่วยงานภายใน
         <br /> สามารถติดต่อเราได้ผ่านช่องทางดังต่อไปนี้
@@ -68,7 +68,7 @@ export default function ContactPage() {
             ดินแดง
             <br /> กรุงเทพมหานคร ดินแดง ดินแดง กรุงเทพมหานคร 10400 ประเทศไทย
           </p>
-          <div className="flex flex-col gap-3">
+          <div className="flex flex-col gap-3 mt-4">
             <TextWithIcon
               icon={"/images/facebook.png"}
               text={"บริษัทโรจน์วัฒนเทวาจำกัด"}

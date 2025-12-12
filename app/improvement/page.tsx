@@ -177,7 +177,7 @@ export default function ImprovementPage() {
         <div className="border mx-auto w-[250px]  my-2"></div>
         {/* facebook link */}
         <a
-          className="bg-[#1877F2] flex items-center justify-center mx-auto rounded-full border border-white gap-1  w-[25%] py-1"
+          className="bg-[#1877F2] flex items-center justify-center rounded-full border border-white w-[15vw] mb-4 mx-auto py-2"
           href="https://www.facebook.com/derek.cough"
           target="_blank"
         >

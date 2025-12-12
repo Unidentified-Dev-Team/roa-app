@@ -66,7 +66,7 @@ export default function ConstructionPage() {
               <div className="flex gap-4 pl-20 my-10">
                 <img src={"/images/chronometer.png"} className="size-12" />
                 <p className="font-bold text-xl">
-                  สิ่งที่จะได้เรียนรู้
+                  ระยะเวลาคอร์ส
                   <br />
                   <span className="font-normal">6 ชั่วโมง</span>
                 </p>
@@ -84,7 +84,7 @@ export default function ConstructionPage() {
                   สนใจคอร์สติดต่อ
                 </p>
                 <a
-                  className="bg-[#1877F2] flex items-center justify-center rounded-full border border-white w-[15vw] mx-auto py-2"
+                  className="bg-[#1877F2] flex items-center justify-center rounded-full border border-white w-[15vw] mb-4 mx-auto py-2"
                   href="https://www.facebook.com/derek.cough"
                   target="_blank"
                 >
