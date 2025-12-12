@@ -62,7 +62,11 @@ export function NavBar() {
         {/* navigations */}
         <div className="flex gap-5 items-center">
           {navLinks.map((link) => (
-            <Link href={link.link} className="font-bold" key={link.name}>
+            <Link
+              href={link.link}
+              className="font-bold transition delay-100 duration-200 ease-in-out hover:scale-110"
+              key={link.name}
+            >
               {link.name}
             </Link>
           ))}

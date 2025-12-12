@@ -7,9 +7,10 @@ export default function ConstructionPage() {
     <>
       {/* header */}
       <SectionHeader
-        imageUrl="/images/organizer.png"
+        imageUrl="/images/organizer.jpg"
         title="Organizer"
         description="ออแกไนซ์/งานเอ็กซิบิชัน/จำหน่ายพื้นที่ร้านค้า"
+        imageStyle="translate-y-[-30%] xl:translate-y-[-45%]"
       />
 
       <div className="mt-10">
