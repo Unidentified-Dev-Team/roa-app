@@ -28,7 +28,7 @@ export default function InnovationPage() {
         <div className="flex gap-5 px-70 2xl:px-110 my-6">
           <div className="w-1/2">
             <img
-              src="/images/works/innovation/14.png"
+              src="/images/works/innovation/14.jpg"
               className="mx-auto w-100 h-110  2xl:w-120 2xl:h-130 object-cover rounded-tl-3xl"
             />
             <p className="text-center font-semibold text-xl my-8">

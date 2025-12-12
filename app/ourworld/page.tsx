@@ -24,13 +24,13 @@ export default function OurWorldPage() {
     {
       title: "Health and Drink",
       description: "กลุ่มธุรกิจด้านสุขภาพและเครื่องดื่ม",
-      imagePath: "/images/healthanddrink.png",
+      imagePath: "/images/healthanddrink.jpg",
       path: "/ourworld/healthanddrink",
     },
     {
       title: "Organizer",
       description: "กลุ่มธุรกิจด้านการจัดงาน",
-      imagePath: "/images/organizer.png",
+      imagePath: "/images/organizer.jpg",
       path: "/ourworld/organizer",
     },
   ];

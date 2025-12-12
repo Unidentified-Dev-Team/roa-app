@@ -10,6 +10,7 @@ export default function ConstructionPage() {
         imageUrl="/images/construction.png"
         title="Construction"
         description="กลุ่มผู้รับเหมาและการก่อสร้าง"
+        imageStyle="translate-y-[-30%] xl:translate-y-[-40%]"
       />
 
       <div className="mt-10">
@@ -50,7 +51,7 @@ export default function ConstructionPage() {
               ทุกความต้องการ
             </p>
             <img
-              src="/images/works/construction/18.png"
+              src="/images/works/construction/18.jpg"
               className="mx-auto w-100 h-110 2xl:w-120 2xl:h-130 object-cover rounded-br-3xl"
             />
           </div>
