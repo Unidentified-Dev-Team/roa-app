@@ -17,7 +17,7 @@ export function IntroSection({ onClick }: IntroSectionProps) {
         className={`w-full h-full absolute top-0 left-0 opacity-20 ring-2 bg-[#007BFF]/25 p-6 rounded-lg inset-shadow-md`}
       ></div>
       {/* texts */}
-      <p className="text-center mx-auto text-4xl font-bold mb-2 bg-linear-to-r from-[#007BFF] via-[#D9D9D9] to-[#007BFF] text-transparent bg-clip-text z-20">
+      <p className="text-center mx-auto text-4xl font-bold mb-2 bg-[#007BFF] text-transparent bg-clip-text z-20">
         ต้นทางของแรงบันดาลใจ
       </p>
       <p className="text-center mb-4 text-lg font-semibold z-20">

@@ -42,7 +42,7 @@ export default function OurWorldPage() {
         <p className="text-center mx-3 text-3xl font-bold">โลกของเรา</p>
         <div className="w-[60px] border-t-2 border-black/50"></div>
       </div>
-      <p className="text-center">
+      <p className="text-center font-semibold">
         เราสร้างสรรค์โซลูชันครบวงจร จากโครงสร้างสู่ธุรกิจและนวัตกรรม
         <br />
         ด้วยความเชี่ยวชาญในหลากหลายสาขา
