@@ -7,7 +7,7 @@ export default function ConstructionPage() {
     <>
       {/* header */}
       <SectionHeader
-        imageUrl="/images/courseImages/16.1.png"
+        imageUrl="/images/courseImages/16.1.jpg"
         title="สอนตั้งแต่เริ่มต้นจนถึงปิดงบสำหรับคนที่ยังไม่เป็นตั้งแต่เริ่ม"
         imageStyle="translate-y-[-30%] xl:translate-y-[-55%] 2xl:translate-y-[-55%]"
       />

@@ -7,9 +7,9 @@ export default function ConstructionPage() {
     <>
       {/* header */}
       <SectionHeader
-        imageUrl="/images/courseImages/16.3.png"
+        imageUrl="/images/courseImages/16.3.jpg"
         title="Management Accounting and Finace"
-        imageStyle="translate-y-[-30%] xl:translate-y-[-55%] 2xl:translate-y-[-55%]"
+        imageStyle="translate-y-[-20%] 2xl:translate-y-[-35%]"
       />
 
       <div className="bg-linear-to-b from-white to-white via-[#007BFF]/15">
