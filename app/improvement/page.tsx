@@ -15,7 +15,7 @@ export default function ImprovementPage() {
         "-TurnOver",
         "-และอีก 10 เรื่องที่คุณต้องรู้",
       ],
-      imageUrl: "/images/courseImages/16.3.png",
+      imageUrl: "/images/courseImages/16.3.jpg",
       customCss: "bg-[#FFAC9A]",
       link: "/improvement/accountandfinancecourse",
     },
@@ -32,7 +32,7 @@ export default function ImprovementPage() {
         "-งบกำไรขาดทุน",
         "-และอีก 8 สิ่งที่คุณต้องรู้",
       ],
-      imageUrl: "/images/courseImages/16.1.png",
+      imageUrl: "/images/courseImages/16.1.jpg",
       customCss: "bg-[#A8FFB2]",
       link: "/improvement/beginnercourse",
     },
@@ -48,7 +48,7 @@ export default function ImprovementPage() {
         "-งานธนาคาร/เดินบัญชีเช็ค/ติดตามยอด",
         "-และอีกหลายเรื่องที่คุณต้องรู้",
       ],
-      imageUrl: "/images/courseImages/16.4.png",
+      imageUrl: "/images/courseImages/16.4.jpg",
       customCss: "bg-[#FFA9DD]",
       link: "/improvement/financeandbusinesscourse",
     },
@@ -64,7 +64,7 @@ export default function ImprovementPage() {
         "-งบดุล",
         "-และอีก 3 สิ่งที่คุณต้องรู้",
       ],
-      imageUrl: "/images/courseImages/16.2.png",
+      imageUrl: "/images/courseImages/16.2.jpg",
       customCss: "bg-[#73F3FF]",
       link: "/improvement/amaturecourse",
     },
@@ -107,7 +107,7 @@ export default function ImprovementPage() {
           ) => (
             <Link href={link} key={index} className="relative">
               <div
-                className={`h-[400px]  2xl:h-[500px] w-full rounded-xl relative ${customCss} group overflow-hidden`}
+                className={`h-[400px] 2xl:h-[500px] w-full rounded-xl relative group overflow-hidden`}
               >
                 {/* title */}
                 <p className="text-white text-xl absolute left-5 bottom-15 z-3 group-hover:hidden">
@@ -118,7 +118,7 @@ export default function ImprovementPage() {
                 </p>
 
                 {/* image */}
-                <img src={imageUrl} className="absolute w-full z-0 bottom-10" />
+                <img src={imageUrl} className="absolute w-full h-full z-0 " />
 
                 {/* shadow mask */}
                 <div
