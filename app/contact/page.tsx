@@ -64,19 +64,16 @@ export default function ContactPage() {
         <div className="my-auto">
           <p className="text-2xl">ที่ตั้งสำนักงาน</p>
           <p>
-            เลขที่ 17 อาคาร อินทเวนตี้เพลซ ชั้นที่ 1 ซอย อินทามระ 20<br /> 
+            เลขที่ 17 อาคาร อินทเวนตี้เพลซ ชั้นที่ 1 ซอย อินทามระ 20
+            <br />
             ถนนสุทธิสาร แขวงดินแดง เขตดินแดง กรุงเทพมหานคร 10400 ประเทศไทย
           </p>
           <div className="flex flex-col gap-3 mt-4">
-            <TextWithIcon
-              icon={"/images/facebook.png"}
-              text={"บริษัทโรจน์วัฒนเทวาจำกัด"}
-            />
-            <TextWithIcon icon={"/images/line.png"} text={"@roa.ltd"} />
-
+            <TextWithIcon icon={"/images/facebook.png"} text={"ROA"} />
+            <TextWithIcon icon={"/images/line.png"} text={"ID: 0719999"} />
             <TextWithIcon
               icon={"/images/unreadmail.svg"}
-              text={"roa@gmail.com"}
+              text={"roa.co.th@gmail.com"}
               gradient="from-[#FEF7FF] via-[#007BFF] to-[#989499]"
             />
             <TextWithIcon
