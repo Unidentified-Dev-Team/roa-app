@@ -77,7 +77,7 @@ export function CustomersFooter() {
     },
   ];
   return (
-    <>
+    <div className="hidden md:block">
       {/* header text */}
       <div>
         <p className="text-2xl px-50 py-2 bg-[#E6F2FF] font-semibold">
@@ -93,6 +93,6 @@ export function CustomersFooter() {
           ))}
         </div>
       </div>
-    </>
+    </div>
   );
 }

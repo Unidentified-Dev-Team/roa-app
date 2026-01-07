@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { OurWorldCarousel } from "../carousel/ourWorldCarousel/ourWorldCarousel";
 import { Ref } from "react";
+import { OurWorldMobileCarousel } from "../carousel/ourWorldMobileCarousel/ourWorldMobileCarousel";
 
 interface OurWorldSectionProps {
   sectionRef: Ref<HTMLDivElement>;
@@ -8,11 +9,33 @@ interface OurWorldSectionProps {
 
 export function OurWorldSection({ sectionRef }: OurWorldSectionProps) {
   return (
-    <div className="bg-[#007BFF]/10 py-20 px-50" ref={sectionRef}>
-      {/* content */}
-      <div className="flex h-90 2xl:h-100 bg-white  border-4 border-[#9A9A9A] relative overflow-visible">
+    <div className="bg-[#007BFF]/10 md:py-20 md:px-50" ref={sectionRef}>
+      {/* mobile content */}
+      <div className="block md:hidden">
+        {/* header */}
+        <div className="bg-gradient-to-r from-[#007BFF] to-[#A9A9A9] py-4 border-y-4 border-[#A9A9A9]">
+          <p className="text-center text-white   text-2xl font-semibold">
+            โลกของเรา
+          </p>
+        </div>
+
+        {/* carouesel */}
+        <div>
+          <p className="text-center font-semibold my-4 px-4">
+            เรามุ่งมั่นผสานพลังระหว่าง “เทคโนโลยี นวัตกรรม และความเชี่ยวชาญ”
+            เพื่อสร้างสรรค์โครงสร้างพื้นฐาน
+            และโซลูชันอัจฉริยะที่ยกระดับคุณภาพชีวิต
+            และขับเคลื่อนโลกธุรกิจให้ก้าวไปข้างหน้า
+          </p>
+
+          <OurWorldMobileCarousel />
+        </div>
+      </div>
+
+      {/*desktop content */}
+      <div className="flex h-90 2xl:h-100 bg-white  border-4 border-[#9A9A9A] relative overflow-visible hidden sm:block">
         {/* left panel */}
-        <div className="w-[30%] relative">
+        <div className="w-[30%] h-full relative">
           {/* header text */}
           <div className="bg-linear-to-r from-[#007BFF] to-[#9A9A9A] absolute rounded-br-3xl rounded-tl-3xl -top-7 -left-1 border-4 border-[#9A9A9A]">
             <Link href={"ourworld"}>
@@ -30,7 +53,7 @@ export function OurWorldSection({ sectionRef }: OurWorldSectionProps) {
           {/* main text */}
           <p className="text-center text-lg font-semibold flex flex-col justify-center px-10 h-full">
             เรามุ่งมั่นผสานพลังระหว่าง
-            <br className="" />
+            <br />
             “เทคโนโลยี นวัตกรรม และความเชี่ยวชาญ”
             <br />
             เพื่อสร้างสรรค์โครงสร้างพื้นฐาน
