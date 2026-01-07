@@ -19,35 +19,35 @@ export function ValueSection() {
   ];
 
   return (
-    <div className="min-w-full py-18 px-50">
+    <div className="min-w-full py-18 md:px-50">
       {/* header with line */}
       <div className="flex justify-center items-center mb-4">
-        <div className="w-[60px] border-t-2 border-black/50"></div>
-        <p className="text-center mx-3 text-3xl font-bold">คุณค่าแก่สังคม</p>
-        <div className="w-[60px] border-t-2 border-black/50"></div>
+        <div className="w-[40px] md:w-[60px] border-t-2 border-black/50"></div>
+        <p className="text-center mx-3 text-2xl md:text-3xl font-bold">
+          คุณค่าแก่สังคม
+        </p>
+        <div className="w-[40px] md:w-[60px] border-t-2 border-black/50"></div>
       </div>
 
       {/* descriptions */}
-      <p className="text-center mb-4 text-lg">
+      <p className="text-center px-6 md:px-60 mb-6 text-lg">
         เราใช้ความเชี่ยวชาญด้านเทคโนโลยีและนวัตกรรม
         เพื่อสร้างผลลัพธ์ที่เป็นประโยชน์ต่อผู้คนและสิ่งแวดล้อม
-        <br />
         เป้าหมายของเราไม่เพียงแค่สร้างโครงสร้างที่แข็งแรง แต่ยังสร้าง “คุณค่า”
-        ที่คงอยู่ในสังคมอย่างยั่งยืน
-        <br />
-        เพราะเราเชื่อว่าเทคโนโลยีจะมีความหมาย ก็ต่อเมื่อมันทำให้ชีวิตผู้คนดีขึ้น
+        ที่คงอยู่ในสังคมอย่างยั่งยืน เพราะเราเชื่อว่าเทคโนโลยีจะมีความหมาย
+        ก็ต่อเมื่อมันทำให้ชีวิตผู้คนดีขึ้น
       </p>
 
       {/* details */}
-      <div className="flex justify-between gap-8">
+      <div className="flex flex-col md:flex-row justify-between gap-8">
         {valueItems.map((item, index: number) => (
-          <div key={index} className="w-[700px]">
+          <div key={index}>
             <img
               src={item.imageUrl}
-              className="w-[300] 2xl:w-[500] h-[410] 2xl:h-[610] mb-3 rounded-b-2xl rounded-tr-4xl object-cover mx-auto"
+              className="w-[200] h-[300] md:w-[300] 2xl:w-[500] md:h-[410] 2xl:h-[610] mb-3 rounded-b-2xl rounded-tr-4xl object-cover mx-auto"
             />
             <p className="text-center text-xl font-semibold">{item.title}</p>
-            <p className="text-center">{item.description}</p>
+            <p className="text-center px-6 md:px-0">{item.description}</p>
           </div>
         ))}
       </div>
