@@ -8,18 +8,19 @@ export function OurExperience() {
     },
     {
       path: "/images/works/workCredits/consultant/consultant5.jpg",
+      option: "rounded-tr-4xl md:rounded-none",
     },
     {
       path: "/images/works/workCredits/healthdrink/healthdrink28.jpg",
-      option: "rounded-tr-4xl",
+      option: "md:rounded-tr-4xl",
     },
     {
       path: "/images/works/workCredits/exhibition/exhibition8.jpg",
-      option: "rounded-bl-4xl",
+      option: "md:rounded-bl-4xl",
     },
     {
       path: "/images/works/innovation/3.jpg",
-      option: "object-[65%_0%]",
+      option: "object-[65%_0%] rounded-bl-4xl md:rounded-none",
     },
     {
       path: "/images/works/workCredits/healthdrink/healthdrink27.jpg",
@@ -28,22 +29,21 @@ export function OurExperience() {
   ];
 
   return (
-    <div className="min-w-full py-18 px-50 flex flex-col bg-gradient-to-b from-white via-[#007BFF]/15 to-white">
+    <div className="min-w-full py-18 md:px-50 flex flex-col bg-gradient-to-b from-white via-[#007BFF]/15 to-white">
       {/* headers */}
       <p className="text-center mx-3 text-3xl font-bold">เราเคยทำอะไร?</p>
-      <p className="text-center mb-4 text-lg">
-        เราสร้างผลงานที่สะท้อนความเชี่ยวชาญและนวัตกรรม
-        <br />
-        เพื่อขับเคลื่อนคุณภาพชีวิตและสังคมให้ดียิ่งขึ้น
+      <p className="text-center mb-4 text-lg px-4">
+        เราสร้างผลงานที่สะท้อนความเชี่ยวชาญ และนวัตกรรมเพื่อ ขับเคลื่อน
+        คุณภาพชีวิตและสังคมให้ดียิ่งขึ้น
       </p>
 
       {/* images */}
-      <div className="grid grid-cols-3 gap-4 mb-4">
+      <div className="grid grid-cols-2 md:grid-cols-3 gap-2 md:gap-4 mb-4 px-4 md:px-0">
         {imageDatas.map(({ path, option }, index: number) => (
           <img
             key={index}
             src={path}
-            className={`size-104 2xl:size-120 object-cover mx-auto ${option}`}
+            className={`size-40 md:size-104 2xl:size-120 object-cover mx-auto ${option}`}
           />
         ))}
       </div>

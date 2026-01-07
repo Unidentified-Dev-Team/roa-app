@@ -6,10 +6,10 @@ interface IntroSectionProps {
 
 export function IntroSection({ onClick }: IntroSectionProps) {
   return (
-    <div className="py-56 flex flex-col h-screen justify-center relative">
+    <div className="py-56 flex flex-col justify-center relative">
       {/* backgroun image */}
       <img
-        className="w-full h-full z-0 absolute"
+        className="w-full h-full z-0 absolute object-cover"
         src={"/images/introbackgroundimage.jpg"}
       />
       {/* background image shadow mask */}
@@ -17,10 +17,10 @@ export function IntroSection({ onClick }: IntroSectionProps) {
         className={`w-full h-full absolute top-0 left-0 opacity-20 ring-2 bg-[#007BFF]/25 p-6 rounded-lg inset-shadow-md`}
       ></div>
       {/* texts */}
-      <p className="text-center mx-auto text-4xl font-bold mb-2 bg-[#007BFF] text-transparent bg-clip-text z-20">
+      <p className="text-center mx-auto text-2xl md:text-4xl font-bold mb-2 bg-[#007BFF] text-transparent bg-clip-text z-20">
         ต้นทางของแรงบันดาลใจ
       </p>
-      <p className="text-center mb-4 text-lg font-semibold z-20 text-white">
+      <p className="text-center mb-4 text-sm md:text-lg font-semibold z-20 text-white">
         บริษัท โรจน์วัฒนเทวา จำกัด (“บริษัท”) ได้ก่อตั้งในปี 2568
         จวบจนถึงปัจจุบัน ซึ่งก่อตั้งจากเด็กรุ่นใหม่ <br />
         ในยุคที่มีความสามารถด้าน Digital Business and Inonovation
@@ -42,7 +42,7 @@ export function IntroSection({ onClick }: IntroSectionProps) {
         Inonovation
       </p>
       <p
-        className="rounded-tr-3xl rounded-bl-3xl px-4 py-2 text-xl border-1 border-[#007BFF] font-medium mx-auto bg-white text-center z-20"
+        className="hidden md:block rounded-tr-3xl rounded-bl-3xl px-4 py-2 text-xl border-1 border-[#007BFF] font-medium mx-auto bg-white text-center z-20"
         onClick={onClick}
       >
         เราสร้างอะไร?

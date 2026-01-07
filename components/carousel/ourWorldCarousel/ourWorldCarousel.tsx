@@ -38,6 +38,7 @@ export function OurWorldCarousel() {
       path: "/ourworld/organizer",
     },
   ];
+
   const router = useRouter();
   const [current, setCurrent] = useState(0);
   const carouselRef = useRef<any>(null);
