@@ -87,7 +87,7 @@ export function NavBar() {
                 บริษัท โรจน์ วัฒนเทวา จำกัด
               </p>
               <p className="text-xs pb-1">ROAWATTHANATHEWA CO., LTD</p> */}
-              <img src={"/images/websitelogo.png"} className="w-50" />
+              <img src={"/images/websitelogo.png"} className="w-25" />
             </Link>
           </div>
           {/* navigations */}
