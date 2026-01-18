@@ -74,16 +74,20 @@ export function NavBar() {
         >
           {/* logo */}
           <div
-            className={`${
-              isScrolled ? "block" : "hidden"
-              // isScrolled ? "max-h-20 opacity-100" : "max-h-0 opacity-0"
-            }`}
+            className={`
+              flex items-center
+              
+              ${
+                isScrolled ? "block" : "hidden"
+                // isScrolled ? "max-h-20 opacity-100" : "max-h-0 opacity-0"
+              }`}
           >
             <Link href={"/"}>
-              <p className="font-semibold text-l pt-1">
+              {/* <p className="font-semibold text-l pt-1">
                 บริษัท โรจน์ วัฒนเทวา จำกัด
               </p>
-              <p className="text-xs pb-1">ROAWATTHANATHEWA CO., LTD</p>
+              <p className="text-xs pb-1">ROAWATTHANATHEWA CO., LTD</p> */}
+              <img src={"/images/websitelogo.png"} className="w-50" />
             </Link>
           </div>
           {/* navigations */}

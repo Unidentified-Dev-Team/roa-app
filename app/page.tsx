@@ -1,4 +1,5 @@
 "use client";
+import { BrochureSection } from "@/components/section/brochure";
 import { IntroSection } from "@/components/section/introSection";
 import { OurExperience } from "@/components/section/ourExperience";
 import { OurWorldSection } from "@/components/section/ourWorldSection";
@@ -16,6 +17,7 @@ export default function Home() {
           }
         />
         <OurWorldSection sectionRef={ourworldRef} />
+        <BrochureSection />
         <ValueSection />
         <OurExperience />
       </main>
