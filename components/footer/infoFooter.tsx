@@ -9,13 +9,16 @@ export function InfoFooter() {
       {/* infos */}
       <div className="flex flex-col md:flex-row md:px-50 justify-between md:py-4 md:border-t">
         {/* name and logo */}
-        <div>
-          <p className="text-center md:text-start text-lg font-semibold">
-            บริษัท โรจน์ วัฒนเทวา จำกัด
-          </p>
-          <p className="text-center md:text-start text-xs">
-            ROAWATTHANATHEWA CO., LTD
-          </p>
+        <div className="flex gap-3 items-center">
+          <img src={"/images/websitelogo.png"} className="w-25" />
+          <div>
+            <p className="text-center md:text-start text-lg font-semibold">
+              บริษัท โรจน์ วัฒนเทวา จำกัด
+            </p>
+            <p className="text-center md:text-start text-xs">
+              ROAWATTHANATHEWA CO., LTD
+            </p>
+          </div>
         </div>
 
         {/* back to top */}

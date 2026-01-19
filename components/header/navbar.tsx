@@ -53,16 +53,17 @@ export function NavBar() {
         {/* upper logos — shrink on scroll */}
         <Link href={"/"}>
           <div
-            className={`bg-[#E6F2FF] overflow-hidden transition-all duration-500 ease-in-out
+            className={`bg-[#E6F2FF] overflow-hidden transition-all duration-500 ease-in-out flex justify-center gap-3 items-center
             ${isScrolled ? "max-h-0 opacity-0" : "max-h-20 opacity-100"}
             `}
           >
-            <p className="font-semibold text-xl text-center pt-1">
-              บริษัท โรจน์ วัฒนเทวา จำกัด
-            </p>
-            <p className="text-xs text-center pb-1">
-              ROAWATTHANATHEWA CO., LTD
-            </p>
+            <img src={"/images/websitelogo.png"} className="w-25" />
+            <div>
+              <p className="font-semibold text-xl pt-1">
+                บริษัท โรจน์ วัฒนเทวา จำกัด
+              </p>
+              <p className="text-xs pb-1">ROAWATTHANATHEWA CO., LTD</p>
+            </div>
           </div>
         </Link>
 
