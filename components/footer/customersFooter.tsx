@@ -1,6 +1,9 @@
 export function CustomersFooter() {
   const imagePath = [
     {
+      path: "/images/logos/bitkublogo.jpg",
+    },
+    {
       path: "/images/logos/3bbais.jpg",
     },
     {
@@ -87,9 +90,9 @@ export function CustomersFooter() {
 
       {/* sliders */}
       <div className="overflow-clip">
-        <div className="flex py-4  gap-20 marquee-track max-w-max">
+        <div className="flex py-4  gap-20 marquee-track max-w-max items-center">
           {imagePath.concat(imagePath).map(({ path }, index: number) => (
-            <img key={index} src={path} className={"h-22 object-contain"} />
+            <img key={index} src={path} className={`h-22 object-contain`} />
           ))}
         </div>
       </div>

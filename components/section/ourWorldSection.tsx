@@ -9,7 +9,10 @@ interface OurWorldSectionProps {
 
 export function OurWorldSection({ sectionRef }: OurWorldSectionProps) {
   return (
-    <div className="bg-[#007BFF]/10 md:py-20 md:px-50" ref={sectionRef}>
+    <div
+      className="bg-[#007BFF]/10 md:pt-20 md:pb-25 md:px-50"
+      ref={sectionRef}
+    >
       {/* mobile content */}
       <div className="block md:hidden">
         {/* header */}
@@ -66,7 +69,7 @@ export function OurWorldSection({ sectionRef }: OurWorldSectionProps) {
         </div>
 
         {/* carouesel panel */}
-        <div className="absolute  left-[28.5%] -top-4 w-[72%] h-[105%]">
+        <div className="absolute  left-[28.5%] -top-5 w-[72%] h-[110%]">
           <OurWorldCarousel />
         </div>
       </div>
