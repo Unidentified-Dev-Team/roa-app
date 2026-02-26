@@ -44,7 +44,7 @@ export default function ContactPage() {
       {/* google maps */}
       <div className="border rounded-3xl overflow-hidden">
         <iframe
-          src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d242.1817173392684!2d100.56075500656091!3d13.784450778020274!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1zNjIvMTY1IOC4reC4suC4hOC4suC4ozMg4LiL4Lit4LiiIOC4p-C4tOC4oOC4suC4p-C4lOC4tSA4IOC4luC4meC4meC4p-C4tOC4oOC4suC4p-C4lOC4tSDguJTguLTguJnguYHguJTguIcg4LmA4LiC4LiV4LiU4Li04LiZ4LmB4LiU4LiHIOC4geC4o-C4uOC4h-C5gOC4l-C4nuC4oeC4q-C4suC4meC4hOC4oyB8IOC4muC4o-C4tOC4qeC4seC4lyDguYLguKPguIjguJnguYzguKfguLHguJLguJnguYDguJfguKfguLIg4LiI4Liz4LiB4Lix4LiU!5e0!3m2!1sen!2sth!4v1763798242088!5m2!1sen!2sth"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3874.846754147866!2d100.56024757509087!3d13.788110086607539!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30e29910684eab73%3A0x139fda6022bcf981!2z4Lia4Lij4Li04Lip4Lix4LiXIOC5guC4o-C4iOC4meC5jOC4p-C4seC4kuC4meC5gOC4l-C4p-C4siDguIjguLPguIHguLHguJQ!5e0!3m2!1sen!2sth!4v1772122990614!5m2!1sen!2sth"
           className="w-full"
           height="650"
           style={{ border: 0 }}
