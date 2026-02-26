@@ -91,7 +91,7 @@ export function CustomersFooter() {
       {/* sliders */}
       <div className="overflow-clip">
         <div className="flex py-4  gap-20 marquee-track max-w-max items-center">
-          {imagePath.concat(imagePath).map(({ path, style }, index: number) => (
+          {imagePath.concat(imagePath).map(({ path }, index: number) => (
             <img key={index} src={path} className={`h-22 object-contain`} />
           ))}
         </div>
