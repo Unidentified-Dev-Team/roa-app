@@ -5,28 +5,24 @@ import { useRef, useState } from "react";
 
 interface props {
   showModal: boolean;
-  onChecked?: (checked: boolean) => void;
 }
 
-export function WelcomeModal({ showModal, onChecked }: props) {
-  const ref = useRef<HTMLDivElement>(null);
-  const [isChecked, setChecked] = useState<boolean>(false);
+export function WelcomeModal({ showModal }: props) {
+  const [isVisible, setIsVisible] = useState<boolean>(true);
   const inputRef = useRef<HTMLInputElement>(null);
-  
+
   function handleClose() {
     if (inputRef.current?.checked) {
       document.cookie = "hideWelcomeModal=true; path=/; max-age=31536000";
     }
-    ref.current?.remove();
+    setIsVisible(false);
   }
 
   return (
     // background
-    showModal && (
-      <div
-        className="fixed w-screen h-screen z-75 bg-[#000000]/20 flex flex-col justify-center items-center"
-        ref={ref}
-      >
+    showModal &&
+    isVisible && (
+      <div className="fixed w-screen h-screen z-75 bg-[#000000]/20 flex flex-col justify-center items-center">
         {/* image container */}
         <div className="relative bg-white rounded-4xl overflow-hidden border-4 border-[#A9A9A9]">
           <div
