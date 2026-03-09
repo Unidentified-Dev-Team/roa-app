@@ -5,10 +5,9 @@ import { useRef, useState } from "react";
 
 interface props {
   showModal: boolean;
-  onChecked?: (checked: boolean) => void;
 }
 
-export function WelcomeModal({ showModal, onChecked }: props) {
+export function WelcomeModal({ showModal }: props) {
   const [isVisible, setIsVisible] = useState<boolean>(true);
   const inputRef = useRef<HTMLInputElement>(null);
 
@@ -21,10 +20,9 @@ export function WelcomeModal({ showModal, onChecked }: props) {
 
   return (
     // background
-    showModal && isVisible && (
-      <div
-        className="fixed w-screen h-screen z-75 bg-[#000000]/20 flex flex-col justify-center items-center"
-      >
+    showModal &&
+    isVisible && (
+      <div className="fixed w-screen h-screen z-75 bg-[#000000]/20 flex flex-col justify-center items-center">
         {/* image container */}
         <div className="relative bg-white rounded-4xl overflow-hidden border-4 border-[#A9A9A9]">
           <div
