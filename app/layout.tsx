@@ -5,6 +5,9 @@ import { NavBar } from "@/components/header/navbar";
 import { CustomersFooter } from "@/components/footer/customersFooter";
 import { InfoFooter } from "@/components/footer/infoFooter";
 import { Suspense } from "react";
+import { AppRouterCacheProvider } from "@mui/material-nextjs/v16-appRouter";
+import { cookies } from "next/headers";
+import { WelcomeModal } from "@/components/WelcomeModal";
 
 const ibmPlexSansThai = IBM_Plex_Sans_Thai({
   variable: "--font-ibm-plex-sans-thai",
@@ -115,19 +118,32 @@ export const metadata: Metadata = {
   keywords: [...thaiKeyword, ...englishKeyword],
 };
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const showModal = await showModalCookies();
   return (
     <html lang="en" className={`${ibmPlexSansThai.variable} scroll-smooth`}>
       <body className={`antialiased`}>
-        <NavBar />
-        <Suspense>{children}</Suspense>
-        <CustomersFooter />
-        <InfoFooter />
+        <AppRouterCacheProvider>
+          <WelcomeModal showModal={showModal} />
+          <div>
+            <NavBar />
+            <Suspense>{children}</Suspense>
+            <CustomersFooter />
+            <InfoFooter />
+          </div>
+        </AppRouterCacheProvider>
       </body>
     </html>
   );
+}
+
+async function showModalCookies(): Promise<boolean> {
+  const cookieStore = await cookies();
+  const hasCookie = cookieStore.has("hideWelcomeModal");
+  // The modal should NOT be shown if the hideWelcomeModal cookie exists
+  return !hasCookie;
 }
