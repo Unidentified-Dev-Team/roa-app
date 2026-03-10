@@ -21,16 +21,16 @@ export function ValueSection() {
   return (
     <div className="min-w-full py-18 md:px-50">
       {/* header with line */}
-      <div className="flex justify-center items-center mb-4">
+      <div className="flex justify-center items-center mb-4 px-8">
         <div className="w-[40px] md:w-[60px] border-t-2 border-black/50"></div>
-        <p className="text-center mx-3 text-2xl md:text-3xl font-bold">
+        <p className="text-center mx-2 text-2xl md:text-3xl font-bold">
           คุณค่าแก่สังคม
         </p>
         <div className="w-[40px] md:w-[60px] border-t-2 border-black/50"></div>
       </div>
 
       {/* descriptions */}
-      <p className="text-center px-6 md:px-60 mb-6 text-lg">
+      <p className="text-center px-6 md:px-20 lg:60 mb-6 text-lg">
         เราใช้ความเชี่ยวชาญด้านเทคโนโลยีและนวัตกรรม
         เพื่อสร้างผลลัพธ์ที่เป็นประโยชน์ต่อผู้คนและสิ่งแวดล้อม
         เป้าหมายของเราไม่เพียงแค่สร้างโครงสร้างที่แข็งแรง แต่ยังสร้าง “คุณค่า”

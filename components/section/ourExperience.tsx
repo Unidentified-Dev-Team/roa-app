@@ -29,10 +29,10 @@ export function OurExperience() {
   ];
 
   return (
-    <div className="min-w-full py-18 md:px-50 flex flex-col bg-gradient-to-b from-white via-[#007BFF]/15 to-white">
+    <div className="min-w-full py-10 md:px-50 flex flex-col bg-gradient-to-b from-white via-[#007BFF]/15 to-white">
       {/* headers */}
-      <p className="text-center mx-3 text-3xl font-bold">เราเคยทำอะไร?</p>
-      <p className="text-center mb-4 text-lg px-4">
+      <p className="text-center mx-2 text-3xl font-bold">เราเคยทำอะไร?</p>
+      <p className="text-center mb-4 text-lg px-8">
         เราสร้างผลงานที่สะท้อนความเชี่ยวชาญ และนวัตกรรมเพื่อ ขับเคลื่อน
         คุณภาพชีวิตและสังคมให้ดียิ่งขึ้น
       </p>
@@ -43,7 +43,7 @@ export function OurExperience() {
           <img
             key={index}
             src={path}
-            className={`size-40 md:size-104 2xl:size-120 object-cover mx-auto ${option}`}
+            className={`size-40 w-full md:size-104 2xl:size-120 object-cover mx-auto ${option}`}
           />
         ))}
       </div>

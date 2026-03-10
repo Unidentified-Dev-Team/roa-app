@@ -20,8 +20,8 @@ export function InfoFooter() {
   return (
     <div>
       {/* payment accepts */}
-      <div className="">
-        <div className="px-50 py-2 bg-[#E6F2FF] md:border-y">
+      <div>
+        <div className="text-center lg:text-left lg:px-50 py-2 bg-[#E6F2FF] md:border-y">
           <p className="font-semibold text-lg">รองรับการชำระเงิน</p>
         </div>
         <div className="px-50 flex justify-between md:border-b">
@@ -38,10 +38,13 @@ export function InfoFooter() {
         </div>
       </div>
       {/* infos */}
-      <div className="flex flex-col md:flex-row md:px-50 justify-between md:py-4 ">
+      <div className="flex flex-col md:flex-row md:px-50 justify-between md:py-4">
         {/* name and logo */}
-        <div className="flex gap-3 items-center">
-          <img src={"/images/websitelogo.png"} className="w-25" />
+        <div className="lg:flex gap-3 items-center py-2">
+          <img
+            src={"/images/websitelogo.png"}
+            className="w-25 mx-auto lg:mx-0"
+          />
           <div>
             <p className="text-center md:text-start text-lg font-semibold">
               บริษัท โรจน์ วัฒนเทวา จำกัด
