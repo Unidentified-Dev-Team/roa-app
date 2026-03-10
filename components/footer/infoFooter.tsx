@@ -1,4 +1,17 @@
 "use client";
+import Image from "next/image";
+
+const paymentImages: string[] = [
+  "/images/paymentlogos/Visa.png",
+  "/images/paymentlogos/Mastercard.png",
+  "/images/paymentlogos/American-Express.png",
+  "/images/paymentlogos/Alipay.png",
+  "/images/paymentlogos/Alipay+.png",
+  "/images/paymentlogos/truemoney-wallet.png",
+  "/images/paymentlogos/LINE_Pay.png",
+  "/images/paymentlogos/UnionPay.png",
+  "/images/paymentlogos/Thai_QR_Logo.png",
+];
 
 export function InfoFooter() {
   function scrollToTop() {
@@ -6,8 +19,26 @@ export function InfoFooter() {
   }
   return (
     <div>
+      {/* payment accepts */}
+      <div className="">
+        <div className="px-50 py-2 bg-[#E6F2FF] md:border-y">
+          <p className="font-semibold text-lg">รองรับการชำระเงิน</p>
+        </div>
+        <div className="px-50 flex justify-between md:border-b">
+          {paymentImages.map((imageSrc, index) => (
+            <Image
+              src={imageSrc}
+              key={index}
+              alt={"payment logo"}
+              height={60}
+              width={80}
+              className="object-contain"
+            />
+          ))}
+        </div>
+      </div>
       {/* infos */}
-      <div className="flex flex-col md:flex-row md:px-50 justify-between md:py-4 md:border-t">
+      <div className="flex flex-col md:flex-row md:px-50 justify-between md:py-4 ">
         {/* name and logo */}
         <div className="flex gap-3 items-center">
           <img src={"/images/websitelogo.png"} className="w-25" />
