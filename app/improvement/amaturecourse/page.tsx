@@ -1,4 +1,5 @@
 import { SectionHeader } from "@/components/header/sectionHeader/sectionHeader";
+import { ImprovementPaymentsList } from "@/components/ImprovementPaymentsList";
 import Link from "next/link";
 
 // TODO: update content
@@ -24,12 +25,14 @@ export default function ConstructionPage() {
           </div>
 
           {/* horizontal line */}
-          <div className="border mx-10"></div>
+          <div className="border mx-10 my-6"></div>
 
-          <div className="grid grid-cols-2 px-20 mt-6">
+          <div className="grid grid-cols-2 px-20">
             <div className="border-r">
               <div className="flex items-center gap-4 mb-6">
-                <img src={"/images/bulbandbook.png"} className="size-12" />
+                <div className="rounded-full border-2 p-2">
+                  <img src={"/images/bulbandbook.png"} className="size-12" />
+                </div>
                 <p className="font-bold text-xl">สิ่งที่จะได้เรียนรู้</p>
               </div>
               <div className="grid grid-cols-2">
@@ -56,7 +59,9 @@ export default function ConstructionPage() {
 
             <div>
               <div className="flex gap-4 pl-20 my-10">
-                <img src={"/images/money.png"} className="size-12" />
+                <div className="rounded-full border-2 p-2">
+                  <img src={"/images/money.png"} className="size-12" />
+                </div>{" "}
                 <p className="font-bold text-xl">
                   ราคาคอร์ส
                   <br />
@@ -64,7 +69,9 @@ export default function ConstructionPage() {
                 </p>
               </div>
               <div className="flex gap-4 pl-20 my-10">
-                <img src={"/images/chronometer.png"} className="size-12" />
+                <div className="rounded-full border-2 p-2">
+                  <img src={"/images/chronometer.png"} className="size-12" />
+                </div>{" "}
                 <p className="font-bold text-xl">
                   ระยะเวลาคอร์ส
                   <br />
@@ -98,6 +105,12 @@ export default function ConstructionPage() {
                 </a>
               </div>
             </div>
+          </div>
+          {/* horizontal line */}
+          <div className="border mx-10 my-6"></div>
+          {/* Payments */}
+          <div className="col-span-2 px-20">
+            <ImprovementPaymentsList />
           </div>
         </div>
       </div>
