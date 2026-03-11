@@ -21,24 +21,24 @@ export function InfoFooter() {
     <div>
       {/* payment accepts */}
       <div>
-        <div className="text-center lg:text-left lg:px-50 py-2 bg-[#E6F2FF] md:border-y">
+        <div className="text-center lg:text-left lg:px-20 xl:px-50 py-2 bg-[#E6F2FF] md:border-y">
           <p className="font-semibold text-lg">รองรับการชำระเงิน</p>
         </div>
-        <div className="px-50 flex justify-between md:border-b">
+        <div className="flex flex-wrap px-4 lg:px-20 xl:px-50 justify-between items-center md:border-b py-2 gap-2 sm:gap-y-2 sm:gap-x-10">
           {paymentImages.map((imageSrc, index) => (
             <Image
-              src={imageSrc}
               key={index}
+              src={imageSrc}
               alt={"payment logo"}
               height={60}
               width={80}
-              className="object-contain"
+              className="object-contain size-15 md:size-20"
             />
           ))}
         </div>
       </div>
-      {/* infos */}
-      <div className="flex flex-col md:flex-row md:px-50 justify-between md:py-4">
+      {/* company infos */}
+      <div className="flex flex-col md:flex-row px-4 lg:px-20 xl:px-50 justify-between md:py-4">
         {/* name and logo */}
         <div className="lg:flex gap-3 items-center py-2">
           <img
@@ -46,10 +46,10 @@ export function InfoFooter() {
             className="w-25 mx-auto lg:mx-0"
           />
           <div>
-            <p className="text-center md:text-start text-lg font-semibold">
+            <p className="text-center lg:text-start text-lg font-semibold">
               บริษัท โรจน์ วัฒนเทวา จำกัด
             </p>
-            <p className="text-center md:text-start text-xs">
+            <p className="text-center lg:text-start text-xs">
               ROAWATTHANATHEWA CO., LTD
             </p>
           </div>

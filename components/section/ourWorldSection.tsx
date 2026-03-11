@@ -10,7 +10,7 @@ interface OurWorldSectionProps {
 export function OurWorldSection({ sectionRef }: OurWorldSectionProps) {
   return (
     <div
-      className="bg-[#007BFF]/10 md:pt-20 md:pb-25 lg:px-20 2xl:px-50"
+      className="bg-[#007BFF]/10 md:pt-20 md:pb-25 lg:px-20 xl:px-50"
       ref={sectionRef}
     >
       {/* mobile content */}
@@ -36,7 +36,7 @@ export function OurWorldSection({ sectionRef }: OurWorldSectionProps) {
       </div>
 
       {/*desktop content */}
-      <div className="flex h-90 2xl:h-100 bg-white  border-4 border-[#9A9A9A] relative overflow-visible hidden lg:block">
+      <div className="flex h-90 2xl:h-100 bg-white border-4 border-[#9A9A9A] relative overflow-visible hidden lg:block">
         {/* left panel */}
         <div className="w-[30%] h-full relative">
           {/* header text */}

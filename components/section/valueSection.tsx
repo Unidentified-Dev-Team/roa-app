@@ -19,7 +19,7 @@ export function ValueSection() {
   ];
 
   return (
-    <div className="min-w-full py-18 md:px-50">
+    <div className="min-w-full py-18 px-4 lg:px-20 xl:px-50">
       {/* header with line */}
       <div className="flex justify-center items-center mb-4 px-8">
         <div className="w-[40px] md:w-[60px] border-t-2 border-black/50"></div>
@@ -39,15 +39,20 @@ export function ValueSection() {
       </p>
 
       {/* details */}
-      <div className="flex flex-col md:flex-row justify-between gap-8">
+      <div className="flex flex-col md:flex-row items-start justify-between gap-8">
         {valueItems.map((item, index: number) => (
-          <div key={index}>
+          <div
+            key={index}
+            className="w-full md:w-1/3 flex flex-col items-center"
+          >
             <img
               src={item.imageUrl}
-              className="w-[200] h-[300] md:w-[300] 2xl:w-[500] md:h-[410] 2xl:h-[610] mb-3 rounded-b-2xl rounded-tr-4xl object-cover mx-auto"
+              className="w-[200px] h-[300px] md:w-[300px] 2xl:w-[500px] md:h-[410px] 2xl:h-[610px] mb-3 rounded-b-2xl rounded-tr-4xl object-cover mx-auto"
             />
             <p className="text-center text-xl font-semibold">{item.title}</p>
-            <p className="text-center px-6 md:px-0">{item.description}</p>
+            <p className="text-center px-6 md:px-4 lg:px-8 max-w-[320px] md:max-w-[360px] mx-auto">
+              {item.description}
+            </p>
           </div>
         ))}
       </div>

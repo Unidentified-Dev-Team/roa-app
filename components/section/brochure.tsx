@@ -1,7 +1,7 @@
 export function BrochureSection() {
   return (
-    <section className="brochure-section mt-16 md:px-50">
-      <div className="flex justify-center items-center mb-4 px-8">
+    <section className="brochure-section mt-16 px-4 lg:px-20 xl:px-50">
+      <div className="flex justify-center items-center mb-4 ">
         <div className="w-[40px] md:w-[60px] border-t-2 border-black/50"></div>
         <p className="text-center mx-2 text-2xl md:text-3xl font-bold">
           ตอบโจทย์การแก้ปัญหาที่หลาย

@@ -29,16 +29,16 @@ export function OurExperience() {
   ];
 
   return (
-    <div className="min-w-full py-10 md:px-50 flex flex-col bg-gradient-to-b from-white via-[#007BFF]/15 to-white">
+    <div className="min-w-full py-10 flex flex-col bg-gradient-to-b from-white via-[#007BFF]/15 to-white px-4 lg:px-20 xl:px-50">
       {/* headers */}
       <p className="text-center mx-2 text-3xl font-bold">เราเคยทำอะไร?</p>
-      <p className="text-center mb-4 text-lg px-8">
+      <p className="text-center mb-4 text-lg">
         เราสร้างผลงานที่สะท้อนความเชี่ยวชาญ และนวัตกรรมเพื่อ ขับเคลื่อน
         คุณภาพชีวิตและสังคมให้ดียิ่งขึ้น
       </p>
 
       {/* images */}
-      <div className="grid grid-cols-2 md:grid-cols-3 gap-2 md:gap-4 mb-4 px-4 md:px-0">
+      <div className="grid grid-cols-2 md:grid-cols-3 gap-2 md:gap-4 mb-4 md:px-0">
         {imageDatas.map(({ path, option }, index: number) => (
           <img
             key={index}

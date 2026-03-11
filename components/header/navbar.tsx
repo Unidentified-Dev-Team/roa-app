@@ -1,6 +1,7 @@
 "use client";
 import Link from "next/link";
 import { useEffect, useState } from "react";
+import MovileNavbar from "./MovileNavbar";
 
 export function NavBar() {
   const [scrollY, setScrollY] = useState(0);
@@ -26,27 +27,7 @@ export function NavBar() {
   return (
     <div className="sticky top-0 z-50">
       {/* mobile*/}
-      <div className="lg:hidden bg-white shadown-xl py-4 px-3 flex justify-between">
-        <Link href={"/"}>
-          <p className="font-semibold text-sm  pt-1">
-            บริษัท โรจน์ วัฒนเทวา จำกัด
-          </p>
-        </Link>
-        <svg
-          xmlns="http://www.w3.org/2000/svg"
-          fill="none"
-          viewBox="0 0 24 24"
-          strokeWidth={1.5}
-          stroke="currentColor"
-          className="size-6"
-        >
-          <path
-            strokeLinecap="round"
-            strokeLinejoin="round"
-            d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"
-          />
-        </svg>
-      </div>
+      <MovileNavbar />
 
       {/* desktop */}
       <div className="hidden lg:block">
