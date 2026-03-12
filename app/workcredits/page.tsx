@@ -548,34 +548,34 @@ export default function WorkCreditsPage() {
   return (
     <main className="w-full font-sans text-gray-800 bg-gradient-to-b from-white via-[#007BFF]/15 to-white">
       {/* TITLE */}
-      <div className="flex justify-center items-center mt-16 mb-4">
-        <div className="w-[60px] border-t-2 border-black/50"></div>
-        <p className="mx-3 text-3xl font-bold">พื้นที่แห่งผลงาน</p>
-        <div className="w-[60px] border-t-2 border-black/50"></div>
+      <div className="flex justify-center items-center mb-4 mt-18">
+        <div className="w-[40px] border-t-2 border-black/50"></div>
+        <p className="text-center mx-3 text-3xl font-bold">พื้นที่แห่งผลงาน</p>
+        <div className="w-[40px] border-t-2 border-black/50"></div>
       </div>
 
       <div className="flex justify-center mb-6">
         <p className="font-semibold text-gray-600 text-center">
           ผลงานจากแรงมุ่งมั่นที่เราตั้งใจทำมาโดยตลอดการเดินทาง
-          <br />
+          <br className="hidden md:block" />
           จะถูกบันทึกเป็นความทรงจำและเป็นหนึ่งเดียวกันกับเรา
         </p>
       </div>
 
       {/* CATEGORY BUTTONS */}
       {/* <div className="grid grid-cols-3 place-content-evenly px-110 2xl:px-150 justify-around gap-3 mb-8"> */}
-      <div className="flex justify-center flex-wrap gap-4 mb-8 px-80 2xl:px-[30%]">
+      <div className="flex justify-center flex-wrap gap-2 xl:gap-4 mb-8 xl:px-20 2xl:px-[30%]">
         {[
           { label: "Consultant", value: "consultant" },
           { label: "Health Drink", value: "health" },
-          { label: "Innovation Check up", value: "innovation" },
           { label: "Organizer", value: "organizer" },
           { label: "Construction", value: "construction" },
+          { label: "Innovation Check up", value: "innovation" },
         ].map((item) => (
           <button
             key={item.value}
             onClick={() => setCategory(item.value as any)}
-            className={`w-[200px] px-4 py-2 rounded-full border text-sm shadow-sm transition
+            className={`w-max md:w-50  px-2 py-2 xl:py-3 rounded-full border text-sm shadow-sm transition cursor-pointer
                         ${
                           category === item.value
                             ? "bg-blue-600 text-white border-blue-600"
@@ -588,7 +588,7 @@ export default function WorkCreditsPage() {
       </div>
 
       {/* CATEGORY TITLE */}
-      <div className="flex items-center justify-between mt-4 mb-6 px-2 mx-50 border-b">
+      <div className="flex items-center justify-between mt-4 mb-6 mx-4 lg:mx-20 xl:mx-50 border-b">
         <div>
           <h3 className="text-lg font-semibold">
             {category === "innovation" && "Innovation Check up"}
@@ -600,18 +600,18 @@ export default function WorkCreditsPage() {
 
           <p className="text-xs text-gray-500">แสดงตามหมวดหมู่</p>
         </div>
-        <div className="text-sm text-gray-600">
+        <div className="text-sm text-gray-600 ">
           ทั้งหมด ({photoData && photoData.length}) รูปภาพ
         </div>
       </div>
 
       {/* GRID */}
-      <section className="grid grid-cols-2 gap-4 px-50 mb-20">
+      <section className="grid grid-cols-2 gap-4 px-4 lg:px-20 xl:px-50 mb-20">
         {photoData &&
           photoData.map((p) => (
             <article
               key={p.id}
-              className="relative h-[250px] 2xl:h-[450px] w-full rounded-2xl overflow-hidden shadow-sm transition"
+              className="relative h-40 md:h-60 2xl:h-[450px] w-full rounded-2xl overflow-hidden shadow-sm transition"
               onClick={() => setActive(p)}
             >
               <img

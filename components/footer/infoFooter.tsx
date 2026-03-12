@@ -24,7 +24,7 @@ export function InfoFooter() {
         <div className="text-center lg:text-left lg:px-20 xl:px-50 py-2 bg-[#E6F2FF] md:border-y">
           <p className="font-semibold text-lg">รองรับการชำระเงิน</p>
         </div>
-        <div className="flex flex-wrap px-4 lg:px-20 xl:px-50 justify-between items-center md:border-b py-2 gap-2 sm:gap-y-2 sm:gap-x-10">
+        <div className="flex flex-wrap px-10 md:px-25 lg:px-50 xl:px-50 justify-between items-center md:border-b py-2 gap-2 sm:gap-y-2 sm:gap-x-10">
           {paymentImages.map((imageSrc, index) => (
             <Image
               key={index}
