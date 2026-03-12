@@ -10,7 +10,7 @@ export function BrochureSection() {
       </div>
       <p className="text-center font-semibold px-8 md:px-20 lg:px-72 mb-6">
         เราสามารถช่วยวางแผนและพัฒนาธุรกิจแบบครบวงจร ตั้งแต่ไอเดีย กลยุทธ์
-        ระบบงาน การเงินกและการบัญชี
+        ระบบงาน การเงินและการบัญชี
         ไปจนถึงด้านเทคโนโลยีเพื่อให้ธุรกิจนั้นเติบโตอย่างเป็นระบบ
       </p>
       <img src={"/images/brochure.png"} className="w-full rounded-3xl" />
