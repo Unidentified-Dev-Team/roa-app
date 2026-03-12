@@ -32,7 +32,8 @@ export default function MovileNavbar() {
           height={90}
         />
       </Link>
-      <div onClick={() => setOpen(true)}>
+      <div onClick={() => setOpen(true)} className="flex items-center gap-2">
+        <p>เมนู</p>
         <MenuIcon className="my-auto" fontSize="large" />
       </div>
 
