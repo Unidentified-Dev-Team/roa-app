@@ -69,7 +69,7 @@ export default function OurWorldPage() {
               {
                 <img
                   src={sections[index].imagePath}
-                  className="w-full h-full rounded-xl "
+                  className="w-full h-full rounded-xl"
                 />
               }
               {/* shadow mask */}
