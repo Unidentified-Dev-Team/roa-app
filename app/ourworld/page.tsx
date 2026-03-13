@@ -35,7 +35,7 @@ export default function OurWorldPage() {
     },
   ];
   return (
-    <div className="bg-gradient-to-b from-white via-[#007BFF]/15 to-white">
+    <div className="bg-gradient-to-b from-white via-[#007BFF]/15 to-white px-4 lg:px-20 xl:px-50">
       {/* header */}
       <div className="flex justify-center items-center mb-4 mt-18">
         <div className="w-[60px] border-t-2 border-black/50"></div>
@@ -51,9 +51,9 @@ export default function OurWorldPage() {
       </p>
 
       {/* image grid */}
-      <div className="flex flex-wrap justify-center gap-5 my-10 px-50">
+      <div className="flex flex-col md:flex-row md:flex-wrap justify-center gap-5 my-10 ">
         {sections.map(({ title, description, path }, index) => (
-          <Link href={path} key={index} className="w-[49%]">
+          <Link href={path} key={index} className="w-full xl:w-[49%]">
             <div
               className={`
               overflow-hidden 
@@ -69,7 +69,7 @@ export default function OurWorldPage() {
               {
                 <img
                   src={sections[index].imagePath}
-                  className="w-full h-full rounded-xl "
+                  className="w-full h-full rounded-xl"
                 />
               }
               {/* shadow mask */}

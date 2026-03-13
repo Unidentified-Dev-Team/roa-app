@@ -10,14 +10,14 @@ interface OurWorldSectionProps {
 export function OurWorldSection({ sectionRef }: OurWorldSectionProps) {
   return (
     <div
-      className="bg-[#007BFF]/10 md:pt-20 md:pb-25 md:px-50"
+      className="bg-[#007BFF]/10 md:pt-20 md:pb-25 lg:px-20 xl:px-50"
       ref={sectionRef}
     >
       {/* mobile content */}
-      <div className="block md:hidden">
+      <div className="block lg:hidden">
         {/* header */}
         <div className="bg-gradient-to-r from-[#007BFF] to-[#A9A9A9] py-4 border-y-4 border-[#A9A9A9]">
-          <p className="text-center text-white   text-2xl font-semibold">
+          <p className="text-center text-white text-2xl font-semibold">
             โลกของเรา
           </p>
         </div>
@@ -36,13 +36,13 @@ export function OurWorldSection({ sectionRef }: OurWorldSectionProps) {
       </div>
 
       {/*desktop content */}
-      <div className="flex h-90 2xl:h-100 bg-white  border-4 border-[#9A9A9A] relative overflow-visible hidden sm:block">
+      <div className="flex h-90 2xl:h-100 bg-white border-4 border-[#9A9A9A] relative overflow-visible hidden lg:block">
         {/* left panel */}
         <div className="w-[30%] h-full relative">
           {/* header text */}
           <div className="bg-linear-to-r from-[#007BFF] to-[#9A9A9A] absolute rounded-br-3xl rounded-tl-3xl -top-7 -left-1 border-4 border-[#9A9A9A]">
             <Link href={"ourworld"}>
-              <p className="text-white px-[90px] py-3 text-2xl font-bold">
+              <p className="text-white px-12 lg:px-15 py-3 text-2xl font-bold">
                 โลกของเรา
               </p>
             </Link>
@@ -54,7 +54,7 @@ export function OurWorldSection({ sectionRef }: OurWorldSectionProps) {
             </button>
           </div>
           {/* main text */}
-          <p className="text-center text-lg font-semibold flex flex-col justify-center px-10 h-full">
+          <p className="text-center text-lg font-semibold flex flex-col justify-center lg:px-10 md:px-5 md:pt-9 h-full">
             เรามุ่งมั่นผสานพลังระหว่าง
             <br />
             “เทคโนโลยี นวัตกรรม และความเชี่ยวชาญ”

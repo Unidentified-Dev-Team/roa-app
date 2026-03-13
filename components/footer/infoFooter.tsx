@@ -1,4 +1,17 @@
 "use client";
+import Image from "next/image";
+
+const paymentImages: string[] = [
+  "/images/paymentlogos/Visa.png",
+  "/images/paymentlogos/Mastercard.png",
+  "/images/paymentlogos/American-Express.png",
+  "/images/paymentlogos/Alipay.png",
+  "/images/paymentlogos/Alipay+.png",
+  "/images/paymentlogos/truemoney-wallet.png",
+  "/images/paymentlogos/LINE_Pay.png",
+  "/images/paymentlogos/UnionPay.png",
+  "/images/paymentlogos/Thai_QR_Logo.png",
+];
 
 export function InfoFooter() {
   function scrollToTop() {
@@ -6,16 +19,37 @@ export function InfoFooter() {
   }
   return (
     <div>
-      {/* infos */}
-      <div className="flex flex-col md:flex-row md:px-50 justify-between md:py-4 md:border-t">
+      {/* payment accepts */}
+      <div>
+        <div className="text-center lg:text-left lg:px-20 xl:px-50 py-2 bg-[#E6F2FF] md:border-y">
+          <p className="font-semibold text-lg">รองรับการชำระเงิน</p>
+        </div>
+        <div className="flex flex-wrap px-10 md:px-25 lg:px-50 xl:px-50 justify-between items-center md:border-b py-2 gap-2 sm:gap-y-2 sm:gap-x-10">
+          {paymentImages.map((imageSrc, index) => (
+            <Image
+              key={index}
+              src={imageSrc}
+              alt={"payment logo"}
+              height={60}
+              width={80}
+              className="object-contain size-15 md:size-20"
+            />
+          ))}
+        </div>
+      </div>
+      {/* company infos */}
+      <div className="flex flex-col md:flex-row px-4 lg:px-20 xl:px-50 justify-between md:py-4">
         {/* name and logo */}
-        <div className="flex gap-3 items-center">
-          <img src={"/images/websitelogo.png"} className="w-25" />
+        <div className="lg:flex gap-3 items-center py-2">
+          <img
+            src={"/images/websitelogo.png"}
+            className="w-25 mx-auto lg:mx-0"
+          />
           <div>
-            <p className="text-center md:text-start text-lg font-semibold">
+            <p className="text-center lg:text-start text-lg font-semibold">
               บริษัท โรจน์ วัฒนเทวา จำกัด
             </p>
-            <p className="text-center md:text-start text-xs">
+            <p className="text-center lg:text-start text-xs">
               ROAWATTHANATHEWA CO., LTD
             </p>
           </div>
