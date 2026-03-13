@@ -24,7 +24,6 @@ function TextWithIcon({
           }}
         />
       ) : (
-<<<<<<< HEAD
         <Image
           src={icon}
           alt="icon"
@@ -32,9 +31,6 @@ function TextWithIcon({
           height={56}
           className="w-14 mr-4"
         />
-=======
-        <img src={icon} className="w-14 lg:mr-4" />
->>>>>>> 72b671393ff423880894a82931080201112a83fa
       )}
       <p>{text}</p>
     </div>

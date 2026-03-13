@@ -576,20 +576,12 @@ export default function WorkCreditsPage() {
           <button
             key={item.value}
             onClick={() => setCategory(item.value as any)}
-<<<<<<< HEAD
-            className={`w-[200px] px-4 py-2 rounded-full border text-sm shadow-sm transition
-                        ${category === item.value
-                ? "bg-blue-600 text-white border-blue-600"
-                : "bg-white text-gray-700 border-gray-300 hover:shadow-md"
-              }`}
-=======
             className={`w-max md:w-50  px-2 py-2 xl:py-3 rounded-full border text-sm shadow-sm transition cursor-pointer
                         ${
                           category === item.value
                             ? "bg-blue-600 text-white border-blue-600"
                             : "bg-white text-gray-700 border-gray-300 hover:shadow-md"
                         }`}
->>>>>>> 72b671393ff423880894a82931080201112a83fa
           >
             {item.label}
           </button>
