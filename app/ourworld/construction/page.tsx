@@ -1,6 +1,6 @@
 import { SectionHeader } from "@/components/header/sectionHeader/sectionHeader";
 import Link from "next/link";
-
+import Image from "next/image";
 // TODO: update content
 export default function ConstructionPage() {
   return (
@@ -30,9 +30,12 @@ export default function ConstructionPage() {
         {/* main content */}
         <div className="flex gap-5 px-70 2xl:px-110 my-6">
           <div className="w-1/2">
-            <img
+            <Image
               src="/images/works/construction/17.jpg"
-              className="mx-auto w-100 h-110  2xl:w-120 2xl:h-130 object-cover rounded-tl-3xl"
+              alt="construction work"
+              width={480}
+              height={520}
+              className="mx-auto w-100 h-110 2xl:w-120 2xl:h-130 object-cover rounded-tl-3xl"
             />
             <p className="text-center font-semibold text-xl my-8">
               มุ่งมั่นพัฒนาโครงการด้วยทีมงานมืออาชีพ
@@ -50,8 +53,11 @@ export default function ConstructionPage() {
               เพื่อสร้างโครงสร้างที่แม่นยำและตอบโจทย์ <br />
               ทุกความต้องการ
             </p>
-            <img
+            <Image
               src="/images/works/construction/18.jpg"
+              alt="construction work"
+              width={480}
+              height={520}
               className="mx-auto w-100 h-110 2xl:w-120 2xl:h-130 object-cover rounded-br-3xl"
             />
           </div>

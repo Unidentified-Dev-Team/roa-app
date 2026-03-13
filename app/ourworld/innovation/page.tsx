@@ -1,5 +1,6 @@
 import { SectionHeader } from "@/components/header/sectionHeader/sectionHeader";
 import Link from "next/link";
+import Image from "next/image";
 
 export default function InnovationPage() {
   return (
@@ -28,9 +29,12 @@ export default function InnovationPage() {
         {/* main content */}
         <div className="flex gap-5 px-70 2xl:px-110 my-6">
           <div className="w-1/2">
-            <img
+            <Image
               src="/images/works/innovation/14.jpg"
-              className="mx-auto w-100 h-110  2xl:w-120 2xl:h-130 object-cover rounded-tl-3xl"
+              alt="innovation work"
+              width={480}
+              height={520}
+              className="mx-auto w-100 h-110 2xl:w-120 2xl:h-130 object-cover rounded-tl-3xl"
             />
             <p className="text-center font-semibold text-xl my-8">
               นำความรู้ด้านเทคโนโลยีมาสร้างสรรค์
@@ -46,8 +50,11 @@ export default function InnovationPage() {
               และนวัตกรรมเพื่อสร้างผลลัพธ์ที่ <br />
               เป็นประโยชน์ต่อผู้คน
             </p>
-            <img
+            <Image
               src="/images/works/innovation/15.jpg"
+              alt="innovation work"
+              width={480}
+              height={520}
               className="mx-auto w-100 h-110 2xl:w-120 2xl:h-130 object-cover rounded-br-3xl"
             />
           </div>
@@ -59,10 +66,14 @@ export default function InnovationPage() {
         </p>
         <div className="grid grid-cols-3 w-full">
           <div>
-            <img
-              src="/images/works/innovation/3.jpg"
-              className="w-full h-120 object-cover object-[65%_0%] 2xl:object-[80%_0%]"
-            />
+            <div className="relative w-full h-120">
+              <Image
+                src="/images/works/innovation/3.jpg"
+                alt="innovation work"
+                fill
+                className="object-cover object-[65%_0%] 2xl:object-[80%_0%]"
+              />
+            </div>
             <p className="text-center text-xl font-semibold mt-3">
               นำเข้าหุ่นยนต์บริการ
             </p>
@@ -72,20 +83,28 @@ export default function InnovationPage() {
             </p>
           </div>
           <div className="border-l border-r ">
-            <img
-              src="/images/works/innovation/2.png"
-              className="w-full h-120 object-cover"
-            />
+            <div className="relative w-full h-120">
+              <Image
+                src="/images/works/innovation/2.png"
+                alt="innovation work"
+                fill
+                className="object-cover"
+              />
+            </div>
             <p className="text-center text-xl font-semibold mt-3">
               หุ่นยนต์เสริฟอาหาร
             </p>
             <p className="text-center">ส่งมอบให้กับร้านค้าและร้านอาหารมากมาย</p>
           </div>
           <div>
-            <img
-              src="/images/works/innovation/1.jpg"
-              className="w-full h-120 object-cover"
-            />
+            <div className="relative w-full h-120">
+              <Image
+                src="/images/works/innovation/1.jpg"
+                alt="innovation work"
+                fill
+                className="object-cover"
+              />
+            </div>
             <p className="text-center text-xl font-semibold mt-3">
               หุ่นเสิร์ฟอาหารที่นิยมที่สุด
             </p>

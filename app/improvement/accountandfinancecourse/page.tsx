@@ -1,5 +1,6 @@
 import { SectionHeader } from "@/components/header/sectionHeader/sectionHeader";
 import Link from "next/link";
+import Image from "next/image";
 
 // TODO: update content
 export default function ConstructionPage() {
@@ -31,7 +32,12 @@ export default function ConstructionPage() {
           <div className="grid grid-cols-2 px-20 mt-6">
             <div className="border-r">
               <div className="flex items-center gap-4 mb-6">
-                <img src={"/images/bulbandbook.png"} className="size-12" />
+                <Image
+                  src="/images/bulbandbook.png"
+                  alt="bulb and book"
+                  width={48}
+                  height={48}
+                />
                 <p className="font-bold text-xl">สิ่งที่จะได้เรียนรู้</p>
               </div>
               <div className="grid grid-cols-2">
@@ -59,7 +65,12 @@ export default function ConstructionPage() {
 
             <div>
               <div className="flex gap-4 pl-20 my-10">
-                <img src={"/images/money.png"} className="size-12" />
+                <Image
+                  src="/images/money.png"
+                  alt="money icon"
+                  width={48}
+                  height={48}
+                />
                 <p className="font-bold text-xl">
                   ราคาคอร์ส
                   <br />
@@ -67,7 +78,12 @@ export default function ConstructionPage() {
                 </p>
               </div>
               <div className="flex gap-4 pl-20 my-10">
-                <img src={"/images/chronometer.png"} className="size-12" />
+                <Image
+                  src="/images/chronometer.png"
+                  alt="chronometer icon"
+                  width={48}
+                  height={48}
+                />
                 <p className="font-bold text-xl">
                   ระยะเวลาคอร์ส
                   <br />
@@ -91,8 +107,11 @@ export default function ConstructionPage() {
                   href="https://www.facebook.com/derek.cough"
                   target="_blank"
                 >
-                  <img
-                    src={"/images/facebook.png"}
+                  <Image
+                    src="/images/facebook.png"
+                    alt="facebook icon"
+                    width={36}
+                    height={36}
                     className="size-9 mr-5 -translate-y-1"
                   />
                   <p className="text-white text-lg -translate-x-2">

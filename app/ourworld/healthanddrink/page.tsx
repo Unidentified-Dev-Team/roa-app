@@ -1,5 +1,6 @@
 import { SectionHeader } from "@/components/header/sectionHeader/sectionHeader";
 import Link from "next/link";
+import Image from "next/image";
 
 // TODO: update content
 export default function ConstructionPage() {
@@ -30,9 +31,12 @@ export default function ConstructionPage() {
         {/* main content */}
         <div className="flex gap-5 px-70 2xl:px-110 my-6">
           <div className="w-1/2">
-            <img
+            <Image
               src="/images/works/healthdrink/23.png"
-              className="mx-auto w-100 h-110  2xl:w-120 2xl:h-130 object-cover rounded-tl-3xl"
+              alt="health drink"
+              width={480}
+              height={520}
+              className="mx-auto w-100 h-110 2xl:w-120 2xl:h-130 object-cover rounded-tl-3xl"
             />
             <p className="text-center font-semibold text-xl my-8">
               คัดสรรโกโก้คุณภาพดี
@@ -53,8 +57,11 @@ export default function ConstructionPage() {
               และตอบโจทย์การดูแลร่างกาย <br />
               ในทุกวันของผู้บริโภค
             </p>
-            <img
+            <Image
               src="/images/works/healthdrink/24.png"
+              alt="health drink"
+              width={480}
+              height={520}
               className="mx-auto w-100 h-110 2xl:w-120 2xl:h-130 object-cover rounded-br-3xl"
             />
           </div>
@@ -66,10 +73,14 @@ export default function ConstructionPage() {
         </p>
         <div className="grid grid-cols-3 w-full">
           <div>
-            <img
-              src="/images/works/healthdrink/drink1.jpg"
-              className="w-full h-120 object-cover"
-            />
+            <div className="relative w-full h-120">
+              <Image
+                src="/images/works/healthdrink/drink1.jpg"
+                alt="health drink"
+                fill
+                className="object-cover"
+              />
+            </div>
             <p className="text-center text-xl font-semibold mt-3">
               บูธขายโกโก้และชาเปลือกโกโก้
             </p>
@@ -79,10 +90,14 @@ export default function ConstructionPage() {
             </p>
           </div>
           <div className="border-l border-r ">
-            <img
-              src="/images/works/healthdrink/drink2.jpg"
-              className="w-full h-120 object-cover"
-            />
+            <div className="relative w-full h-120">
+              <Image
+                src="/images/works/healthdrink/drink2.jpg"
+                alt="health drink"
+                fill
+                className="object-cover"
+              />
+            </div>
             <p className="text-center text-xl font-semibold mt-3">
               ผลิตภัณฑ์โกโก้แท้ 100 %
             </p>
@@ -92,10 +107,14 @@ export default function ConstructionPage() {
             </p>
           </div>
           <div>
-            <img
-              src="/images/works/healthdrink/drink3.jpg"
-              className="w-full h-120 object-cover"
-            />
+            <div className="relative w-full h-120">
+              <Image
+                src="/images/works/healthdrink/drink3.jpg"
+                alt="health drink"
+                fill
+                className="object-cover"
+              />
+            </div>
             <p className="text-center text-xl font-semibold mt-3">
               ได้รับความสนใจจากลูกค้า
             </p>

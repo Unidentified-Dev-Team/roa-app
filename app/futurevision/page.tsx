@@ -44,18 +44,47 @@ export default function FutureVisionPage() {
 
         {/* 3 FEATURE CARDS */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12 px-[200px]">
-          <FeatureCard
-            img="/images/intothefuture/future1.jpg"
-            title="เป็นผู้นำด้านการเปลี่ยนแปลง"
-          />
-          <FeatureCard
-            img="/images/intothefuture/future2.jpg"
-            title="เป็นผู้พัฒนาไอเดียสู่ต้นแบบความเลิศล้ำ"
-          />
-          <FeatureCard
-            img="/images/intothefuture/future3.jpg"
-            title="เป็นผู้นำด้าน Innovation Digital Mindset"
-          />
+          <div className="text-center">
+            <div className="relative w-full h-[350px]">
+              <Image
+                src="/images/intothefuture/future1.jpg"
+                alt="future1"
+                fill
+                className="object-cover rounded-lg"
+              />
+            </div>
+            <p className="mt-4 text-lg font-medium">
+              เป็นผู้นำด้านการเปลี่ยนแปลง
+            </p>
+          </div>
+
+          <div className="text-center">
+            <div className="relative w-full h-[350px]">
+              <Image
+                src="/images/intothefuture/future2.jpg"
+                alt="future2"
+                fill
+                className="object-cover rounded-lg"
+              />
+            </div>
+            <p className="mt-4 text-lg font-medium">
+              เป็นผู้พัฒนาไอเดียสู่ต้นแบบความเลิศล้ำ
+            </p>
+          </div>
+
+          <div className="text-center">
+            <div className="relative w-full h-[350px]">
+              <Image
+                src="/images/intothefuture/future3.jpg"
+                alt="future3"
+                fill
+                className="object-cover rounded-lg"
+              />
+            </div>
+            <p className="mt-4 text-lg font-medium">
+              เป็นผู้นำด้าน Innovation Digital Mindset
+            </p>
+          </div>
         </div>
       </section>
 
