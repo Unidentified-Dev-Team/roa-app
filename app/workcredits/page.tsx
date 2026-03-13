@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
 import { useSearchParams } from "next/navigation";
+import Image from "next/image";
 
 type Photo = {
   id: number;
@@ -538,7 +539,7 @@ export default function WorkCreditsPage() {
       } else {
         setCategory("consultant");
       }
-    } catch (err) {}
+    } catch (err) { }
   }, []);
 
   useEffect(() => {
@@ -614,10 +615,11 @@ export default function WorkCreditsPage() {
               className="relative h-40 md:h-60 2xl:h-[450px] w-full rounded-2xl overflow-hidden shadow-sm transition"
               onClick={() => setActive(p)}
             >
-              <img
+              <Image
                 src={p.src}
                 alt={p.alt ?? ""}
-                className="object-cover h-full w-full rounded-2xl"
+                fill
+                className="object-cover rounded-2xl"
               />
             </article>
           ))}

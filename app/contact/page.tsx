@@ -24,13 +24,19 @@ function TextWithIcon({
           }}
         />
       ) : (
-        <img src={icon} className="w-14 lg:mr-4" />
+        <Image
+          src={icon}
+          alt="icon"
+          width={56}
+          height={56}
+          className="w-14 mr-4"
+        />
       )}
       <p>{text}</p>
     </div>
   );
 }
-
+import Image from "next/image";
 export default function ContactPage() {
   return (
     <div className="px-4 lg:px-20 xl:px-50 mt-18 bg-gradient-to-b from-white via-[#007BFF]/15 to-white">
@@ -55,10 +61,14 @@ export default function ContactPage() {
       </div>
       <div className="lg:grid grid-cols-2 gap-20 w-full my-10">
         {/* images */}
-        <img
-          src="/images/mockupcontactimage.png"
-          className="min-w-full h-full"
-        />
+        <div className="relative w-full h-full">
+          <Image
+            src="/images/mockupcontactimage.png"
+            alt="contact mockup"
+            fill
+            className="object-cover"
+          />
+        </div>
         {/* infos */}
         <div className="my-auto">
           <p className="text-2xl font-semibold text-center xl:text-start mt-4 lg:mt-0">

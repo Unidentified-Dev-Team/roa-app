@@ -1,7 +1,7 @@
 import { SectionHeader } from "@/components/header/sectionHeader/sectionHeader";
 import { ImprovementPaymentsList } from "@/components/ImprovementPaymentsList";
 import Link from "next/link";
-
+import Image from "next/image";
 // TODO: update content
 export default function ConstructionPage() {
   return (
@@ -30,6 +30,12 @@ export default function ConstructionPage() {
           <div className="grid grid-cols-2 px-20">
             <div className="border-r">
               <div className="flex items-center gap-4 mb-6">
+                <Image
+                  src="/images/bulbandbook.png"
+                  alt="bulb and book icon"
+                  width={48}
+                  height={48}
+                />
                 <div className="rounded-full border-2 p-2">
                   <img src={"/images/bulbandbook.png"} className="size-12" />
                 </div>{" "}
@@ -52,6 +58,12 @@ export default function ConstructionPage() {
 
             <div>
               <div className="flex gap-4 pl-20 my-10">
+                <Image
+                  src="/images/money.png"
+                  alt="money icon"
+                  width={48}
+                  height={48}
+                />
                 <div className="rounded-full border-2 p-2">
                   <img src={"/images/money.png"} className="size-12" />
                 </div>{" "}
@@ -62,6 +74,12 @@ export default function ConstructionPage() {
                 </p>
               </div>
               <div className="flex gap-4 pl-20 my-10">
+                <Image
+                  src="/images/chronometer.png"
+                  alt="chronometer icon"
+                  width={48}
+                  height={48}
+                />
                 <div className="rounded-full border-2 p-2">
                   <img src={"/images/chronometer.png"} className="size-12" />
                 </div>{" "}
@@ -89,9 +107,12 @@ export default function ConstructionPage() {
                   href="https://www.facebook.com/derek.cough"
                   target="_blank"
                 >
-                  <img
-                    src={"/images/facebook.png"}
-                    className="size-9 mr-5 -translate-y-1"
+                  <Image
+                    src="/images/facebook.png"
+                    alt="facebook icon"
+                    width={36}
+                    height={36}
+                    className="mr-5 -translate-y-1"
                   />
                   <p className="text-white text-lg -translate-x-2">
                     Pathum Wat

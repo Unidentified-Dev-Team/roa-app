@@ -1,5 +1,6 @@
 import { SectionHeader } from "@/components/header/sectionHeader/sectionHeader";
 import Link from "next/link";
+import Image from "next/image";
 
 // TODO: update content
 export default function ConstructionPage() {
@@ -28,9 +29,12 @@ export default function ConstructionPage() {
         {/* main content */}
         <div className="flex gap-5 px-70 2xl:px-110 my-6">
           <div className="w-1/2">
-            <img
+            <Image
               src="/images/works/organizer/21.png"
-              className="mx-auto w-100 h-110  2xl:w-120 2xl:h-130 object-cover rounded-tl-3xl"
+              alt="organizer work"
+              width={480}
+              height={520}
+              className="mx-auto w-100 h-110 2xl:w-120 2xl:h-130 object-cover rounded-tl-3xl"
             />
             <p className="text-center font-semibold text-xl my-8">
               ออกแบบพื้นที่ขายและโซนจัดแสดง
@@ -49,8 +53,11 @@ export default function ConstructionPage() {
               ผู้ประกอบการและผู้เข้าชม
               <br />
             </p>
-            <img
+            <Image
               src="/images/works/organizer/22.png"
+              alt="organizer work"
+              width={480}
+              height={520}
               className="mx-auto w-100 h-110 2xl:w-120 2xl:h-130 object-cover rounded-br-3xl"
             />
           </div>
@@ -62,10 +69,14 @@ export default function ConstructionPage() {
         </p>
         <div className="grid grid-cols-3 w-full">
           <div>
-            <img
-              src="/images/works/organizer/ex1.jpg"
-              className="w-full h-120 object-cover"
-            />
+            <div className="relative w-full h-120">
+              <Image
+                src="/images/works/organizer/ex1.jpg"
+                alt="organizer work"
+                fill
+                className="object-cover"
+              />
+            </div>
             <p className="text-center text-xl font-semibold mt-3">
               ใส่ใจในทุกงาน
             </p>
@@ -74,10 +85,14 @@ export default function ConstructionPage() {
             </p>
           </div>
           <div className="border-l border-r ">
-            <img
-              src="/images/works/organizer/ex2.jpg"
-              className="w-full h-120 object-cover"
-            />
+            <div className="relative w-full h-120">
+              <Image
+                src="/images/works/organizer/ex2.jpg"
+                alt="organizer work"
+                fill
+                className="object-cover"
+              />
+            </div>
             <p className="text-center text-xl font-semibold mt-3">
               พร้อมออกแบบและแนะนำ
             </p>
@@ -86,10 +101,14 @@ export default function ConstructionPage() {
             </p>
           </div>
           <div>
-            <img
-              src="/images/works/organizer/ex3.jpg"
-              className="w-full h-120 object-cover"
-            />
+            <div className="relative w-full h-120">
+              <Image
+                src="/images/works/organizer/ex3.jpg"
+                alt="organizer work"
+                fill
+                className="object-cover"
+              />
+            </div>
             <p className="text-center text-xl font-semibold mt-3">
               รองรับทุกงาน exhibition
             </p>

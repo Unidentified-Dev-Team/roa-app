@@ -1,5 +1,6 @@
 import { SectionHeader } from "@/components/header/sectionHeader/sectionHeader";
 import Link from "next/link";
+import Image from 'next/image';
 
 // TODO: update content
 export default function ConstructionPage() {
@@ -26,9 +27,12 @@ export default function ConstructionPage() {
         {/* main content */}
         <div className="flex gap-5 px-70 2xl:px-110 my-6">
           <div className="w-1/2">
-            <img
+            <Image
               src="/images/works/consultant/19.jpg"
-              className="mx-auto w-100 h-110  2xl:w-120 2xl:h-130 object-cover rounded-tl-3xl"
+              alt="consultant work"
+              width={480}
+              height={520}
+              className="mx-auto w-100 h-110 2xl:w-120 2xl:h-130 object-cover rounded-tl-3xl"
             />
             <p className="text-center font-semibold text-xl my-8">
               ผสานความรู้ด้านบัญชี การเงิน
@@ -48,8 +52,11 @@ export default function ConstructionPage() {
               อย่างมีประสิทธิภาพ
               <br />
             </p>
-            <img
+            <Image
               src="/images/works/consultant/20.jpg"
+              alt="consultant work"
+              width={480}
+              height={520}
               className="mx-auto w-100 h-110 2xl:w-120 2xl:h-130 object-cover rounded-br-3xl"
             />
           </div>
@@ -67,8 +74,11 @@ export default function ConstructionPage() {
         </p>
         <div className="grid grid-cols-3 w-full">
           <div>
-            <img
+            <Image
               src="/images/works/consultant/con1.jpg"
+              alt="consultant work"
+              width={800}
+              height={600}
               className="w-full h-120 object-cover"
             />
             <p className="text-center text-xl font-semibold mt-3">
@@ -79,20 +89,28 @@ export default function ConstructionPage() {
             </p>
           </div>
           <div className="border-l border-r ">
-            <img
-              src="/images/works/consultant/con2.jpg"
-              className="w-full h-120 object-cover"
-            />
+            <div className="relative w-full h-120">
+              <Image
+                src="/images/works/consultant/con2.jpg"
+                alt="consultant work"
+                fill
+                className="object-cover"
+              />
+            </div>
             <p className="text-center text-xl font-semibold mt-3">
               หรือจะแบบตัวต่อตัว
             </p>
             <p className="text-center">ลงลึกแบบละเอียดและมีความเป็นส่วนตัว</p>
           </div>
           <div>
-            <img
-              src="/images/works/consultant/con3.jpg"
-              className="w-full h-120 object-cover"
-            />
+            <div className="relative w-full h-120">
+              <Image
+                src="/images/works/consultant/con3.jpg"
+                alt="consultant work"
+                fill
+                className="object-cover"
+              />
+            </div>
             <p className="text-center text-xl font-semibold mt-3">
               เหมาแบบบริษัทก็ยังได้
             </p>
