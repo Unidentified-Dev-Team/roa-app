@@ -30,14 +30,13 @@ export default function ConstructionPage() {
           <div className="grid grid-cols-2 px-20">
             <div className="border-r">
               <div className="flex items-center gap-4 mb-6">
-                <Image
-                  src="/images/bulbandbook.png"
-                  alt="bulb and book icon"
-                  width={48}
-                  height={48}
-                />
                 <div className="rounded-full border-2 p-2">
-                  <img src={"/images/bulbandbook.png"} className="size-12" />
+                  <Image
+                    src="/images/bulbandbook.png"
+                    alt="bulb and book"
+                    width={48}
+                    height={48}
+                  />
                 </div>
                 <p className="font-bold text-xl">สิ่งที่จะได้เรียนรู้</p>
               </div>
@@ -65,15 +64,14 @@ export default function ConstructionPage() {
 
             <div>
               <div className="flex gap-4 pl-20 my-10">
-                <Image
-                  src="/images/money.png"
-                  alt="money icon"
-                  width={48}
-                  height={48}
-                />
                 <div className="rounded-full border-2 p-2">
-                  <img src={"/images/money.png"} className="size-12" />
-                </div>{" "}
+                  <Image
+                    src="/images/money.png"
+                    alt="money icon"
+                    width={48}
+                    height={48}
+                  />
+                </div>
                 <p className="font-bold text-xl">
                   ราคาคอร์ส
                   <br />
@@ -81,15 +79,14 @@ export default function ConstructionPage() {
                 </p>
               </div>
               <div className="flex gap-4 pl-20 my-10">
-                <Image
-                  src="/images/chronometer.png"
-                  alt="chronometer icon"
-                  width={48}
-                  height={48}
-                />
                 <div className="rounded-full border-2 p-2">
-                  <img src={"/images/chronometer.png"} className="size-12" />
-                </div>{" "}
+                  <Image
+                    src="/images/chronometer.png"
+                    alt="chronometer icon"
+                    width={48}
+                    height={48}
+                  />
+                </div>
                 <p className="font-bold text-xl">
                   ระยะเวลาคอร์ส
                   <br />
