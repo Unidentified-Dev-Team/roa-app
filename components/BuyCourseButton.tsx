@@ -1,0 +1,26 @@
+import Image from "next/image";
+interface props {
+  price: number;
+}
+
+export function BuyCourseButton({ price }: props) {
+  const amount: string = price.toFixed(2);
+  return (
+    <a
+      className=" flex bg-[#00896E] border border-[#FFFFFF] items-center mt-6 justify-center rounded-full w-50 mx-auto py-2 px-2 text-lg border gap-2"
+      href={`https://api-sbox.elementpay.io/merchant/light/#!/?amount=${amount}&key=2196f75d-17af-11f1-8bb9-0206e0436cc1&env=sandbox`}
+      target="_blank"
+    >
+      <div className="rounded-full p-1.5 bg-white">
+        <Image
+          src={"/images/paymentmethod.png"}
+          alt="payment section logo"
+          width={30}
+          height={30}
+          className="object-contain"
+        />
+      </div>
+      <p className="text-white">จองและชำระเงิน</p>
+    </a>
+  );
+}
