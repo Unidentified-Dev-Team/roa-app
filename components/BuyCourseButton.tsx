@@ -5,6 +5,7 @@ interface props {
 
 export function BuyCourseButton({ price }: props) {
   const amount: string = price.toFixed(2);
+  console.log(process.env.MERCHANT_KEY);
   return (
     <a
       className=" flex bg-[#00896E] border border-[#FFFFFF] items-center mt-6 justify-center rounded-full w-50 mx-auto py-2 px-2 text-lg border gap-2"
