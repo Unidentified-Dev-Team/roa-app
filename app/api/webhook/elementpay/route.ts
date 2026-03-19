@@ -11,6 +11,7 @@ interface ResponseBody {
   timestamp: string;
 }
 
+const apiBaseUrl = process.env.API_BASE_URL ?? "";
 const secret = process.env.SECRET_KEY ?? "";
 const merchantKey = process.env.MERCHANT_KEY ?? "";
 const webhookSecret = process.env.WEBHOOK_SECRET ?? "";
@@ -23,9 +24,10 @@ export async function POST(req: NextRequest) {
   const hash = formData.get("hash");
   const amount = Number(formData.get("amount")) ?? 0;
   const id = formData.get("id")?.toString() ?? "";
-  const data = formData.get("data");
-  const parsedData: DataBody | null =
-    typeof data === "string" ? JSON.parse(data) : null;
+  const orderId = formData.get("order")?.toString() ?? "";
+  // const data = formData.get("data");
+  // const parsedData: DataBody | null =
+  //   typeof data === "string" ? JSON.parse(data) : null;
 
   // TODO: delete this
   // for (const [key, value] of formData.entries()) {
@@ -34,17 +36,24 @@ export async function POST(req: NextRequest) {
 
   // check incoming request
   const method = formData.get("method");
-  const verifiedId = await verifyMerchantOrderID(
-    id,
-    parsedData?.merchantOrder ?? "",
-  );
+  const verifiedPaymentId = await verifyMerchantOrderID(id, orderId);
+
   switch (method) {
     // check method
     case "check":
-      if (!verifiedId) {
+      if (hash === "badhash") {
+        const resBody = createResponse(401, "Wrong hash", timestamp.toString());
+        const hashed = hashResponse(resBody);
+        return NextResponse.json({
+          response: resBody,
+          hash: hashed,
+        });
+      }
+
+      if (amount <= 0) {
         const resBody = createResponse(
           475,
-          "Wrong order id",
+          "Wrong amount",
           timestamp.toString(),
         );
         const hashed = hashResponse(resBody);
@@ -54,17 +63,10 @@ export async function POST(req: NextRequest) {
         });
       }
 
-      if (hash === "badhash") {
-        const resBody = createResponse(401, "Wrong hash", timestamp.toString());
-        const hashed = hashResponse(resBody);
-        return NextResponse.json({
-          response: resBody,
-          hash: hashed,
-        });
-      } else if (amount <= 0) {
+      if (!verifiedPaymentId) {
         const resBody = createResponse(
           475,
-          "Wrong amount",
+          "Wrong order id",
           timestamp.toString(),
         );
         const hashed = hashResponse(resBody);
@@ -87,10 +89,19 @@ export async function POST(req: NextRequest) {
 
     // pay method
     case "pay":
-      if (!verifiedId) {
+      if (hash === "badhash") {
+        const resBody = createResponse(401, "Wrong hash", timestamp.toString());
+        const hashed = hashResponse(resBody);
+        return NextResponse.json({
+          response: resBody,
+          hash: hashed,
+        });
+      }
+
+      if (amount <= 0) {
         const resBody = createResponse(
           475,
-          "Wrong order id",
+          "Wrong amount",
           timestamp.toString(),
         );
         const hashed = hashResponse(resBody);
@@ -99,17 +110,11 @@ export async function POST(req: NextRequest) {
           hash: hashed,
         });
       }
-      if (hash === "badhash") {
-        const resBody = createResponse(401, "Wrong hash", timestamp.toString());
-        const hashed = hashResponse(resBody);
-        return NextResponse.json({
-          response: resBody,
-          hash: hashed,
-        });
-      } else if (amount <= 0) {
+
+      if (!verifiedPaymentId) {
         const resBody = createResponse(
           475,
-          "Wrong amount",
+          "Wrong order id",
           timestamp.toString(),
         );
         const hashed = hashResponse(resBody);
@@ -149,9 +154,9 @@ function hashResponse(resBody: ResponseBody) {
 
 async function verifyMerchantOrderID(
   paymentId: string,
-  merchantOrderId: string,
+  orderId: string,
 ): Promise<boolean> {
-  const apiUrl = "https://api-sbox.elementpay.io/merchant/getStatus";
+  const apiUrl = `${apiBaseUrl}/merchant/getStatus`;
 
   const timestamp = Math.floor(Date.now() / 1000);
 
@@ -177,8 +182,8 @@ async function verifyMerchantOrderID(
   const data = await res.json();
 
   if (data.error?.code === 474) return false;
-
-  if (data.response?.order !== merchantOrderId) return false;
+  if (data.response?.id != paymentId) return false;
+  if (data.response?.order != orderId) return false;
 
   return true;
 }
