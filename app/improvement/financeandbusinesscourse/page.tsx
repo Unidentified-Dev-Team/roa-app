@@ -2,6 +2,7 @@ import { SectionHeader } from "@/components/header/sectionHeader/sectionHeader";
 import { ImprovementPaymentsList } from "@/components/ImprovementPaymentsList";
 import Link from "next/link";
 import Image from "next/image";
+import { BuyCourseButton } from "@/components/BuyCourseButton";
 // TODO: update content
 export default function ConstructionPage() {
   return (
@@ -32,8 +33,15 @@ export default function ConstructionPage() {
             {/* LEFT */}
             <div className="md:border-r md:pr-6">
               <div className="flex items-center gap-4 mb-6">
-                <Image src="/images/bulbandbook.png" alt="icon" width={40} height={40} />
-                <p className="font-bold text-lg md:text-xl">สิ่งที่จะได้เรียนรู้</p>
+                <div className="rounded-full border-2 p-2">
+                  <Image
+                    src="/images/bulbandbook.png"
+                    alt="bulb and book"
+                    width={48}
+                    height={48}
+                  />
+                </div>
+                <p className="font-bold text-xl">สิ่งที่จะได้เรียนรู้</p>
               </div>
 
               <div className="space-y-2 text-sm md:text-base">
@@ -52,12 +60,17 @@ export default function ConstructionPage() {
               </div>
             </div>
 
-            {/* RIGHT */}
-            <div className="space-y-6">
-
-              <div className="flex items-center gap-4">
-                <Image src="/images/money.png" alt="money" width={40} height={40} />
-                <p className="font-bold text-lg md:text-xl">
+            <div>
+              <div className="flex gap-4 pl-20 my-10">
+                <div className="rounded-full border-2 p-2">
+                  <Image
+                    src="/images/money.png"
+                    alt="money icon"
+                    width={48}
+                    height={48}
+                  />
+                </div>
+                <p className="font-bold text-xl">
                   ราคาคอร์ส
                   <br />
                   <span className="font-normal text-sm md:text-base">
@@ -65,10 +78,16 @@ export default function ConstructionPage() {
                   </span>
                 </p>
               </div>
-
-              <div className="flex items-center gap-4">
-                <Image src="/images/chronometer.png" alt="time" width={40} height={40} />
-                <p className="font-bold text-lg md:text-xl">
+              <div className="flex gap-4 pl-20 my-10">
+                <div className="rounded-full border-2 p-2">
+                  <Image
+                    src="/images/chronometer.png"
+                    alt="chronometer icon"
+                    width={48}
+                    height={48}
+                  />
+                </div>
+                <p className="font-bold text-xl">
                   ระยะเวลาคอร์ส
                   <br />
                   <span className="font-normal text-sm md:text-base">
@@ -77,38 +96,38 @@ export default function ConstructionPage() {
                 </p>
               </div>
 
-              <div className="border my-4"></div>
-
-              {/* BUTTON */}
-              <Link
-                href="/improvement"
-                className="block text-center rounded-full w-full md:w-fit px-6 py-2 mx-auto border border-[#007BFF]"
-              >
-                ดูคอร์สอื่นๆ
-              </Link>
-
-              {/* CONTACT */}
+              {/* horizontal line */}
+              <div className="border mx-10"></div>
+              <BuyCourseButton price={5350} />
               <div>
-                <p className="text-center font-bold text-lg md:text-xl mb-3 mt-6">
-                  สนใจคอร์สติดต่อ
+                <p className="text-center font-bold text-xl my-2">
+                  ต้องสอบถามเพิ่มหรือดูคอร์สอื่นๆ ?
                 </p>
-
-                <a
-                  href="https://www.facebook.com/derek.cough"
-                  target="_blank"
-                  className="bg-[#1877F2] flex items-center justify-center rounded-full w-full md:w-[250px] mx-auto py-2"
-                >
-                  <Image
-                    src="/images/facebook.png"
-                    alt="facebook"
-                    width={28}
-                    height={28}
-                    className="mr-3"
-                  />
-                  <p className="text-white text-sm md:text-lg">
-                    Pathum Wat
-                  </p>
-                </a>
+                <div className="flex gap-2 items-center justify-center">
+                  <a
+                    className="bg-[#1877F2] flex items-center justify-center rounded-full border border-white w-50 py-2"
+                    href="https://www.facebook.com/derek.cough"
+                    target="_blank"
+                  >
+                    <Image
+                      src="/images/facebook.png"
+                      alt="facebook icon"
+                      width={36}
+                      height={36}
+                      className="size-9 mr-5 -translate-y-1"
+                    />
+                    <p className="text-white text-lg -translate-x-2">
+                      Pathum Wat
+                    </p>
+                  </a>
+                  <div className="inline-block h-9 w-px bg-black"></div>
+                  <Link
+                    className=" flex items-center justify-center rounded-full w-40 py-2 text-lg border border-[#007BFF]"
+                    href={"/improvement"}
+                  >
+                    ดูคอร์สอื่นๆ
+                  </Link>
+                </div>
               </div>
 
             </div>
