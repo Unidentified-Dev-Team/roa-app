@@ -6,7 +6,6 @@ import Image from "next/image";
 export default function ConstructionPage() {
   return (
     <>
-      {/* header */}
       <SectionHeader
         imageUrl="/images/courseImages/16.1.jpg"
         title="สอนตั้งแต่เริ่มต้นจนถึงปิดงบสำหรับคนที่ยังไม่เป็นตั้งแต่เริ่ม"
@@ -14,135 +13,117 @@ export default function ConstructionPage() {
       />
 
       <div className="bg-linear-to-b from-white to-white via-[#007BFF]/15">
-        <div className="mx-50 my-10 bg-white rounded-lg shadow-md py-4">
-          <div className="px-20 mb-6">
-            <p className="text-xl font-bold mb-4">เกี่ยวกับคอร์สนี้</p>
-            <p>
+        <div className="mx-4 md:mx-10 lg:mx-20 xl:mx-40 my-10 bg-white rounded-lg shadow-md py-6">
+
+          {/* About */}
+          <div className="px-4 md:px-10 lg:px-20 mb-6">
+            <p className="text-lg md:text-xl font-bold mb-4">เกี่ยวกับคอร์สนี้</p>
+            <p className="text-sm md:text-base">
               คอร์สนี้จะช่วยเปลี่ยนงานบัญชีที่เคยยุ่งยากให้กลายเป็นเรื่องเข้าใจง่าย
-              ด้วยการเรียนรู้ “เส้นทางของเงินและเอกสาร”
-              ในธุรกิจตั้งแต่ต้นจนจบไปจนถึงขั้นตอนสำคัญอย่างการปิดงบและอ่านงบการเงินเพื่อให้เห็นสถานะทางการเงิน
-              ของธุรกิจได้อย่างชัดเจนและถูกต้อง
+              ด้วยการเรียนรู้ “เส้นทางของเงินและเอกสาร” ในธุรกิจตั้งแต่ต้นจนจบ
+              ไปจนถึงขั้นตอนสำคัญอย่างการปิดงบและอ่านงบการเงิน
             </p>
           </div>
 
-          {/* horizontal line */}
-          <div className="border mx-10 my-6"></div>
+          <div className="border mx-4 md:mx-10 my-6"></div>
 
-          <div className="grid grid-cols-2 px-20">
-            <div className="border-r">
+          {/* GRID */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-10 px-4 md:px-10 lg:px-20">
+
+            {/* LEFT */}
+            <div className="md:border-r md:pr-6">
               <div className="flex items-center gap-4 mb-6">
-                <Image
-                  src="/images/bulbandbook.png"
-                  alt="bulb and book icon"
-                  width={48}
-                  height={48}
-                />
-                <div className="rounded-full border-2 p-2">
-                  <img src={"/images/bulbandbook.png"} className="size-12" />
-                </div>{" "}
-                <p className="font-bold text-xl">สิ่งที่จะได้เรียนรู้</p>
+                <Image src="/images/bulbandbook.png" alt="icon" width={40} height={40} />
+                <p className="font-bold text-lg md:text-xl">สิ่งที่จะได้เรียนรู้</p>
               </div>
-              <div className="grid grid-cols-2">
-                <p className="font-semibold my-1">
-                  -ลงบันทึกบัญชี PO,AP,OE,PS,PV
-                </p>
-                <p className="font-semibold my-1">-งบดุล</p>
-                <p className="font-semibold my-1">
-                  -ลงบันทึกบัญชี PR,AR,SO,IV,RE
-                </p>
-                <p className="font-semibold my-1">-งบแสดงสถานะการเงิน</p>
-                <p className="font-semibold my-1">
-                  -ต้นทุน ซื้อ-ขาย ค่าใช้จ่ายขาย
-                </p>
-                <p className="font-semibold my-1">-เอกสารและดีเทลประกอบงบ</p>
-                <p className="font-semibold my-1">-งบทดลอง TB/BAL</p>
-                <p className="font-semibold my-1">-ทรัพย์สินหนี้สินทุน</p>
-                <p className="font-semibold my-1">-รายละเอียดประกอบงบทดลอง</p>
-                <p className="font-semibold my-1">-ค่าใช้จ่ายบริหาร</p>
-                <p className="font-semibold my-1">
-                  -ปิดบันทึกภาษีซื้อขายและภงด
-                </p>
-                <p className="font-semibold my-1">
-                  -รู้และเข้าใจการ-กระทบยอด GL/Reconcile
-                </p>
-                <p className="font-semibold my-1">
-                  -ลงบันทึกประจำวัน เดบิต เครดิต ของเส้นทางเอกสาร
-                </p>
-                <p className="font-semibold my-1">-งบกำไรขาดทุน</p>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm md:text-base">
+                <p>- ลงบันทึกบัญชี PO, AP, OE, PS, PV</p>
+                <p>- งบดุล</p>
+                <p>- ลงบันทึกบัญชี PR, AR, SO, IV, RE</p>
+                <p>- งบแสดงสถานะการเงิน</p>
+                <p>- ต้นทุน ซื้อ-ขาย ค่าใช้จ่ายขาย</p>
+                <p>- เอกสารและดีเทลประกอบงบ</p>
+                <p>- งบทดลอง TB/BAL</p>
+                <p>- ทรัพย์สินหนี้สินทุน</p>
+                <p>- รายละเอียดประกอบงบทดลอง</p>
+                <p>- ค่าใช้จ่ายบริหาร</p>
+                <p>- ปิดบันทึกภาษีซื้อขายและภงด</p>
+                <p>- GL / Reconcile</p>
+                <p>- เดบิต เครดิต ของเส้นทางเอกสาร</p>
+                <p>- งบกำไรขาดทุน</p>
               </div>
             </div>
 
-            <div>
-              <div className="flex gap-4 pl-20 my-10">
-                <Image
-                  src="/images/money.png"
-                  alt="money icon"
-                  width={48}
-                  height={48}
-                />
-                <div className="rounded-full border-2 p-2">
-                  <img src={"/images/money.png"} className="size-12" />
-                </div>{" "}
-                <p className="font-bold text-xl">
+            {/* RIGHT */}
+            <div className="space-y-6">
+
+              <div className="flex items-center gap-4">
+                <Image src="/images/money.png" alt="money" width={40} height={40} />
+                <p className="font-bold text-lg md:text-xl">
                   ราคาคอร์ส
                   <br />
-                  <span className="font-normal">4,815 บาท (รวมภาษีแล้ว) </span>
-                </p>
-              </div>
-              <div className="flex gap-4 pl-20 my-10">
-                <Image
-                  src="/images/chronometer.png"
-                  alt="chronometer icon"
-                  width={48}
-                  height={48}
-                />
-                <div className="rounded-full border-2 p-2">
-                  <img src={"/images/chronometer.png"} className="size-12" />
-                </div>{" "}
-                <p className="font-bold text-xl">
-                  ระยะเวลาคอร์ส
-                  <br />
-                  <span className="font-normal">9 ชั่วโมง</span>
+                  <span className="font-normal text-sm md:text-base">
+                    4,815 บาท (รวมภาษีแล้ว)
+                  </span>
                 </p>
               </div>
 
-              {/* horizontal line */}
-              <div className="border mx-10"></div>
+              <div className="flex items-center gap-4">
+                <Image src="/images/chronometer.png" alt="time" width={40} height={40} />
+                <p className="font-bold text-lg md:text-xl">
+                  ระยะเวลาคอร์ส
+                  <br />
+                  <span className="font-normal text-sm md:text-base">
+                    9 ชั่วโมง
+                  </span>
+                </p>
+              </div>
+
+              <div className="border my-4"></div>
+
+              {/* BUTTON */}
               <Link
-                className=" flex items-center mt-6 justify-center rounded-full w-[10vw] mx-auto py-2 text-lg border border-[#007BFF]"
-                href={"/improvement"}
+                href="/improvement"
+                className="block text-center rounded-full w-full md:w-fit px-6 py-2 mx-auto border border-[#007BFF]"
               >
                 ดูคอร์สอื่นๆ
               </Link>
+
+              {/* CONTACT */}
               <div>
-                <p className="text-center font-bold text-xl mb-3 mt-6">
+                <p className="text-center font-bold text-lg md:text-xl mb-3 mt-6">
                   สนใจคอร์สติดต่อ
                 </p>
+
                 <a
-                  className="bg-[#1877F2] flex items-center justify-center rounded-full border border-white w-[15vw] mb-4 mx-auto py-2"
                   href="https://www.facebook.com/derek.cough"
                   target="_blank"
+                  className="bg-[#1877F2] flex items-center justify-center rounded-full w-full md:w-[250px] mx-auto py-2"
                 >
                   <Image
                     src="/images/facebook.png"
-                    alt="facebook icon"
-                    width={36}
-                    height={36}
-                    className="mr-5 -translate-y-1"
+                    alt="facebook"
+                    width={28}
+                    height={28}
+                    className="mr-3"
                   />
-                  <p className="text-white text-lg -translate-x-2">
+                  <p className="text-white text-sm md:text-lg">
                     Pathum Wat
                   </p>
                 </a>
               </div>
+
             </div>
           </div>
-          {/* horizontal line */}
-          <div className="border mx-10 my-6"></div>
+
+          <div className="border mx-4 md:mx-10 my-6"></div>
+
           {/* Payments */}
-          <div className="col-span-2 px-20">
+          <div className="px-4 md:px-10 lg:px-20">
             <ImprovementPaymentsList />
           </div>
+
         </div>
       </div>
     </>
