@@ -539,7 +539,7 @@ export default function WorkCreditsPage() {
       } else {
         setCategory("consultant");
       }
-    } catch (err) { }
+    } catch (err) {}
   }, []);
 
   useEffect(() => {
@@ -575,7 +575,7 @@ export default function WorkCreditsPage() {
         ].map((item) => (
           <button
             key={item.value}
-            onClick={() => setCategory(item.value as any)}
+            onClick={() => setCategory(item.value)}
             className={`w-max md:w-50  px-2 py-2 xl:py-3 rounded-full border text-sm shadow-sm transition cursor-pointer
                         ${
                           category === item.value
@@ -607,7 +607,7 @@ export default function WorkCreditsPage() {
       </div>
 
       {/* GRID */}
-      <section className="grid grid-cols-2 gap-4 px-4 lg:px-20 xl:px-50 mb-20">
+      <section className="grid grid-cols-2 gap-2 lg:gap-4 px-6 lg:px-24 xl:px-65 mb-20">
         {photoData &&
           photoData.map((p) => (
             <article

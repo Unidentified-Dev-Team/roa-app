@@ -7,7 +7,6 @@ import { BuyCourseButton } from "@/components/BuyCourseButton";
 export default function ConstructionPage() {
   return (
     <>
-      {/* header */}
       <SectionHeader
         imageUrl="/images/courseImages/16.2.jpg"
         title="หัวข้อปิดงบ สำหรับคนทำเป็นจนถึง GL/Reconcile"
@@ -15,21 +14,25 @@ export default function ConstructionPage() {
       />
 
       <div className="bg-linear-to-b from-white to-white via-[#007BFF]/15">
-        <div className="mx-50 my-10 bg-white rounded-lg shadow-md py-4">
-          <div className="px-20 mb-6">
-            <p className="text-xl font-bold mb-4">เกี่ยวกับคอร์สนี้</p>
-            <p>
+        <div className="mx-4 md:mx-10 lg:mx-20 xl:mx-40 my-10 bg-white rounded-lg shadow-md py-6">
+
+          {/* About */}
+          <div className="px-4 md:px-10 lg:px-20 mb-6">
+            <p className="text-lg md:text-xl font-bold mb-4">เกี่ยวกับคอร์สนี้</p>
+            <p className="text-sm md:text-base">
               คอร์สนี้ออกแบบมาให้ตรงกับประเภทธุรกิจของคุณจริงๆเพื่อให้สามารถนำความรู้ไปใช้ได้ทันที
-              เนื้อหาถูกปรับให้เข้ากับการสร้างโครงสร้างธุรกิจของผู้เรียนครอบคลุมตั้งแต่การจัดทำงบประมาณการจัดการบัญชี
-              การเงินที่จำเป็นไปจนถึงการเตรียมเอกสารประกอบงบอย่างครบถ้วนเพื่อให้คุณมีเครื่องมือในการบริหารกิจการได้อย่างมีประสิทธิภาพมากที่สุด
+              เนื้อหาถูกปรับให้เข้ากับการสร้างโครงสร้างธุรกิจของผู้เรียนครอบคลุมตั้งแต่การจัดทำงบประมาณ
+              การจัดการบัญชี การเงิน ไปจนถึงการเตรียมเอกสารประกอบงบอย่างครบถ้วน
             </p>
           </div>
 
-          {/* horizontal line */}
-          <div className="border mx-10 my-6"></div>
+          <div className="border mx-4 md:mx-10 my-6"></div>
 
-          <div className="grid grid-cols-2 px-20">
-            <div className="border-r">
+          {/* GRID */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-10 px-4 md:px-10 lg:px-20">
+
+            {/* LEFT */}
+            <div className="md:border-r md:pr-6">
               <div className="flex items-center gap-4 mb-6">
                 <div className="rounded-full border-2 p-2">
                   <Image
@@ -41,25 +44,20 @@ export default function ConstructionPage() {
                 </div>
                 <p className="font-bold text-xl">สิ่งที่จะได้เรียนรู้</p>
               </div>
-              <div className="grid grid-cols-2">
-                <p className="font-semibold my-1">-งบทดลอง TB/BAL</p>
-                <p className="font-semibold my-1">-ค่าใช้จ่ายขาย</p>
-                <p className="font-semibold my-1">-รายละเอียดประกอบงบทดลอง</p>
-                <p className="font-semibold my-1">
-                  -ทรัพย์สินค่าเสื่อมหนี้สินทุน
-                </p>
-                <p className="font-semibold my-1">-งบกำไรขาดทุน</p>
-                <p className="font-semibold my-1">
-                  -ปิดบันทึกภาษีซื้อขายและ ภงด
-                </p>
-                <p className="font-semibold my-1">-ต้นทุนซื้อและขาย</p>
-                <p className="font-semibold my-1">-งบแสดงสถานะการเงิน</p>
-                <p className="font-semibold my-1">-ค่าใช้จ่ายบริหาร</p>
-                <p className="font-semibold my-1">-งบดุล</p>
-                <p className="font-semibold my-1">
-                  -ทรัพย์สินค่าเสื่อมหนี้สินทุน
-                </p>
-                <p className="font-semibold my-1">-เอกสารและดีเทลประกอบงบ</p>
+
+              {/* Responsive list */}
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm md:text-base">
+                <p>- งบทดลอง TB/BAL</p>
+                <p>- ค่าใช้จ่ายขาย</p>
+                <p>- รายละเอียดประกอบงบทดลอง</p>
+                <p>- ทรัพย์สินค่าเสื่อมหนี้สินทุน</p>
+                <p>- งบกำไรขาดทุน</p>
+                <p>- ปิดบันทึกภาษีซื้อขายและ ภงด</p>
+                <p>- ต้นทุนซื้อและขาย</p>
+                <p>- งบแสดงสถานะการเงิน</p>
+                <p>- ค่าใช้จ่ายบริหาร</p>
+                <p>- งบดุล</p>
+                <p>- เอกสารและดีเทลประกอบงบ</p>
               </div>
             </div>
 
@@ -76,7 +74,9 @@ export default function ConstructionPage() {
                 <p className="font-bold text-xl">
                   ราคาคอร์ส
                   <br />
-                  <span className="font-normal">3,210 บาท (รวมภาษีแล้ว) </span>
+                  <span className="font-normal text-sm md:text-base">
+                    3,210 บาท (รวมภาษีแล้ว)
+                  </span>
                 </p>
               </div>
               <div className="flex gap-4 pl-20 my-10">
@@ -91,7 +91,9 @@ export default function ConstructionPage() {
                 <p className="font-bold text-xl">
                   ระยะเวลาคอร์ส
                   <br />
-                  <span className="font-normal">6 ชั่วโมง</span>
+                  <span className="font-normal text-sm md:text-base">
+                    6 ชั่วโมง
+                  </span>
                 </p>
               </div>
               {/* horizontal line */}
@@ -127,14 +129,17 @@ export default function ConstructionPage() {
                   </Link>
                 </div>
               </div>
+
             </div>
           </div>
-          {/* horizontal line */}
-          <div className="border mx-10 my-6"></div>
+
+          <div className="border mx-4 md:mx-10 my-6"></div>
+
           {/* Payments */}
-          <div className="col-span-2 px-20">
+          <div className="px-4 md:px-10 lg:px-20">
             <ImprovementPaymentsList />
           </div>
+
         </div>
       </div>
     </>
