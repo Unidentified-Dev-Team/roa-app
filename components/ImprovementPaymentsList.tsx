@@ -29,7 +29,7 @@ export function ImprovementPaymentsList() {
         <p className="font-bold text-xl">การชำระเงินที่รองรับ</p>
       </div>
       {/* content */}
-      <div className="flex flex-wrap justify-center gap-y-3 md:gap-x-8  2xl:gap-x-20 md:px-20 2xl:px-70">
+      <div className="flex flex-wrap justify-center gap-y-3 gap-x-6 md:gap-x-8 2xl:gap-x-20 md:px-20 2xl:px-70">
         {paymentImages.map((imageSrc, index) => (
           <Image
             key={index}

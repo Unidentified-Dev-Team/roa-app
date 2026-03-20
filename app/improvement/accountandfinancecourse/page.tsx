@@ -11,20 +11,21 @@ export default function ConstructionPage() {
       <SectionHeader
         imageUrl="/images/courseImages/16.3.jpg"
         title="Management Accounting and Finace"
-        imageStyle="translate-y-[-20%] 2xl:translate-y-[-35%]"
       />
 
       <div className="bg-linear-to-b from-white to-white via-[#007BFF]/15">
         <div className="mx-4 md:mx-10 lg:mx-20 xl:mx-40 my-10 bg-white rounded-lg shadow-md py-6">
-
           {/* About */}
           <div className="px-4 md:px-10 lg:px-20 mb-6">
-            <p className="text-lg md:text-xl font-bold mb-4">เกี่ยวกับคอร์สนี้</p>
+            <p className="text-lg md:text-xl font-bold mb-4">
+              เกี่ยวกับคอร์สนี้
+            </p>
             <p className="text-sm md:text-base">
               คอร์สนี้ออกแบบมาเพื่อพัฒนาทักษะด้านการบริหารจัดการและการตัดสินใจทางธุรกิจอย่างเป็นระบบช่วยให้ผู้เรียน
               เข้าใจภาพรวมการทำงานขององค์กร การวางแผนเชิงกลยุทธ์
               และการจัดการข้อมูลสำคัญได้อย่างมั่นใจ เหมาะสำหรับผู้บริหาร
-              เจ้าของกิจการ และผู้ที่ต้องการต่อยอดการทำงานให้มีประสิทธิภาพมากขึ้น
+              เจ้าของกิจการ
+              และผู้ที่ต้องการต่อยอดการทำงานให้มีประสิทธิภาพมากขึ้น
             </p>
           </div>
 
@@ -32,7 +33,6 @@ export default function ConstructionPage() {
 
           {/* GRID */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-10 px-4 md:px-10 lg:px-20">
-
             {/* LEFT */}
             <div className="md:border-r md:pr-6">
               <div className="flex items-center gap-4 mb-6">
@@ -69,7 +69,7 @@ export default function ConstructionPage() {
             </div>
 
             <div>
-              <div className="flex gap-4 pl-20 my-10">
+              <div className="flex gap-4 pl-3 lg:pl-14 xl:pl-20 my-10">
                 <div className="rounded-full border-2 p-2">
                   <Image
                     src="/images/money.png"
@@ -86,7 +86,7 @@ export default function ConstructionPage() {
                   </span>
                 </p>
               </div>
-              <div className="flex gap-4 pl-20 my-10">
+              <div className="flex gap-4 pl-3 lg:pl-14 xl:pl-20 my-10">
                 <div className="rounded-full border-2 p-2">
                   <Image
                     src="/images/chronometer.png"
@@ -138,7 +138,6 @@ export default function ConstructionPage() {
                 </div>
               </div>
             </div>
-
           </div>
 
           <div className="border mx-4 md:mx-10 my-6"></div>
@@ -147,7 +146,6 @@ export default function ConstructionPage() {
           <div className="px-4 md:px-10 lg:px-20">
             <ImprovementPaymentsList />
           </div>
-
         </div>
       </div>
     </>
