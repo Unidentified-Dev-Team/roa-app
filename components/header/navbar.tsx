@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import MovileNavbar from "./MovileNavbar";
+import Image from "next/image";
 
 export function NavBar() {
   const [scrollY, setScrollY] = useState(0);
@@ -50,7 +51,7 @@ export function NavBar() {
 
         {/* main nav */}
         <div
-          className={`flex px-20 xl:px-50 h-15 py-2 bg-white shadow-sm
+          className={`flex px-20 xl:px-50 h-15 py-2 bg-white shadow-sm relative
           ${isScrolled ? "justify-between" : "justify-around"}
           `}
         >
@@ -83,6 +84,25 @@ export function NavBar() {
                 {link.name}
               </Link>
             ))}
+
+            <div className="flex ml-5">
+              {/* TODO: add language select here */}
+              <Link
+                className="flex bg-[#00896E] border border-[#FFFFFF] items-center justify-center rounded-full w-40 py-1  text-lg border gap-2 cursor-pointer transition delay-100 duration-200 ease-in-out hover:scale-110"
+                href={"/"}
+              >
+                <div className="rounded-full p-1.5 bg-white">
+                  <Image
+                    src={"/images/paymentmethod.png"}
+                    alt="payment section logo"
+                    width={20}
+                    height={20}
+                    className="object-contain"
+                  />
+                </div>
+                <p className="text-white">การชำระเงิน</p>
+              </Link>
+            </div>
           </div>
         </div>
       </div>
