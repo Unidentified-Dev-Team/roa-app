@@ -3,8 +3,6 @@ import Image from "next/image";
 export default function FutureVisionPage() {
   return (
     <main className="w-full font-sans text-gray-800">
-      
-      {/* TITLE HEADER */}
       <section className="w-full text-center py-6 border-b bg-white">
         <div className="flex justify-center items-center mt-10 md:mt-16 mb-4">
           <div className="w-10 md:w-[60px] border-t-2 border-black/50"></div>
@@ -14,8 +12,6 @@ export default function FutureVisionPage() {
           <div className="w-10 md:w-[60px] border-t-2 border-black/50"></div>
         </div>
       </section>
-
-      {/* HERO IMAGE */}
       <section className="relative w-full h-[300px] sm:h-[380px] md:h-[480px]">
         <Image
           src="/images/intothefuture/futurebg.jpg"
@@ -31,8 +27,6 @@ export default function FutureVisionPage() {
           </h2>
         </div>
       </section>
-
-      {/* PURPOSE SECTION */}
       <section className="w-full py-10 md:py-12 px-4 md:px-10 lg:px-20 xl:px-40">
         
         <p className="text-xl md:text-2xl text-center font-extrabold">
@@ -46,15 +40,13 @@ export default function FutureVisionPage() {
           เชิงดิจิทัลอย่างสร้างสรรค์ ตั้งแต่การพัฒนานวัตกรรม การประยุกต์ใช้ AI
           ไปจนถึงการนำผลิตภัณฑ์และบริการส่งมอบ
         </p>
-
-        {/* FEATURE CARDS */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-12 mt-10">
 
           {/* CARD 1 */}
           <div className="text-center">
             <div className="relative w-full h-[300px] sm:h-[380px] md:h-[450px]">
               <Image
-                src="/images/intothefuture/future1.jpg"
+                src="/images/intothefuture/3.jpg"
                 alt="future1"
                 fill
                 className="object-cover rounded-lg"
@@ -64,12 +56,10 @@ export default function FutureVisionPage() {
               เป็นผู้นำด้านการเปลี่ยนแปลง
             </p>
           </div>
-
-          {/* CARD 2 */}
           <div className="text-center">
             <div className="relative w-full h-[300px] sm:h-[380px] md:h-[450px]">
               <Image
-                src="/images/intothefuture/future2.jpg"
+                src="/images/intothefuture/2.jpg"
                 alt="future2"
                 fill
                 className="object-cover rounded-lg"
@@ -79,12 +69,10 @@ export default function FutureVisionPage() {
               เป็นผู้พัฒนาไอเดียสู่ต้นแบบความเลิศล้ำ
             </p>
           </div>
-
-          {/* CARD 3 */}
           <div className="text-center">
             <div className="relative w-full h-[300px] sm:h-[380px] md:h-[450px]">
               <Image
-                src="/images/intothefuture/future3.jpg"
+                src="/images/intothefuture/1.jpg"
                 alt="future3"
                 fill
                 className="object-cover rounded-lg"
