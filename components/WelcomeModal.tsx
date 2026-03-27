@@ -2,6 +2,7 @@
 import Image from "next/image";
 import CloseIcon from "@mui/icons-material/Close";
 import { useRef, useState } from "react";
+import Link from "next/link";
 
 interface props {
   showModal: boolean;
@@ -31,14 +32,14 @@ export function WelcomeModal({ showModal }: props) {
           >
             <CloseIcon className="" />
           </div>
-          <div>
+          <Link href={"/payment"} onClick={() => setIsVisible(false)}>
             <Image
               src={"/images/popupimage.png"}
               width={700}
               height={700}
               alt="payment popup image"
             />
-          </div>
+          </Link>
           {/* don't show again */}
           <div className="flex flex-row-reverse gap-2 items-center py-3 px-7">
             <input type="checkbox" className="w-5 h-5" ref={inputRef} />

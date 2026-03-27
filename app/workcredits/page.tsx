@@ -551,7 +551,9 @@ export default function WorkCreditsPage() {
       {/* TITLE */}
       <div className="flex justify-center items-center mb-4 mt-18">
         <div className="w-[40px] border-t-2 border-black/50"></div>
-        <p className="text-center mx-3 text-3xl font-bold">พื้นที่แห่งผลงาน</p>
+        <h1 className="text-center mx-3 text-3xl font-bold">
+          พื้นที่แห่งผลงาน
+        </h1>
         <div className="w-[40px] border-t-2 border-black/50"></div>
       </div>
 

@@ -76,7 +76,7 @@ export default function ImprovementPage() {
       {/* header */}
       <div className="flex justify-center items-center mt-16 mb-4">
         <div className="w-6 border-t-2 border-black/50"></div>
-        <p className="mx-2 text-3xl font-bold">มุมมองต่ออนาคต</p>
+        <h1 className="mx-2 text-3xl font-bold">มุมมองต่ออนาคต</h1>
         <div className="w-6 border-t-2 border-black/50"></div>
       </div>
 
