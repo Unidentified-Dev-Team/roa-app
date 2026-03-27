@@ -11,7 +11,7 @@ export default function ConstructionPage() {
         imageUrl="/images/healthanddrink.jpg"
         title="Health Drink"
         description="เครื่องดื่มด้านสุขภาพและอาหารเพื่อสุขภาพ"
-        imageStyle="translate-y-[-30%]"
+        imageStyle="object-[0%_50%]"
       />
 
       <div className="mt-10">

@@ -6,9 +6,7 @@ export default function FutureVisionPage() {
       <section className="w-full text-center py-6 border-b bg-white">
         <div className="flex justify-center items-center mt-10 md:mt-16 mb-4">
           <div className="w-10 md:w-[60px] border-t-2 border-black/50"></div>
-          <p className="mx-3 text-xl md:text-3xl font-bold">
-            มุมมองต่ออนาคต
-          </p>
+          <h1 className="mx-3 text-xl md:text-3xl font-bold">มุมมองต่ออนาคต</h1>
           <div className="w-10 md:w-[60px] border-t-2 border-black/50"></div>
         </div>
       </section>
@@ -28,10 +26,9 @@ export default function FutureVisionPage() {
         </div>
       </section>
       <section className="w-full py-10 md:py-12 px-4 md:px-10 lg:px-20 xl:px-40">
-        
-        <p className="text-xl md:text-2xl text-center font-extrabold">
+        <h3 className="text-xl md:text-2xl text-center font-extrabold">
           จุดมุ่งหมายทางธุรกิจ
-        </p>
+        </h3>
 
         <p className="mt-4 text-center font-semibold text-gray-700 leading-6 text-sm md:text-base max-w-3xl mx-auto">
           ให้บริการและคุณภาพต่อการเรียนรู้ เพิ่มพูนมูลค่าธุรกิจ
@@ -41,7 +38,6 @@ export default function FutureVisionPage() {
           ไปจนถึงการนำผลิตภัณฑ์และบริการส่งมอบ
         </p>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-12 mt-10">
-
           {/* CARD 1 */}
           <div className="text-center">
             <div className="relative w-full h-[300px] sm:h-[380px] md:h-[450px]">
@@ -82,7 +78,6 @@ export default function FutureVisionPage() {
               เป็นผู้นำด้าน Innovation Digital Mindset
             </p>
           </div>
-
         </div>
       </section>
     </main>

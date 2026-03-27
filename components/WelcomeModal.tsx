@@ -32,7 +32,7 @@ export function WelcomeModal({ showModal }: props) {
           >
             <CloseIcon className="" />
           </div>
-          <Link href={"/improvement"} onClick={() => setIsVisible(false)}>
+          <Link href={"/payment"} onClick={() => setIsVisible(false)}>
             <Image
               src={"/images/popupimage.png"}
               width={700}

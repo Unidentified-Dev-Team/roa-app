@@ -23,9 +23,9 @@ export function ValueSection() {
       {/* header with line */}
       <div className="flex justify-center items-center mb-4 px-8">
         <div className="w-[40px] md:w-[60px] border-t-2 border-black/50"></div>
-        <p className="text-center mx-2 text-2xl md:text-3xl font-bold">
+        <h1 className="text-center mx-2 text-2xl md:text-3xl font-bold">
           คุณค่าแก่สังคม
-        </p>
+        </h1>
         <div className="w-[40px] md:w-[60px] border-t-2 border-black/50"></div>
       </div>
 

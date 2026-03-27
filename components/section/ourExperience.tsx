@@ -31,7 +31,7 @@ export function OurExperience() {
   return (
     <div className="min-w-full py-10 flex flex-col bg-gradient-to-b from-white via-[#007BFF]/15 to-white px-4 lg:px-20 xl:px-50">
       {/* headers */}
-      <p className="text-center mx-2 text-3xl font-bold">เราเคยทำอะไร?</p>
+      <h1 className="text-center mx-2 text-3xl font-bold">เราเคยทำอะไร?</h1>
       <p className="text-center mb-4 text-lg">
         เราสร้างผลงานที่สะท้อนความเชี่ยวชาญ และนวัตกรรมเพื่อ ขับเคลื่อน
         คุณภาพชีวิตและสังคมให้ดียิ่งขึ้น

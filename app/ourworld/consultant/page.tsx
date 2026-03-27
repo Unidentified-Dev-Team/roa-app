@@ -1,6 +1,6 @@
 import { SectionHeader } from "@/components/header/sectionHeader/sectionHeader";
 import Link from "next/link";
-import Image from 'next/image';
+import Image from "next/image";
 
 // TODO: update content
 export default function ConstructionPage() {
@@ -11,8 +11,9 @@ export default function ConstructionPage() {
         imageUrl="/images/consultant.png"
         title="Consultant"
         description="งานด้านที่ปรึกษาด้านธุรกิจ"
+        imageStyle="object-[0%_45%]"
       />
- 
+
       <div className="mt-10">
         <p className="text-center font-bold text-2xl">
           กลุ่มด้านที่ปรึกษาด้านธุรกิจและบัญชีการเงิน
@@ -23,7 +24,7 @@ export default function ConstructionPage() {
           <br className="hidden sm:block" />
           เราจึงสามารถออกแบบแนวทางด้านบัญชีและการเงินที่ตอบโจทย์ทุกระดับได้อย่างตรงจุด
         </p>
- 
+
         {/* main content */}
         <div className="flex flex-col sm:flex-row gap-5 px-4 sm:px-10 md:px-20 lg:px-70 2xl:px-110 my-6">
           <div className="w-full sm:w-1/2">
@@ -61,7 +62,7 @@ export default function ConstructionPage() {
             />
           </div>
         </div>
- 
+
         <div className="w-full max-w-sm my-10 mx-auto bg-[#3975EA] rounded-4xl border border-white shadow-sm shadow-black">
           <Link href={"/improvement"}>
             <p className="text-center text-white round-3xl text-2xl py-3">
@@ -69,7 +70,7 @@ export default function ConstructionPage() {
             </p>
           </Link>
         </div>
- 
+
         {/* works */}
         <p className="text-center font-bold text-2xl mb-4">
           ผลงานจากความมุ่งมั่น
@@ -102,7 +103,9 @@ export default function ConstructionPage() {
             <p className="text-center text-xl font-semibold mt-3">
               หรือจะแบบตัวต่อตัว
             </p>
-            <p className="text-center px-2">ลงลึกแบบละเอียดและมีความเป็นส่วนตัว</p>
+            <p className="text-center px-2">
+              ลงลึกแบบละเอียดและมีความเป็นส่วนตัว
+            </p>
           </div>
           <div className="sm:col-span-2 lg:col-span-1">
             <div className="relative w-full h-80 sm:h-96 lg:h-120">

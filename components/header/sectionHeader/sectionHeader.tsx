@@ -28,7 +28,7 @@ export function SectionHeader({
 
       {/* Text overlay */}
       <div className="absolute top-30 left-0 w-full p-4 text-white z-20">
-        <p className="text-3xl text-center font-bold">{title}</p>
+        <h1 className="text-3xl text-center font-bold">{title}</h1>
         {description && <p className="text-base text-center">{description}</p>}
       </div>
     </div>

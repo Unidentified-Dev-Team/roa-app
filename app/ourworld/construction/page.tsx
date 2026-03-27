@@ -10,9 +10,9 @@ export default function ConstructionPage() {
         imageUrl="/images/construction.png"
         title="Construction"
         description="กลุ่มผู้รับเหมาและการก่อสร้าง"
-        imageStyle="translate-y-[-30%] xl:translate-y-[-40%]"
+        imageStyle="object-[0%_50%]"
       />
- 
+
       <div className="mt-10">
         <p className="text-center font-bold text-2xl">
           กลุ่มผู้รับเหมาและการก่อสร้าง
@@ -26,7 +26,7 @@ export default function ConstructionPage() {
           <br className="hidden sm:block" />
           และตอบสนองความต้องการของชุมชน พร้อมสร้างประโยชน์อย่างยั่งยืนในระยะยาว
         </p>
- 
+
         {/* main content */}
         <div className="flex flex-col sm:flex-row gap-5 px-4 sm:px-10 md:px-20 lg:px-70 2xl:px-110 my-6">
           <div className="w-full sm:w-1/2">
@@ -62,7 +62,7 @@ export default function ConstructionPage() {
             />
           </div>
         </div>
- 
+
         {/* works */}
         {/* <p className="text-center font-bold text-2xl">ผลงานจากความมุ่งมั่น</p>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 w-full">
@@ -106,7 +106,7 @@ export default function ConstructionPage() {
             </p>
           </div>
         </div> */}
- 
+
         <div className="flex justify-center my-10">
           <Link
             href={"/workcredits?sec=construction"}

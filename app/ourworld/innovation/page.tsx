@@ -10,9 +10,9 @@ export default function InnovationPage() {
         imageUrl="/images/innovation.png"
         title="Innovation Check Up"
         description="กลุ่มด้านเทคโนโลยี นวัตกรรม"
-        imageStyle="translate-y-[-30%] xl:translate-y-[-30%]"
+        imageStyle="object-[0%_30%]"
       />
- 
+
       <div className="mt-10">
         <p className="text-center font-bold text-2xl">
           กลุ่มด้านเทคโนโลยีนวัตกรรม
@@ -21,11 +21,13 @@ export default function InnovationPage() {
         <p className="text-center px-4">
           เราใช้ความเชี่ยวชาญด้านเทคโนโลยีและนวัตกรรมเพื่อสร้างผลลัพธ์ที่เป็นประโยชน์ต่อผู้คนและสิ่งแวดล้อมเป้าหมาย
           <br className="hidden sm:block" />
-          ของเราไม่เพียงแค่สร้างโครงสร้างที่แข็งแรงแต่ยังสร้าง"คุณค่า"ที่คงอยู่ในสังคมอย่างยั่งยืนเพราะเราเชื่อว่าเทคโนโลยี
+          ของเราไม่เพียงแค่สร้างโครงสร้างที่แข็งแรงแต่ยังสร้าง
+          &quot;คุณค่า&quot;
+          ที่คงอยู่ในสังคมอย่างยั่งยืนเพราะเราเชื่อว่าเทคโนโลยี
           <br className="hidden sm:block" />
           จะมีความหมายก็ต่อเมื่อมันทำให้ชีวิตผู้คนดีขึ้น
         </p>
- 
+
         {/* main content */}
         <div className="flex flex-col sm:flex-row gap-5 px-4 sm:px-10 md:px-20 lg:px-70 2xl:px-110 my-6">
           <div className="w-full sm:w-1/2">
@@ -59,7 +61,7 @@ export default function InnovationPage() {
             />
           </div>
         </div>
- 
+
         {/* works */}
         <p className="text-center font-bold text-2xl mb-4">
           ผลงานจากความมุ่งมั่น
@@ -94,7 +96,9 @@ export default function InnovationPage() {
             <p className="text-center text-xl font-semibold mt-3">
               หุ่นยนต์เสริฟอาหาร
             </p>
-            <p className="text-center px-2">ส่งมอบให้กับร้านค้าและร้านอาหารมากมาย</p>
+            <p className="text-center px-2">
+              ส่งมอบให้กับร้านค้าและร้านอาหารมากมาย
+            </p>
           </div>
           <div className="sm:col-span-2 lg:col-span-1">
             <div className="relative w-full h-80 sm:h-96 lg:h-120">
@@ -125,4 +129,3 @@ export default function InnovationPage() {
     </>
   );
 }
- 

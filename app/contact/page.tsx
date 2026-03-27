@@ -42,7 +42,7 @@ function TextWithIcon({
 export default function ContactPage() {
   return (
     <div className="px-4 lg:px-20 xl:px-50 mt-18 bg-gradient-to-b from-white via-[#007BFF]/15 to-white">
-      <p className="text-center text-3xl font-bold mb-4">ติดต่อเรา</p>
+      <h1 className="text-center text-3xl font-bold mb-4">ติดต่อเรา</h1>
       <p className="text-center mb-10 font-semibold">
         หากคุณต้องการสอบถามข้อมูลเพิ่มเติม แนะนำ ติชม
         หรือประสานงานกับหน่วยงานภายใน
@@ -73,9 +73,9 @@ export default function ContactPage() {
         </div>
         {/* infos */}
         <div className="my-auto">
-          <p className="text-2xl font-semibold text-center xl:text-start mt-4 lg:mt-0">
+          <h3 className="text-2xl font-semibold text-center xl:text-start mt-4 lg:mt-0">
             ที่ตั้งสำนักงาน
-          </p>
+          </h3>
           <p className="text-center xl:text-start">
             17 อาคารทเวนตี้เพลช ชั้นที่ 1 แขวงรัชดาภิเษก เขตดินแดง กรุงเทพมหานคร
             10400

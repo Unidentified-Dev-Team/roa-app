@@ -74,7 +74,9 @@ export function NavBar() {
             </Link>
           </div>
           {/* navigations */}
-          <div className="flex gap-5 items-center">
+          <div
+            className={`flex gap-5 items-center ${isScrolled ? "" : "relative"}`}
+          >
             {navLinks.map((link) => (
               <Link
                 href={link.link}
@@ -85,11 +87,13 @@ export function NavBar() {
               </Link>
             ))}
 
-            <div className="flex ml-5">
+            <div
+              className={`${isScrolled ? "" : "absolute -right-50 2xl:-right-110"}`}
+            >
               {/* TODO: add language select here */}
               <Link
                 className="flex bg-[#00896E] border border-[#FFFFFF] items-center justify-center rounded-full w-40 py-1  text-lg border gap-2 cursor-pointer transition delay-100 duration-200 ease-in-out hover:scale-110"
-                href={"/"}
+                href={"/payment"}
               >
                 <div className="rounded-full p-1.5 bg-white">
                   <Image

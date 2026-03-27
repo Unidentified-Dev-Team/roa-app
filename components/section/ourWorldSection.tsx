@@ -17,9 +17,9 @@ export function OurWorldSection({ sectionRef }: OurWorldSectionProps) {
       <div className="block lg:hidden">
         {/* header */}
         <div className="bg-gradient-to-r from-[#007BFF] to-[#A9A9A9] py-4 border-y-4 border-[#A9A9A9]">
-          <p className="text-center text-white text-2xl font-semibold">
+          <h1 className="text-center text-white text-2xl font-semibold">
             โลกของเรา
-          </p>
+          </h1>
         </div>
 
         {/* carouesel */}

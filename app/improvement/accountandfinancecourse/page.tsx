@@ -109,7 +109,7 @@ export default function ConstructionPage() {
               <BuyCourseButton price={8560} />
               <div>
                 <p className="text-center font-bold text-xl my-2">
-                  ต้องสอบถามเพิ่มหรือดูคอร์สอื่นๆ ?
+                  ต้องการสอบถามเพิ่มหรือดูคอร์สอื่นๆ ?
                 </p>
                 <div className="flex gap-2 items-center justify-center">
                   <a

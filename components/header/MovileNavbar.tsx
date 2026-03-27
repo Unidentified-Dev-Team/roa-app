@@ -18,6 +18,7 @@ const navLinks: MenuType[] = [
   { link: "/workcredits", name: "พื้นที่แห่งผลงาน" },
   { link: "/improvement", name: "ต้องการพัฒนาศักยภาพ?" },
   { link: "/contact", name: "รู้จักเรา" },
+  { link: "/payment", name: "การชำระเงิน" },
 ];
 
 export default function MovileNavbar() {

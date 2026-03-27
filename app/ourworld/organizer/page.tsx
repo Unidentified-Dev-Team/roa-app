@@ -11,9 +11,9 @@ export default function ConstructionPage() {
         imageUrl="/images/organizer.jpg"
         title="Organizer"
         description="ออแกไนซ์/งานเอ็กซิบิชัน/จำหน่ายพื้นที่ร้านค้า"
-        imageStyle="translate-y-[-30%] xl:translate-y-[-45%]"
+        imageStyle="object-[0%_60%]"
       />
- 
+
       <div className="mt-10">
         <p className="text-center font-bold text-2xl">
           กลุ่มด้านเทคโนโลยีนวัตกรรม
@@ -25,7 +25,7 @@ export default function ConstructionPage() {
           ผู้เข้าชม เพราะพื้นที่จะแข็งแรงและมีคุณค่าจริง
           ก็ต่อเมื่อช่วยยกระดับโอกาสทางธุรกิจและประสบการณ์ของผู้คน
         </p>
- 
+
         {/* main content */}
         <div className="flex flex-col sm:flex-row gap-5 px-4 sm:px-10 md:px-20 lg:px-70 2xl:px-110 my-6">
           <div className="w-full sm:w-1/2">
@@ -62,7 +62,7 @@ export default function ConstructionPage() {
             />
           </div>
         </div>
- 
+
         {/* works */}
         <p className="text-center font-bold text-2xl mb-4">
           ผลงานจากความมุ่งมั่น
