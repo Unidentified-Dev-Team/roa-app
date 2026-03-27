@@ -79,7 +79,7 @@ export default function PaymentDetail({ paymentList }: props) {
           ) : (
             <a
               className="flex bg-[#00896E] border border-[#FFFFFF] items-center justify-center rounded-full w-50 py-2 text-lg border gap-2 cursor-pointer my-3"
-              href={`https://api.elementpay.io/merchant/light/#/?ey=${process.env.MERCHANT_KEY}&amount=${totalPrice}&language=en&env=${paymentEnv}`}
+              href={`https://api.elementpay.io/merchant/light/#/?key=${process.env.MERCHANT_KEY}&amount=${totalPrice}&env=${paymentEnv}`}
               target="_blank"
             >
               <div className="rounded-full p-1.5 bg-white">
