@@ -13,7 +13,7 @@ interface ResponseBody {
 
 const apiBaseUrl = process.env.API_BASE_URL ?? "";
 const secret = process.env.SECRET_KEY ?? "";
-const merchantKey = process.env.MERCHANT_KEY ?? "";
+const merchantKey = process.env.NEXT_PUBLIC_MERCHANT_KEY ?? "";
 const webhookSecret = process.env.WEBHOOK_SECRET ?? "";
 
 const timestamp = Math.floor(new Date().getTime() / 1000);
