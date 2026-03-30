@@ -48,6 +48,11 @@ export default function CustomPaymentInputForm({ onFormSumbit }: props) {
               className="border border-black rounded-xl w-full h-10 px-4 pr-10 appearance-none"
               name="type"
             >
+              <option>ค่าสินค้าและอื่นๆ</option>
+              <option>ค่าบริการที่ปรึกษา</option>
+              <option>ค่าคอร์สเรียน</option>
+              <option>ค่าบริการด้านบัญชีและการเงินรายเดือน</option>
+              <option>ค่าดำเนินการด้านเอกสารต่างๆ</option>
               <option>อื่นๆ</option>
             </select>
 

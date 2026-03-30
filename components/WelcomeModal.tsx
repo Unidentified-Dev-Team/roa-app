@@ -25,7 +25,7 @@ export function WelcomeModal({ showModal }: props) {
     isVisible && (
       <div className="fixed w-screen h-screen z-75 bg-[#000000]/20 flex flex-col justify-center items-center">
         {/* image container */}
-        <div className="relative bg-white rounded-4xl overflow-hidden border-4 border-[#A9A9A9]">
+        <div className="relative mx-4 bg-white rounded-4xl overflow-hidden border-4 border-[#A9A9A9]">
           <div
             className="absolute rounded-full p-1 border-2 border-[#007BFF] right-5 top-5 bg-white cursor-pointer"
             onClick={handleClose}
