@@ -22,9 +22,9 @@ export function IntroSection({ onClick }: IntroSectionProps) {
       </h1>
       <p className="text-center mb-4 text-sm md:text-lg font-semibold z-20 text-white px-6">
         บริษัท โรจน์วัฒนเทวา จำกัด (“บริษัท”) ได้ก่อตั้งในปี 2568
-        จวบจนถึงปัจจุบัน ด้วยทุนจดจัดตั้งที่ 25,500,000
-        ยี่สิบห้าล้านห้าแสนบาทถ้วน <br className="hidden xl:block" />{" "}
-        ซึ่งก่อตั้งจากเด็กรุ่นใหม่ ในยุคที่มีความสามารถด้าน Digital Business and
+        จวบจนถึงปัจจุบัน ด้วยทุนจดจัดตั้งที่ 35,850,000
+        สามสิบห้าล้านแปดแสนห้าหมื่นบาทถ้วน <br className="hidden xl:block" />{" "}
+        ซึ่งก่อตั้งจากกลุ่มผู้มีความสามารถด้าน Digital Business and
         Inonovation โดยประสบการณ์ส่งมอบสืบทอดจากรุ่น{" "}
         <br className="hidden xl:block" />
         บรรพบุรุษที่มีประสบการณ์ด้านการวางแผนธุรกิจ Business Management
