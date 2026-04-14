@@ -1,11 +1,17 @@
+"use client";
+
 import Link from "next/link";
+import { useTranslation } from "react-i18next";
+import { useParams } from "next/navigation";
 
 export function OurExperience() {
+  const { t } = useTranslation("ourExperience");
+
+  const params = useParams();
+  const locale = (params?.locale as string) || "th";
+
   const imageDatas = [
-    {
-      path: "/images/works/innovation/2.png",
-      option: "rounded-tl-4xl",
-    },
+    { path: "/images/works/innovation/2.png", option: "rounded-tl-4xl" },
     {
       path: "/images/works/workCredits/consultant/consultant5.jpg",
       option: "rounded-tr-4xl md:rounded-none",
@@ -31,10 +37,12 @@ export function OurExperience() {
   return (
     <div className="min-w-full py-10 flex flex-col bg-gradient-to-b from-white via-[#007BFF]/15 to-white px-4 lg:px-20 xl:px-50">
       {/* headers */}
-      <h1 className="text-center mx-2 text-3xl font-bold">เราเคยทำอะไร?</h1>
+      <h1 className="text-center mx-2 text-3xl font-bold">
+        {t("title")}
+      </h1>
+
       <p className="text-center mb-4 text-lg">
-        เราสร้างผลงานที่สะท้อนความเชี่ยวชาญ และนวัตกรรมเพื่อ ขับเคลื่อน
-        คุณภาพชีวิตและสังคมให้ดียิ่งขึ้น
+        {t("description")}
       </p>
 
       {/* images */}
@@ -44,16 +52,17 @@ export function OurExperience() {
             key={index}
             src={path}
             className={`size-40 w-full md:size-104 2xl:size-120 object-cover mx-auto ${option}`}
+            alt="experience"
           />
         ))}
       </div>
 
       {/* nav button */}
       <Link
-        href={"/workcredits"}
+        href={`/${locale}/workcredits`}
         className="rounded-tr-3xl rounded-bl-3xl px-4 py-2 text-xl border-1 border-[#007BFF] font-medium mx-auto bg-white text-center"
       >
-        พื้นที่แห่งผลงาน
+        {t("button")}
       </Link>
     </div>
   );

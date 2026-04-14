@@ -1,0 +1,71 @@
+{
+  "title": "Future Vision",
+  "description": {
+    "line1": "Develop your accounting and financial-closing skills professionally.",
+    "line2": "These courses strengthen the essential foundations and skills you need,",
+    "line3": "from accurate bookkeeping to systematic financial closing.",
+    "line4": "With guidance from experienced experts,",
+    "line5": "you can work with greater confidence and efficiency."
+  },
+  "course_label": "Course",
+  "recommended": "Recommended Course",
+  "contact_facebook": "Interested in a course? Contact us on Facebook",
+  "facebook_name": "Pathum Wat",
+  "gallery_title": "Course Participation Highlights",
+  "courses": {
+    "course1": {
+      "title": "Management",
+      "subTitle": "Accounting and Finace",
+      "duration": "15 hours",
+      "descriptions": [
+        "-Management, accounting manager, and full financial system",
+        "-Daily to yearly cash flow",
+        "-Budget report",
+        "-S curve progress",
+        "-KPI/OKRs",
+        "-Turnover",
+        "-And 10 more essential topics you should know"
+      ]
+    },
+    "course2": {
+      "title": "From Beginner to Financial Closing",
+      "subTitle": "For those starting from zero",
+      "duration": "9 hours",
+      "descriptions": [
+        "-Record PO, AP, OE, PS, PV entries",
+        "-Record PR, AR, SO, IV, RE entries",
+        "-Daily journal entries: debit and credit flow of documents",
+        "-GL reconciliation",
+        "-Trial balance (TB/BAL)",
+        "-Profit and loss statement",
+        "-And 8 more essential things you should know"
+      ]
+    },
+    "course3": {
+      "title": "Finance Training",
+      "subTitle": "Finance Business",
+      "duration": "8 hours",
+      "descriptions": [
+        "-Estimate",
+        "-Daily to yearly cash flow",
+        "-Budget report",
+        "-S-curve progress",
+        "-Bank operations / cheque tracking / balance follow-up",
+        "-And many more important topics you should know"
+      ]
+    },
+    "course4": {
+      "title": "Closing Topics for Experienced Users",
+      "subTitle": "GL/Reconcile",
+      "duration": "6 hours",
+      "descriptions": [
+        "-Trial balance (TB/BAL)",
+        "-GL reconciliation",
+        "-Reports",
+        "-Profit and loss statement",
+        "-Balance sheet",
+        "-And 3 more essential things you should know"
+      ]
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "menu_label": "เมนู",
+  "company_name_th": "บริษัท โรจน์ วัฒนเทวา จำกัด",
+  "company_name_en": "ROAWATTHANATHEWA CO., LTD",
+  "menu": {
+    "ourworld": "โลกของเรา",
+    "futurevision": "มุมมองต่ออนาคต",
+    "workcredits": "พื้นที่แห่งผลงาน",
+    "improvement": "ต้องการพัฒนาศักยภาพ?",
+    "contact": "รู้จักเรา",
+    "payment": "การชำระเงิน"
+  }
+}

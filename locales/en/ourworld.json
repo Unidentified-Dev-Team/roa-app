@@ -1,0 +1,27 @@
+{
+  "title": "Our World",
+  "description": "We create integrated solutions from infrastructure to business and innovation, leveraging expertise across multiple fields to drive sustainable growth.",
+
+  "sections": {
+    "consultant": {
+      "title": "Consultant",
+      "description": "Business consulting services"
+    },
+    "innovation": {
+      "title": "Innovation Check up",
+      "description": "Technology and innovation sector"
+    },
+    "construction": {
+      "title": "Construction",
+      "description": "Construction and contractor sector"
+    },
+    "health": {
+      "title": "Health and Drink",
+      "description": "Health and beverage business sector"
+    },
+    "organizer": {
+      "title": "Organizer",
+      "description": "Event and exhibition business"
+    }
+  }
+}

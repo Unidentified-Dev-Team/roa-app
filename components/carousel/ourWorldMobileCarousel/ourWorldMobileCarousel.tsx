@@ -1,46 +1,51 @@
 "use client";
+
 import { OurWorldSectionCard } from "@/components/card/ourWorldSectionCard/ourWorldSectionCard";
 import { useRouter } from "next/navigation";
 import { useRef, useState } from "react";
 import Carousel from "react-multi-carousel";
 import "react-multi-carousel/lib/styles.css";
+import { useTranslation } from "react-i18next";
 
 export function OurWorldMobileCarousel() {
   const router = useRouter();
+  const { t } = useTranslation("ourWorldCarousel");
   const [current, setCurrent] = useState(0);
   const carouselRef = useRef<any>(null);
+
   const sections = [
     {
-      title: "Construction",
-      description: "กลุ่มผู้รับเหมาและการก่อสร้าง",
+      title: t("sections.construction.title"),
+      description: t("sections.construction.description"),
       imagePath: "/images/construction.png",
       path: "/ourworld/construction",
     },
     {
-      title: "Innovation Check up",
-      description: "กลุ่มด้านเทคโนโลยี นวัตกรรม",
+      title: t("sections.innovation.title"),
+      description: t("sections.innovation.description"),
       imagePath: "/images/innovation.png",
       path: "/ourworld/innovation",
     },
     {
-      title: "Consultant",
-      description: "งานด้านที่ปรึกษาด้านธุรกิจ",
+      title: t("sections.consultant.title"),
+      description: t("sections.consultant.description"),
       imagePath: "/images/consultant.png",
       path: "/ourworld/consultant",
     },
     {
-      title: "Health and Drink",
-      description: "กลุ่มธุรกิจด้านสุขภาพและเครื่องดื่ม",
+      title: t("sections.healthanddrink.title"),
+      description: t("sections.healthanddrink.description"),
       imagePath: "/images/healthanddrink.jpg",
       path: "/ourworld/healthanddrink",
     },
     {
-      title: "Organizer",
-      description: "กลุ่มธุรกิจด้านการจัดงาน",
+      title: t("sections.organizer.title"),
+      description: t("sections.organizer.description"),
       imagePath: "/images/organizer.jpg",
       path: "/ourworld/organizer",
     },
   ];
+
   const responsive = {
     mobile: {
       breakpoint: { max: 768, min: 0 },
@@ -78,9 +83,7 @@ export function OurWorldMobileCarousel() {
         ))}
       </Carousel>
 
-      {/* Custom indicator with arrows */}
       <div className="flex justify-center items-center mt-6 gap-1">
-        {/* Prev button */}
         <button
           onClick={() => carouselRef.current?.previous()}
           className="bg-white p-2 rounded-full shadow cursor-pointer hover:bg-gray-100 shadow-[0_4px_12px_rgba(0,0,0,0.15)]"
@@ -88,7 +91,6 @@ export function OurWorldMobileCarousel() {
           <img src="/images/leftarrow.png" className="size-6" />
         </button>
 
-        {/* Dots */}
         {sections.map((_, index) => (
           <div
             key={index}
@@ -98,7 +100,6 @@ export function OurWorldMobileCarousel() {
           ></div>
         ))}
 
-        {/* Next button */}
         <button
           onClick={() => carouselRef.current?.next()}
           className="bg-white p-2 rounded-full shadow cursor-pointer hover:bg-gray-100 shadow-[0_4px_12px_rgba(0,0,0,0.15)]"

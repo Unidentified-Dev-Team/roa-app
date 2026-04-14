@@ -1,0 +1,27 @@
+{
+  "title": "โลกของเรา",
+  "description": "เราสร้างสรรค์โซลูชันครบวงจร จากโครงสร้างสู่ธุรกิจและนวัตกรรม ด้วยความเชี่ยวชาญในหลากหลายสาขา เพื่อขับเคลื่อนการเติบโตอย่างมั่นคง",
+
+  "sections": {
+    "consultant": {
+      "title": "Consultant",
+      "description": "งานด้านที่ปรึกษาด้านธุรกิจ"
+    },
+    "innovation": {
+      "title": "Innovation Check up",
+      "description": "กลุ่มด้านเทคโนโลยี นวัตกรรม"
+    },
+    "construction": {
+      "title": "Construction",
+      "description": "กลุ่มผู้รับเหมาและการก่อสร้าง"
+    },
+    "health": {
+      "title": "Health and Drink",
+      "description": "กลุ่มธุรกิจด้านสุขภาพและเครื่องดื่ม"
+    },
+    "organizer": {
+      "title": "Organizer",
+      "description": "กลุ่มธุรกิจด้านการจัดงาน"
+    }
+  }
+}

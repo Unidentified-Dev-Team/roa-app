@@ -3,37 +3,42 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import MovileNavbar from "./MovileNavbar";
 import Image from "next/image";
+import { useParams } from "next/navigation";
+import { useTranslation } from "react-i18next";
 
 export function NavBar() {
   const [scrollY, setScrollY] = useState(0);
+  const params = useParams();
+  const locale = (params?.locale as string) || "th";
+  const { t } = useTranslation("navbar");
 
   const navLinks = [
-    { link: "/ourworld", name: "โลกของเรา" },
-    { link: "/futurevision", name: "มุมมองต่ออนาคต" },
-    { link: "/workcredits", name: "พื้นที่แห่งผลงาน" },
-    { link: "/improvement", name: "ต้องการพัฒนาศักยภาพ?" },
-    { link: "/contact", name: "รู้จักเรา" },
+    { link: "/ourworld", name: t("menu.ourworld") },
+    { link: "/futurevision", name: t("menu.futurevision") },
+    { link: "/workcredits", name: t("menu.workcredits") },
+    { link: "/improvement", name: t("menu.improvement") },
+    { link: "/contact", name: t("menu.contact") },
   ];
 
   useEffect(() => {
     const handleScroll = () => setScrollY(window.scrollY);
 
     window.addEventListener("scroll", handleScroll);
-    handleScroll(); // initialize on load
+    handleScroll();
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  const isScrolled = scrollY > 0; // threshold to trigger shrink
+  const isScrolled = scrollY > 0;
 
   return (
     <div className="sticky top-0 z-50">
-      {/* mobile*/}
+      {/* mobile */}
       <MovileNavbar />
 
       {/* desktop */}
       <div className="hidden lg:block">
-        {/* upper logos — shrink on scroll */}
-        <Link href={"/"}>
+        {/* upper logos */}
+        <Link href={`/${locale}`}>
           <div
             className={`bg-[#E6F2FF] overflow-hidden transition-all duration-500 ease-in-out flex justify-center gap-3 items-center
             ${isScrolled ? "max-h-0 opacity-0" : "max-h-20 opacity-100"}
@@ -42,9 +47,9 @@ export function NavBar() {
             <img src={"/images/websitelogo.png"} className="w-25" />
             <div>
               <p className="font-semibold text-xl pt-1">
-                บริษัท โรจน์ วัฒนเทวา จำกัด
+                {t("company_name_th")}
               </p>
-              <p className="text-xs pb-1">ROAWATTHANATHEWA CO., LTD</p>
+              <p className="text-xs pb-1">{t("company_name_en")}</p>
             </div>
           </div>
         </Link>
@@ -57,29 +62,22 @@ export function NavBar() {
         >
           {/* logo */}
           <div
-            className={`
-              flex items-center
-              
-              ${
-                isScrolled ? "block" : "hidden"
-                // isScrolled ? "max-h-20 opacity-100" : "max-h-0 opacity-0"
-              }`}
+            className={`flex items-center ${
+              isScrolled ? "block" : "hidden"
+            }`}
           >
-            <Link href={"/"}>
-              {/* <p className="font-semibold text-l pt-1">
-                บริษัท โรจน์ วัฒนเทวา จำกัด
-              </p>
-              <p className="text-xs pb-1">ROAWATTHANATHEWA CO., LTD</p> */}
+            <Link href={`/${locale}`}>
               <img src={"/images/websitelogo.png"} className="w-25" />
             </Link>
           </div>
+
           {/* navigations */}
           <div
             className={`flex gap-5 items-center ${isScrolled ? "" : "relative"}`}
           >
             {navLinks.map((link) => (
               <Link
-                href={link.link}
+                href={`/${locale}${link.link}`}
                 className="font-bold transition delay-100 duration-200 ease-in-out hover:scale-110"
                 key={link.name}
               >
@@ -90,10 +88,9 @@ export function NavBar() {
             <div
               className={`${isScrolled ? "" : "absolute -right-50 2xl:-right-110"}`}
             >
-              {/* TODO: add language select here */}
               <Link
-                className="flex bg-[#00896E] border border-[#FFFFFF] items-center justify-center rounded-full w-40 py-1  text-lg border gap-2 cursor-pointer transition delay-100 duration-200 ease-in-out hover:scale-110"
-                href={"/payment"}
+                className="flex bg-[#00896E] border border-[#FFFFFF] items-center justify-center rounded-full w-40 py-1 text-lg gap-2 cursor-pointer transition delay-100 duration-200 ease-in-out hover:scale-110"
+                href={`/${locale}/payment`}
               >
                 <div className="rounded-full p-1.5 bg-white">
                   <Image
@@ -104,7 +101,7 @@ export function NavBar() {
                     className="object-contain"
                   />
                 </div>
-                <p className="text-white">การชำระเงิน</p>
+                <p className="text-white">{t("menu.payment")}</p>
               </Link>
             </div>
           </div>
