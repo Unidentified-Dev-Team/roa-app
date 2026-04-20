@@ -1,9 +1,9 @@
 "use client";
 import { useState, useRef } from "react";
 import Carousel from "react-multi-carousel";
-import "react-multi-carousel/lib/styles.css";
 import { OurWorldSectionCard } from "@/components/card/ourWorldSectionCard/ourWorldSectionCard";
 import { useRouter } from "next/navigation";
+import "react-multi-carousel/lib/styles.css";
 
 export function OurWorldCarousel() {
   const sections = [

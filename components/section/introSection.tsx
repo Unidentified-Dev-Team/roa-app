@@ -1,4 +1,4 @@
-"use client"
+"use client";
 import { MouseEventHandler } from "react";
 import { useTranslation } from "react-i18next";
 interface IntroSectionProps {
@@ -25,10 +25,21 @@ export function IntroSection({ onClick }: IntroSectionProps) {
       </h1>
 
       {/* description */}
-      <p className="text-center mb-4 text-sm md:text-lg font-semibold z-20 text-white px-6">
+      <p className="text-center  mb-4 text-sm md:text-lg font-semibold z-20 text-white px-6 px-4 lg:px-20 xl:px-50">
         {t("intro.description")}
+        {/* <br />
+        {t("intro.description2")}
+        <br />
+        {t("intro.description3")}
+        <br />
+        {t("intro.description4")}
+        <br />
+        {t("intro.description5")}
+        <br />
+        {t("intro.description6")}
+        <br />
+        {t("intro.description7")} */}
       </p>
-
       {/* button */}
       <p
         className="hidden md:block rounded-tr-3xl rounded-bl-3xl px-4 py-2 text-xl border-4 border-[#007BFF] font-medium mx-auto bg-white text-center z-20 cursor-pointer"

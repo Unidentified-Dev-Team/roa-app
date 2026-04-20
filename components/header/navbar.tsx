@@ -3,14 +3,19 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import MovileNavbar from "./MovileNavbar";
 import Image from "next/image";
-import { useParams } from "next/navigation";
+import { useParams, usePathname, useRouter } from "next/navigation";
 import { useTranslation } from "react-i18next";
+import ExpandMoreIcon from "@mui/icons-material/ExpandMore";
+import ExpandLessIcon from "@mui/icons-material/ExpandLess";
 
 export function NavBar() {
   const [scrollY, setScrollY] = useState(0);
   const params = useParams();
   const locale = (params?.locale as string) || "th";
   const { t } = useTranslation("navbar");
+  const pathName = usePathname();
+  const [isLanguageOpen, setLanguageTray] = useState<boolean>(false);
+  const router = useRouter();
 
   const navLinks = [
     { link: "/ourworld", name: t("menu.ourworld") },
@@ -27,6 +32,20 @@ export function NavBar() {
     handleScroll();
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
+
+  const currentLocale = locale || "th";
+
+  const changeLanguage = (newLocale: string) => {
+    const segments = pathName.split("/");
+
+    if (segments.length > 1) {
+      segments[1] = newLocale;
+    }
+
+    const newPath = segments.join("/");
+
+    router.push(newPath as `/${string}`);
+  };
 
   const isScrolled = scrollY > 0;
 
@@ -62,9 +81,7 @@ export function NavBar() {
         >
           {/* logo */}
           <div
-            className={`flex items-center ${
-              isScrolled ? "block" : "hidden"
-            }`}
+            className={`flex items-center ${isScrolled ? "block" : "hidden"}`}
           >
             <Link href={`/${locale}`}>
               <img src={"/images/websitelogo.png"} className="w-25" />
@@ -86,10 +103,10 @@ export function NavBar() {
             ))}
 
             <div
-              className={`${isScrolled ? "" : "absolute -right-50 2xl:-right-110"}`}
+              className={`${isScrolled ? "" : "absolute -right-50 2xl:-right-110 flex items-center gap-2"}`}
             >
               <Link
-                className="flex bg-[#00896E] border border-[#FFFFFF] items-center justify-center rounded-full w-40 py-1 text-lg gap-2 cursor-pointer transition delay-100 duration-200 ease-in-out hover:scale-110"
+                className="flex bg-[#00896E] border border-[#FFFFFF] items-center justify-center rounded-full w-10 2xl:w-40 py-1 text-lg gap-2 cursor-pointer transition delay-100 duration-200 ease-in-out hover:scale-110"
                 href={`/${locale}/payment`}
               >
                 <div className="rounded-full p-1.5 bg-white">
@@ -101,8 +118,51 @@ export function NavBar() {
                     className="object-contain"
                   />
                 </div>
-                <p className="text-white">{t("menu.payment")}</p>
+                <p className="text-white hidden 2xl:block">
+                  {t("menu.payment")}
+                </p>
               </Link>
+              {/* language selector */}
+              <div
+                className={`flex items-center gap-2 cursor-pointer relative ${isScrolled ? "hidden" : "block"}`}
+                onClick={() =>
+                  setLanguageTray((prev) => {
+                    console.log(prev);
+                    if (prev == true) {
+                      return false;
+                    } else {
+                      return true;
+                    }
+                  })
+                }
+              >
+                <Image
+                  src={"/images/globe.png"}
+                  alt={"language logo"}
+                  width={25}
+                  height={25}
+                />
+                <p>{pathName.includes("/en") ? "ENG" : "TH"}</p>
+                {isLanguageOpen ? <ExpandLessIcon /> : <ExpandMoreIcon />}
+
+                {/* Languages menu */}
+                <div
+                  className={`absolute bg-white right-0 top-8 rounded-md ${isLanguageOpen ? "block" : "hidden"}`}
+                >
+                  <p
+                    className="text-center px-6 py-1 hover:bg-gray-200 rounded-md"
+                    onClick={() => changeLanguage("th")}
+                  >
+                    Thai
+                  </p>
+                  <p
+                    className="text-center px-6 py-1 hover:bg-gray-200 rounded-md"
+                    onClick={() => changeLanguage("en")}
+                  >
+                    English
+                  </p>
+                </div>
+              </div>
             </div>
           </div>
         </div>

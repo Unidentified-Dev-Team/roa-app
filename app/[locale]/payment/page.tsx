@@ -10,7 +10,7 @@ export default function PaymentPage() {
   const { t } = useTranslation("payment");
 
   return (
-    <div className="bg-gradient-to-b from-white via-[#007BFF]/15 to-white px-4 lg:px-20 xl:px-50 mb-18">
+    <div className="bg-gradient-to-b from-white via-[#007BFF]/15 to-white px-4 lg:px-20 xl:px-50 mb-10">
       {/* Header */}
       <div className="flex justify-center items-center mb-4 mt-18">
         <div className="w-[60px] border-t-2 border-black/50"></div>
