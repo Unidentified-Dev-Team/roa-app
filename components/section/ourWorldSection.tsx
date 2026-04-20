@@ -6,6 +6,7 @@ import { Ref } from "react";
 import { OurWorldMobileCarousel } from "../carousel/ourWorldMobileCarousel/ourWorldMobileCarousel";
 import { useTranslation } from "react-i18next";
 import { useParams } from "next/navigation";
+import Image from "next/image";
 
 interface OurWorldSectionProps {
   sectionRef: Ref<HTMLDivElement>;
@@ -53,10 +54,12 @@ export function OurWorldSection({ sectionRef }: OurWorldSectionProps) {
             </Link>
 
             <button className="absolute z-10 top-3 right-3 bg-white border border-[#007BFF] p-2 rounded-full cursor-pointer">
-              <img
-                src={"/images/next.png"}
-                className="size-4 translate-x-0.5"
+              <Image
+                src="/images/next.png"
                 alt="next icon"
+                width={16}
+                height={16}
+                className="translate-x-0.5"
               />
             </button>
           </div>

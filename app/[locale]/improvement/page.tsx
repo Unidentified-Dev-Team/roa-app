@@ -75,9 +75,11 @@ export default function ImprovementPage() {
                 </p>
 
                 {/* image */}
-                <img
+                <Image
                   src={imageUrl}
-                  className="absolute w-full h-full z-0 object-cover"
+                  alt="image"
+                  fill
+                  className="absolute z-0 object-cover"
                 />
                 w-full h-full rounded-xl
 
@@ -93,9 +95,12 @@ export default function ImprovementPage() {
 
                 {/* floating button */}
                 <button className="absolute z-10 top-3 right-3 bg-white border border-[#007BFF] p-2 rounded-full cursor-pointer">
-                  <img
-                    src={"/images/next.png"}
-                    className="size-4 translate-x-0.5"
+                  <Image
+                    src="/images/next.png"
+                    alt="next icon"
+                    width={16}
+                    height={16}
+                    className="translate-x-0.5"
                   />
                 </button>
 
@@ -155,9 +160,12 @@ export default function ImprovementPage() {
           href="https://www.facebook.com/derek.cough"
           target="_blank"
         >
-          <img
-            src={"/images/facebook.png"}
-            className="size-9 mr-5 -translate-y-1"
+          <Image
+            src="/images/facebook.png"
+            alt="facebook icon"
+            width={36}
+            height={36}
+            className="mr-5 -translate-y-1"
           />
           <p className="text-white text-lg -translate-x-2">
             {t("facebook_name")}
@@ -186,58 +194,93 @@ function ImageGrid() {
           <div className="flex flex-col gap-4">
             {/* Top Large Image */}
             <div className="h-64 md:h-68 w-full">
-              <img
-                src={"/images/improvementImages/IMG_0068_0.jpg"}
-                className="w-full h-full object-cover rounded-3xl shadow-sm object-[0%_20%]"
-                alt="Team collaboration"
-              />
+              <div className="relative w-full h-full">
+                <Image
+                  src="/images/improvementImages/IMG_0068_0.jpg"
+                  alt="Team collaboration"
+                  fill
+                  className="object-cover rounded-3xl shadow-sm object-[0%_20%]"
+                />
+              </div>
             </div>
 
             {/* Bottom Row (Two Small Images) */}
             <div className="grid grid-cols-2 gap-4 flex-1">
-              <img
-                src={"/images/improvementImages/IMG_0907_0.jpg"}
-                className="w-full h-full object-cover rounded-3xl shadow-sm"
-                alt="Cafe meeting"
-              />
-              <img
-                src={
-                  "/images/improvementImages/A8B0418B-0937-41CE-8035-4BC660DE9109_0.jpg"
-                }
-                className="w-full h-full object-cover rounded-3xl shadow-sm"
-                alt="Discussion"
-              />
+              <div className="relative w-full h-full">
+                <Image
+                  src="/images/improvementImages/IMG_0907_0.jpg"
+                  alt="Cafe meeting"
+                  fill
+                  className="object-cover rounded-3xl shadow-sm"
+                />
+              </div>
+
+              <div className="relative w-full h-full">
+                <Image
+                  src="/images/improvementImages/A8B0418B-0937-41CE-8035-4BC660DE9109_0.jpg"
+                  alt="Discussion"
+                  fill
+                  className="object-cover rounded-3xl shadow-sm"
+                />
+              </div>
             </div>
           </div>
 
           {/* --- Column 2 (Middle) --- */}
           <div className="grid grid-cols-4 col-span-2 gap-4">
-            <img
-              src={
-                "/images/improvementImages/480786008_3891007861167962_5319108130090587084_n_0.jpg"
-              }
+            {/* 1 */}
+            <Image
+              src="/images/improvementImages/480786008_3891007861167962_5319108130090587084_n_0.jpg"
+              alt="image"
+              width={300}
+              height={230}
               className="h-[230px] w-[300px] rounded-3xl object-cover"
             />
-            <img
-              src={"/images/improvementImages/IMG_5125_0.jpg"}
-              className="h-[230px] w-full col-span-2 rounded-3xl object-cover"
-            />
-            <img
-              src={
-                "/images/improvementImages/487882205_3932532347015513_8964019100023339778_n_0.jpg"
-              }
+
+            {/* 2 */}
+            <div className="relative h-[230px] w-full col-span-2">
+              <Image
+                src="/images/improvementImages/IMG_5125_0.jpg"
+                alt="image"
+                fill
+                className="rounded-3xl object-cover"
+              />
+            </div>
+
+            {/* 3 */}
+            <Image
+              src="/images/improvementImages/487882205_3932532347015513_8964019100023339778_n_0.jpg"
+              alt="image"
+              width={300}
+              height={230}
               className="h-[230px] w-[300px] rounded-3xl object-cover"
             />
-            <img
-              src={"/images/improvementImages/20210712_103527_0.jpg"}
-              className="h-[270px] w-full col-span-2 object-cover rounded-3xl"
+
+            {/* 4 */}
+            <div className="relative h-[270px] w-full col-span-2">
+              <Image
+                src="/images/improvementImages/20210712_103527_0.jpg"
+                alt="image"
+                fill
+                className="rounded-3xl object-cover"
+              />
+            </div>
+
+            {/* 5 */}
+            <Image
+              src="/images/improvementImages/IMG_3618_0.jpg"
+              alt="image"
+              width={300}
+              height={270}
+              className="h-[270px] rounded-3xl object-cover object-[20%_0%]"
             />
-            <img
-              src={"/images/improvementImages/IMG_3618_0.jpg"}
-              className="h-[270px]  rounded-3xl object-cover object-[20%_0%]"
-            />
-            <img
-              src={"/images/improvementImages/IMG_2588_0.jpg"}
+
+            {/* 6 */}
+            <Image
+              src="/images/improvementImages/IMG_2588_0.jpg"
+              alt="image"
+              width={300}
+              height={270}
               className="h-[270px] rounded-3xl object-cover"
             />
           </div>

@@ -63,7 +63,13 @@ export function NavBar() {
             ${isScrolled ? "max-h-0 opacity-0" : "max-h-20 opacity-100"}
             `}
           >
-            <img src={"/images/websitelogo.png"} className="w-25" />
+            <Image
+              src="/images/websitelogo.png"
+              alt="website logo"
+              width={100}
+              height={100}
+              className="w-25"
+            />
             <div>
               <p className="font-semibold text-xl pt-1">
                 {t("company_name_th")}
@@ -84,7 +90,13 @@ export function NavBar() {
             className={`flex items-center ${isScrolled ? "block" : "hidden"}`}
           >
             <Link href={`/${locale}`}>
-              <img src={"/images/websitelogo.png"} className="w-25" />
+              <Image
+                src="/images/websitelogo.png"
+                alt="website logo"
+                width={100}
+                height={100}
+                className="w-25 h-auto"
+              />
             </Link>
           </div>
 

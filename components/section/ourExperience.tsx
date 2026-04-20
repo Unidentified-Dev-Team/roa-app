@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useTranslation } from "react-i18next";
 import { useParams } from "next/navigation";
+import Image from "next/image";
 
 export function OurExperience() {
   const { t } = useTranslation("ourExperience");
@@ -48,12 +49,17 @@ export function OurExperience() {
       {/* images */}
       <div className="grid grid-cols-2 md:grid-cols-3 gap-2 md:gap-4 mb-4 md:px-0">
         {imageDatas.map(({ path, option }, index: number) => (
-          <img
-            key={index}
-            src={path}
-            className={`size-40 w-full md:size-104 2xl:size-120 object-cover mx-auto ${option}`}
-            alt="experience"
-          />
+          <div
+            className={`relative w-full size-40 md:size-104 2xl:size-120 mx-auto ${option}`}
+          >
+            <Image
+              key={index}
+              src={path}
+              alt="experience"
+              fill
+              className="object-cover"
+            />
+          </div>
         ))}
       </div>
 

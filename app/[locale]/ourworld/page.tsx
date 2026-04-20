@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useParams } from "next/navigation";
 import { useTranslation } from "react-i18next";
+import Image from "next/image";
 
 export default function OurWorldPage() {
   const { t } = useTranslation("ourworld");
@@ -61,10 +62,11 @@ export default function OurWorldPage() {
             className="w-full xl:w-[49%]"
           >
             <div className="overflow-hidden relative cursor-pointer group h-full w-full">
-              <img
+              <Image
                 src={imagePath}
-                className="w-full h-full rounded-xl"
                 alt={t(`sections.${key}.title`)}
+                fill
+                className="rounded-xl object-cover"
               />
 
               <div className="w-full h-full absolute top-0 left-0 bg-black opacity-20 transition-transform duration-500 group-hover:translate-y-full rounded-xl"></div>
@@ -78,10 +80,12 @@ export default function OurWorldPage() {
               </p>
 
               <button className="absolute z-10 top-3 right-3 bg-white border border-[#007BFF] p-2 rounded-full">
-                <img
+                <Image
                   src="/images/next.png"
-                  className="size-4 translate-x-0.5"
                   alt="next"
+                  width={16}
+                  height={16}
+                  className="translate-x-0.5"
                 />
               </button>
             </div>

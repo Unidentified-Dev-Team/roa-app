@@ -1,7 +1,7 @@
 "use client";
 
 import { useTranslation } from "react-i18next";
-
+import Image from "next/image";
 export function BrochureSection() {
   const { t } = useTranslation("brochureSection");
 
@@ -21,10 +21,12 @@ export function BrochureSection() {
         {t("description")}
       </p>
 
-      <img
+      <Image
         src="/images/brochure.png"
-        className="w-full rounded-3xl"
         alt="brochure"
+        width={1200}
+        height={800}
+        className="w-full h-auto rounded-3xl"
       />
     </section>
   );

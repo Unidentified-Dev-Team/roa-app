@@ -1,6 +1,7 @@
 "use client";
 import { MouseEventHandler } from "react";
 import { useTranslation } from "react-i18next";
+import Image from "next/image";
 interface IntroSectionProps {
   onClick: MouseEventHandler;
 }
@@ -10,11 +11,14 @@ export function IntroSection({ onClick }: IntroSectionProps) {
   return (
     <div className="py-56 flex flex-col justify-center relative">
       {/* background image */}
-      <img
-        className="w-full h-full z-0 absolute object-cover"
-        src="/images/introbackgroundimage.jpg"
-        alt="intro background"
-      />
+      <div className="relative w-full h-full">
+        <Image
+          src="/images/introbackgroundimage.jpg"
+          alt="intro background"
+          fill
+          className="absolute z-0 object-cover"
+        />
+      </div>
 
       {/* shadow */}
       <div className="w-full h-full absolute top-0 left-0 opacity-20 ring-2 bg-[#007BFF]/25 p-6 rounded-lg inset-shadow-md"></div>

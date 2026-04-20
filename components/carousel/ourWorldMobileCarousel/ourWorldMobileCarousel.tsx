@@ -6,6 +6,7 @@ import { useRef, useState } from "react";
 import Carousel from "react-multi-carousel";
 import "react-multi-carousel/lib/styles.css";
 import { useTranslation } from "react-i18next";
+import Image from "next/image";
 
 export function OurWorldMobileCarousel() {
   const router = useRouter();
@@ -74,10 +75,14 @@ export function OurWorldMobileCarousel() {
               title={item.title}
               description={item.description}
             >
-              <img
-                src={item.imagePath}
-                className="object-cover w-full h-80 rounded-xl"
-              />
+              <div className="relative w-full h-80">
+                <Image
+                  src={item.imagePath}
+                  alt="image"
+                  fill
+                  className="object-cover rounded-xl"
+                />
+              </div>
             </OurWorldSectionCard>
           </div>
         ))}
@@ -88,15 +93,19 @@ export function OurWorldMobileCarousel() {
           onClick={() => carouselRef.current?.previous()}
           className="bg-white p-2 rounded-full shadow cursor-pointer hover:bg-gray-100 shadow-[0_4px_12px_rgba(0,0,0,0.15)]"
         >
-          <img src="/images/leftarrow.png" className="size-6" />
+          <Image
+            src="/images/leftarrow.png"
+            alt="left arrow"
+            width={24}
+            height={24}
+          />
         </button>
 
         {sections.map((_, index) => (
           <div
             key={index}
-            className={`w-4 h-4 rounded-full mx-1 ${
-              index === current ? "bg-[#676767]" : "bg-[#D9D9D9]"
-            }`}
+            className={`w-4 h-4 rounded-full mx-1 ${index === current ? "bg-[#676767]" : "bg-[#D9D9D9]"
+              }`}
           ></div>
         ))}
 
@@ -104,7 +113,12 @@ export function OurWorldMobileCarousel() {
           onClick={() => carouselRef.current?.next()}
           className="bg-white p-2 rounded-full shadow cursor-pointer hover:bg-gray-100 shadow-[0_4px_12px_rgba(0,0,0,0.15)]"
         >
-          <img src="/images/rightarrow.png" className="size-6" />
+          <Image
+            src="/images/rightarrow.png"
+            alt="right arrow"
+            width={24}
+            height={24}
+          />
         </button>
       </div>
     </div>
