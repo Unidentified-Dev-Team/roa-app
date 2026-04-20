@@ -11,7 +11,7 @@ export default function ConstructionPage() {
   return (
     <>
       <SectionHeader
-        imageUrl="/images/healthanddrink.jpg"
+        imageUrl="/images/SEO/6.jpg"
         title={t("title")}
         description={t("header_description")}
         imageStyle="object-[0%_50%]"
@@ -25,13 +25,17 @@ export default function ConstructionPage() {
         <div className="mx-auto my-4 w-full max-w-[640px] border"></div>
 
         <p className="text-center px-4">
-          {t("section_description")}
+          {t("section_description1")}
+          <br />
+          {t("section_description2")}
+          <br />
+          {t("section_description3")}
         </p>
 
         <div className="flex flex-col sm:flex-row gap-5 px-4 sm:px-10 md:px-20 lg:px-70 2xl:px-110 my-6">
           <div className="w-full sm:w-1/2">
             <Image
-              src="/images/works/healthdrink/23.png"
+              src="/images/SEO/23.jpg"
               alt="health drink"
               width={480}
               height={520}
@@ -49,7 +53,7 @@ export default function ConstructionPage() {
             </p>
 
             <Image
-              src="/images/works/healthdrink/24.png"
+              src="/images/SEO/24.jpg"
               alt="health drink"
               width={480}
               height={520}

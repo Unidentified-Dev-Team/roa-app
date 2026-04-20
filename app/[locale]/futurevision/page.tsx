@@ -22,7 +22,7 @@ export default function FutureVisionPage() {
 
       <section className="relative w-full h-[300px] sm:h-[380px] md:h-[480px]">
         <Image
-          src="/images/intothefuture/futurebg.jpg"
+          src="/images/SEO/shutterstock_2629387117_0.jpg"
           alt="future vision"
           fill
           className="object-cover"
@@ -52,7 +52,7 @@ export default function FutureVisionPage() {
           <div className="text-center">
             <div className="relative w-full h-[300px] sm:h-[380px] md:h-[450px]">
               <Image
-                src="/images/intothefuture/3.jpg"
+                src="/images/SEO/3.jpg"
                 alt="future1"
                 fill
                 className="object-cover rounded-lg"
@@ -68,7 +68,7 @@ export default function FutureVisionPage() {
           <div className="text-center">
             <div className="relative w-full h-[300px] sm:h-[380px] md:h-[450px]">
               <Image
-                src="/images/intothefuture/2.jpg"
+                src="/images/SEO/2.jpg"
                 alt="future2"
                 fill
                 className="object-cover rounded-lg"
@@ -84,7 +84,7 @@ export default function FutureVisionPage() {
           <div className="text-center">
             <div className="relative w-full h-[300px] sm:h-[380px] md:h-[450px]">
               <Image
-                src="/images/intothefuture/1.jpg"
+                src="/images/SEO/1.jpg"
                 alt="future3"
                 fill
                 className="object-cover rounded-lg"

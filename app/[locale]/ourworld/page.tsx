@@ -13,27 +13,27 @@ export default function OurWorldPage() {
   const sections = [
     {
       key: "consultant",
-      imagePath: "/images/consultant.png",
+      imagePath: "/images/SEO/9.png",
       path: "/ourworld/consultant",
     },
     {
       key: "innovation",
-      imagePath: "/images/innovation.png",
+      imagePath: "/images/SEO/10.png",
       path: "/ourworld/innovation",
     },
     {
       key: "construction",
-      imagePath: "/images/construction.png",
+      imagePath: "/images/SEO/11.jpg",
       path: "/ourworld/construction",
     },
     {
       key: "health",
-      imagePath: "/images/healthanddrink.jpg",
+      imagePath: "/images/SEO/6.jpg",
       path: "/ourworld/healthanddrink",
     },
     {
       key: "organizer",
-      imagePath: "/images/organizer.jpg",
+      imagePath: "/images/SEO/7.jpg",
       path: "/ourworld/organizer",
     },
   ];
@@ -64,9 +64,10 @@ export default function OurWorldPage() {
             <div className="overflow-hidden relative cursor-pointer group h-full w-full">
               <Image
                 src={imagePath}
+                className="w-full h-full rounded-xl"
                 alt={t(`sections.${key}.title`)}
-                fill
-                className="rounded-xl object-cover"
+                width={700}
+                height={700}
               />
 
               <div className="w-full h-full absolute top-0 left-0 bg-black opacity-20 transition-transform duration-500 group-hover:translate-y-full rounded-xl"></div>

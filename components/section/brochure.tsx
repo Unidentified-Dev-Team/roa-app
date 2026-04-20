@@ -22,7 +22,7 @@ export function BrochureSection() {
       </p>
 
       <Image
-        src="/images/brochure.png"
+        src="/images/SEO/Brouchure.png"
         alt="brochure"
         width={1200}
         height={800}

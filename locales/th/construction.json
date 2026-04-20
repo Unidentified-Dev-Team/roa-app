@@ -1,9 +1,12 @@
 {
   "title": "Construction",
-  "header_description": "Construction and Contractor Group",
-  "section_title": "Construction and Contractor Group",
-  "section_description": "We are committed to developing projects with detailed and precise planning, alongside reliable construction standards at every stage, delivering strong, safe structures that meet community needs and create long-term sustainable value.",
-  "left_text": "Committed to project development with a professional team and delivering high-performance results",
-  "right_text": "Combining engineering and design expertise to build precise structures that meet every requirement",
-  "button": "View Our Projects"
+  "header_description": "กลุ่มผู้รับเหมาและการก่อสร้าง",
+  "section_title": "กลุ่มผู้รับเหมาและการก่อสร้าง",
+  "section_description1": "เรามุ่งมั่นพัฒนาโครงการด้วยการวางแผนที่ละเอียดและแม่นยำ",
+  "section_description2": "ควบคู่ไปกับมาตรฐานงานก่อสร้างที่เชื่อถือได้ทุกขั้นตอน เพื่อส่งมอบโครงสร้างที่แข็งแรง ปลอดภัย",
+  "section_description3": "และตอบสนองความต้องการของชุมชน พร้อมสร้างประโยชน์อย่างยั่งยืนในระยะยาว",
+  "left_text": "มุ่งมั่นพัฒนาโครงการด้วยทีมงานมืออาชีพและเพื่อส่งมอบผลงานที่มีประสิทธิภาพ",
+  "right_text": "ผสานความเชี่ยวชาญด้านวิศวกรรมและการออกแบบเพื่อสร้างโครงสร้างที่แม่นยำและตอบโจทย์ทุกความต้องการ",
+  "button": "ชมพื้นที่แห่งผลงาน"
 }
+

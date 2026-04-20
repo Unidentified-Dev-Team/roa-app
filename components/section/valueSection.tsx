@@ -10,17 +10,17 @@ export function ValueSection() {
     {
       title: t("items.item1.title"),
       description: t("items.item1.description"),
-      imageUrl: "/images/smalltreeleaf.jpg",
+      imageUrl: "/images/SEO/8.png",
     },
     {
       title: t("items.item2.title"),
       description: t("items.item2.description"),
-      imageUrl: "/images/kidsholdinghands.jpg",
+      imageUrl: "/images/SEO/12.jpg",
     },
     {
       title: t("items.item3.title"),
       description: t("items.item3.description"),
-      imageUrl: "/images/handandtree.jpg",
+      imageUrl: "/images/SEO/13.jpg",
     },
   ];
 

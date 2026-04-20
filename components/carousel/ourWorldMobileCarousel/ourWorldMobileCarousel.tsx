@@ -18,31 +18,31 @@ export function OurWorldMobileCarousel() {
     {
       title: t("sections.construction.title"),
       description: t("sections.construction.description"),
-      imagePath: "/images/construction.png",
+      imagePath: "/images/SEO/11.jpg",
       path: "/ourworld/construction",
     },
     {
       title: t("sections.innovation.title"),
       description: t("sections.innovation.description"),
-      imagePath: "/images/innovation.png",
+      imagePath: "/images/SEO/10.png",
       path: "/ourworld/innovation",
     },
     {
       title: t("sections.consultant.title"),
       description: t("sections.consultant.description"),
-      imagePath: "/images/consultant.png",
+      imagePath: "/images/SEO/9.png",
       path: "/ourworld/consultant",
     },
     {
       title: t("sections.healthanddrink.title"),
       description: t("sections.healthanddrink.description"),
-      imagePath: "/images/healthanddrink.jpg",
+      imagePath: "/images/SEO/6.png",
       path: "/ourworld/healthanddrink",
     },
     {
       title: t("sections.organizer.title"),
       description: t("sections.organizer.description"),
-      imagePath: "/images/organizer.jpg",
+      imagePath: "/images/SEO/7.jpg",
       path: "/ourworld/organizer",
     },
   ];

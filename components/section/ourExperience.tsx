@@ -50,10 +50,10 @@ export function OurExperience() {
       <div className="grid grid-cols-2 md:grid-cols-3 gap-2 md:gap-4 mb-4 md:px-0">
         {imageDatas.map(({ path, option }, index: number) => (
           <div
+            key={index}
             className={`relative w-full size-40 md:size-104 2xl:size-120 mx-auto ${option}`}
           >
             <Image
-              key={index}
               src={path}
               alt="experience"
               fill

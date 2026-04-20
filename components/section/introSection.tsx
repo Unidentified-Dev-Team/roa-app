@@ -9,16 +9,14 @@ interface IntroSectionProps {
 export function IntroSection({ onClick }: IntroSectionProps) {
   const { t } = useTranslation("introSection");
   return (
-    <div className="py-56 flex flex-col justify-center relative">
+    <div className="py-56 flex flex-col justify-center relative w-full h-full">
       {/* background image */}
-      <div className="relative w-full h-full">
         <Image
-          src="/images/introbackgroundimage.jpg"
+          src="/images/SEO/homefix.jpg"
           alt="intro background"
           fill
           className="absolute z-0 object-cover"
         />
-      </div>
 
       {/* shadow */}
       <div className="w-full h-full absolute top-0 left-0 opacity-20 ring-2 bg-[#007BFF]/25 p-6 rounded-lg inset-shadow-md"></div>

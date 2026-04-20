@@ -13,25 +13,25 @@ export default function ImprovementPage() {
   const courses = [
     {
       key: "course1",
-      imageUrl: "/images/courseImages/16.3.jpg",
+      imageUrl: "/images/SEO/shutterstock_2599183011_0.jpg",
       customCss: "bg-[#FFAC9A]",
       link: "/improvement/accountandfinancecourse",
     },
     {
       key: "course2",
-      imageUrl: "/images/courseImages/16.1.jpg",
+      imageUrl: "/images/SEO/top-view-multiracial-analyst-team-use-bi-dashboard-data-analysis-concord.jpg",
       customCss: "bg-[#A8FFB2]",
       link: "/improvement/beginnercourse",
     },
     {
       key: "course3",
-      imageUrl: "/images/courseImages/16.4.jpg",
+      imageUrl: "/images/SEO/financial-documents-with-magnifying-glass-them.jpg",
       customCss: "bg-[#FFA9DD]",
       link: "/improvement/financeandbusinesscourse",
     },
     {
       key: "course4",
-      imageUrl: "/images/courseImages/16.2.jpg",
+      imageUrl: "/images/SEO/business-growth-strategy-concept.jpg",
       customCss: "bg-[#73F3FF]",
       link: "/improvement/amaturecourse",
     },

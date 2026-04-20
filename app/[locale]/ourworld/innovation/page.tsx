@@ -11,7 +11,7 @@ export default function InnovationPage() {
   return (
     <>
       <SectionHeader
-        imageUrl="/images/innovation.png"
+        imageUrl="/images/SEO/10.png"
         title={t("title")}
         description={t("header_description")}
         imageStyle="object-[0%_30%]"
@@ -25,13 +25,17 @@ export default function InnovationPage() {
         <div className="mx-auto my-4 w-full max-w-[640px] border"></div>
 
         <p className="text-center px-4">
-          {t("section_description")}
+          {t("section_description1")}
+          <br />
+          {t("section_description2")}
+          <br />
+          {t("section_description3")}
         </p>
 
         <div className="flex flex-col sm:flex-row gap-5 px-4 sm:px-10 md:px-20 lg:px-70 2xl:px-110 my-6">
           <div className="w-full sm:w-1/2">
             <Image
-              src="/images/works/innovation/14.jpg"
+              src="/images/SEO/14.jpg"
               alt="innovation work"
               width={480}
               height={520}
@@ -49,7 +53,7 @@ export default function InnovationPage() {
             </p>
 
             <Image
-              src="/images/works/innovation/15.jpg"
+              src="/images/SEO/15.jpg"
               alt="innovation work"
               width={480}
               height={520}
