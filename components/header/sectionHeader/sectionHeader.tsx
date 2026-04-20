@@ -13,10 +13,6 @@ export function SectionHeader({
       <div className="absolute inset-0 bg-black/25 z-10"></div>
 
       {/* Background Image */}
-      {/* <img
-        src={imageUrl}
-        className={`w-full min-h-full object-cover ${imageStyle || ""}`}
-      /> */}
 
       <Image
         src={imageUrl}

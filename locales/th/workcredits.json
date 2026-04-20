@@ -1,0 +1,14 @@
+{
+  "title": "พื้นที่แห่งผลงาน",
+  "description": "ผลงานจากแรงมุ่งมั่นที่เราตั้งใจทำมาโดยตลอดการเดินทาง จะถูกบันทึกเป็นความทรงจำและเป็นหนึ่งเดียวกันกับเรา",
+  "category_label": "แสดงตามหมวดหมู่",
+  "total": "ทั้งหมด ({{count}}) รูปภาพ",
+
+  "categories": {
+    "consultant": "Consultant",
+    "health": "Health Drink",
+    "organizer": "Organizer",
+    "construction": "Construction",
+    "innovation": "Innovation Check up"
+  }
+}

@@ -96,9 +96,9 @@ export default function PaymentDetail({ paymentList }: props) {
             </a>
           )}
         </div>
-        <p className="text-center">การชำระเงินที่ปลอดภัย</p>
+        <p className="text-center mt-3">การชำระเงินที่ปลอดภัย</p>
         {/* Accepted payment methods */}
-        <div className="flex justify-center items-center gap-4">
+        <div className="flex flex-col  justify-center items-center gap-4">
           <div className="flex flex-wrap justify-between items-center py-2 gap-2">
             {paymentImages.map((imageSrc, index) => (
               <Image

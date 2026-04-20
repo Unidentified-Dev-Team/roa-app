@@ -1,0 +1,143 @@
+"use client";
+
+import { SectionHeader } from "@/components/header/sectionHeader/sectionHeader";
+import { ImprovementPaymentsList } from "@/components/ImprovementPaymentsList";
+import Link from "next/link";
+import Image from "next/image";
+import { BuyCourseButton } from "@/components/BuyCourseButton";
+import { useTranslation } from "react-i18next";
+
+export default function ConstructionPage() {
+  const { t } = useTranslation("beginnercourse");
+  const learnItems = t("learn_items", { returnObjects: true }) as string[];
+  const itemsArray = Array.isArray(learnItems) ? learnItems : [];
+
+  return (
+    <>
+      <SectionHeader
+        imageUrl="/images/courseImages/16.1.jpg"
+        title={t("title")}
+        imageStyle={"object-[0%_70%]"}
+      />
+
+      <div className="bg-linear-to-b from-white to-white via-[#007BFF]/15">
+        <div className="mx-4 md:mx-10 lg:mx-20 xl:mx-40 my-10 bg-white rounded-lg shadow-md py-6">
+          <div className="px-4 md:px-10 lg:px-20 mb-6">
+            <p className="text-lg md:text-xl font-bold mb-4">
+              {t("about_title")}
+            </p>
+            <p className="text-sm md:text-base">
+              {t("about_description")}
+            </p>
+          </div>
+
+          <div className="border mx-4 md:mx-10 my-6"></div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-10 px-4 md:px-10 lg:px-20">
+            <div className="md:border-r md:pr-6">
+              <div className="flex items-center gap-4 mb-6">
+                <div className="rounded-full border-2 p-2">
+                  <Image
+                    src="/images/bulbandbook.png"
+                    alt="bulb and book"
+                    width={48}
+                    height={48}
+                  />
+                </div>
+                <p className="font-bold text-xl">{t("learn_title")}</p>
+              </div>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm md:text-base">
+                {itemsArray.map((item, index) => (
+                  <p key={index}>{item}</p>
+                ))}
+              </div>
+            </div>
+
+            <div>
+              <div className="flex gap-4 pl-3 lg:pl-14 xl:pl-20 my-10">
+                <div className="rounded-full border-2 p-2">
+                  <Image
+                    src="/images/money.png"
+                    alt="money icon"
+                    width={48}
+                    height={48}
+                  />
+                </div>
+                <p className="font-bold text-xl">
+                  {t("price_title")}
+                  <br />
+                  <span className="font-normal text-sm md:text-base">
+                    {t("price_value")}
+                  </span>
+                </p>
+              </div>
+
+              <div className="flex gap-4 pl-3 lg:pl-14 xl:pl-20 my-10">
+                <div className="rounded-full border-2 p-2">
+                  <Image
+                    src="/images/chronometer.png"
+                    alt="chronometer icon"
+                    width={48}
+                    height={48}
+                  />
+                </div>
+                <p className="font-bold text-xl">
+                  {t("duration_title")}
+                  <br />
+                  <span className="font-normal text-sm md:text-base">
+                    {t("duration_value")}
+                  </span>
+                </p>
+              </div>
+
+              <div className="border mx-10"></div>
+
+              <BuyCourseButton price={4815} />
+
+              <div>
+                <p className="text-center font-bold text-xl my-2">
+                  {t("contact_text")}
+                </p>
+
+                <div className="flex gap-2 items-center justify-center">
+                  <a
+                    className="bg-[#1877F2] flex items-center justify-center rounded-full border border-white w-50 py-2"
+                    href="https://www.facebook.com/derek.cough"
+                    target="_blank"
+                  >
+                    <Image
+                      src="/images/facebook.png"
+                      alt="facebook icon"
+                      width={36}
+                      height={36}
+                      className="size-9 mr-5 -translate-y-1"
+                    />
+                    <p className="text-white text-lg -translate-x-2">
+                      {t("facebook_name")}
+                    </p>
+                  </a>
+
+                  <div className="inline-block h-9 w-px bg-black"></div>
+
+                  <Link
+                    className=" flex items-center justify-center rounded-full w-40 py-2 text-lg border border-[#007BFF]"
+                    href={"/improvement"}
+                  >
+                    {t("view_courses")}
+                  </Link>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div className="border mx-4 md:mx-10 my-6"></div>
+
+          <div className="px-4 md:px-10 lg:px-20">
+            <ImprovementPaymentsList />
+          </div>
+        </div>
+      </div>
+    </>
+  );
+}

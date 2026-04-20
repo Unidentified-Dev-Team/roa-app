@@ -1,0 +1,14 @@
+{
+  "title": "Our Works",
+  "description": "Our work reflects dedication and commitment throughout our journey, becoming lasting memories and part of who we are.",
+  "category_label": "Filtered by category",
+  "total": "Total ({{count}}) images",
+
+  "categories": {
+    "consultant": "Consultant",
+    "health": "Health Drink",
+    "organizer": "Organizer",
+    "construction": "Construction",
+    "innovation": "Innovation Check up"
+  }
+}

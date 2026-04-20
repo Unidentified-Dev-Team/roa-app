@@ -41,8 +41,11 @@ export function InfoFooter() {
       <div className="flex flex-col md:flex-row px-4 lg:px-20 xl:px-50 justify-between md:py-4">
         {/* name and logo */}
         <div className="lg:flex gap-3 items-center py-2">
-          <img
-            src={"/images/websitelogo.png"}
+          <Image
+            src="/images/websitelogo.png"
+            alt="website logo"
+            width={100}
+            height={100}
             className="w-25 mx-auto lg:mx-0"
           />
           <div>
@@ -61,7 +64,13 @@ export function InfoFooter() {
             className="border border-[#007BFF] p-2 rounded-full cursor-pointer"
             onClick={scrollToTop}
           >
-            <img src={"/images/up.png"} className="size-4 -translate-y-0.25 " />
+            <Image
+              src="/images/up.png"
+              alt="up arrow"
+              width={16}
+              height={16}
+              className="-translate-y-0.25"
+            />
           </button>
           <p>กลับไปด้านบน</p>
         </div>
@@ -72,8 +81,19 @@ export function InfoFooter() {
         {/* follow us */}
         <div className="flex justify-center align-middle gap-2 items-center">
           <p className="hidden md:block font-semibold">ติดตามเรา</p>
-          <img src={"/images/line.png"} className="size-10" />
-          <img src={"/images/facebook.png"} className="size-10" />
+          <Image
+            src="/images/line.png"
+            alt="line icon"
+            width={40}
+            height={40}
+          />
+
+          <Image
+            src="/images/facebook.png"
+            alt="facebook icon"
+            width={40}
+            height={40}
+          />
         </div>
       </div>
 

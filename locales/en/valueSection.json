@@ -1,0 +1,18 @@
+{
+  "title": "Value for Society",
+  "description": "We apply our expertise in technology and innovation to create meaningful outcomes for people and the environment. Our goal is not only to build strong structures, but also to create lasting value in society, because we believe technology is meaningful only when it improves people's lives.",
+  "items": {
+    "item1": {
+      "title": "Environmental Responsibility",
+      "description": "We are committed to reducing environmental impact at every stage of our operations."
+    },
+    "item2": {
+      "title": "Social Responsibility",
+      "description": "We believe in growing together with society by sharing opportunities and returning value to the community."
+    },
+    "item3": {
+      "title": "Environmental Sustainability",
+      "description": "To help create a cleaner and more sustainable world for future generations."
+    }
+  }
+}

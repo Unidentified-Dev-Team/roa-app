@@ -1,3 +1,4 @@
+import Image from "next/image";
 export function CustomersFooter() {
   const imagePath = [
     {
@@ -92,7 +93,14 @@ export function CustomersFooter() {
       <div className="overflow-clip">
         <div className="flex py-4  gap-20 marquee-track max-w-max items-center">
           {imagePath.concat(imagePath).map(({ path }, index: number) => (
-            <img key={index} src={path} className={`h-22 object-contain`} />
+            <Image
+              key={index}
+              src={path}
+              alt="image"
+              width={88}
+              height={88}
+              className="h-22 object-contain"
+            />
           ))}
         </div>
       </div>

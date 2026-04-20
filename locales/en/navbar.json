@@ -1,0 +1,13 @@
+{
+  "menu_label": "Menu",
+  "company_name_th": "Roawattanathewa Co., Ltd.",
+  "company_name_en": "ROAWATTHANATHEWA CO., LTD",
+  "menu": {
+    "ourworld": "Our World",
+    "futurevision": "Future Vision",
+    "workcredits": "Our Works",
+    "improvement": "Need to Improve Your Potential?",
+    "contact": "About Us",
+    "payment": "Payment"
+  }
+}

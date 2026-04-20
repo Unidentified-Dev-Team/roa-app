@@ -1,0 +1,24 @@
+{
+  "sections": {
+    "construction": {
+      "title": "Construction",
+      "description": "Construction and contractor sector"
+    },
+    "innovation": {
+      "title": "Innovation Check up",
+      "description": "Technology and innovation sector"
+    },
+    "consultant": {
+      "title": "Consultant",
+      "description": "Business consulting services"
+    },
+    "healthanddrink": {
+      "title": "Health and Drink",
+      "description": "Health and beverage business"
+    },
+    "organizer": {
+      "title": "Organizer",
+      "description": "Event and exhibition business"
+    }
+  }
+}
