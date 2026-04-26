@@ -2,9 +2,19 @@
 
 import { useTranslation } from "react-i18next";
 import Image from "next/image";
+import { useEffect, useState } from "react";
 
 export function ValueSection() {
   const { t } = useTranslation("valueSection");
+
+  // ✅ fix hydration mismatch
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
+  if (!mounted) return null;
 
   const valueItems = [
     {
@@ -26,7 +36,7 @@ export function ValueSection() {
 
   return (
     <div className="min-w-full py-18 px-4 lg:px-20 xl:px-50">
-      {/* header with line */}
+      {/* header */}
       <div className="flex justify-center items-center mb-4 px-8">
         <div className="w-[40px] md:w-[60px] border-t-2 border-black/50"></div>
 
@@ -37,14 +47,14 @@ export function ValueSection() {
         <div className="w-[40px] md:w-[60px] border-t-2 border-black/50"></div>
       </div>
 
-      {/* descriptions */}
-      <p className="text-center px-6 md:px-20 lg:60 mb-6 text-lg">
+      {/* description */}
+      <p className="text-center px-6 md:px-20 lg:px-60 mb-6 text-lg">
         {t("description")}
       </p>
 
-      {/* details */}
+      {/* items */}
       <div className="flex flex-col md:flex-row items-start justify-between gap-8">
-        {valueItems.map((item, index: number) => (
+        {valueItems.map((item, index) => (
           <div
             key={index}
             className="w-full md:w-1/3 flex flex-col items-center"
@@ -57,7 +67,11 @@ export function ValueSection() {
                 className="object-cover rounded-b-2xl rounded-tr-4xl"
               />
             </div>
-            <p className="text-center text-xl font-semibold">{item.title}</p>
+
+            <p className="text-center text-xl font-semibold">
+              {item.title}
+            </p>
+
             <p className="text-center px-6 md:px-4 lg:px-8 max-w-[320px] md:max-w-[360px] mx-auto">
               {item.description}
             </p>

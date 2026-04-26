@@ -34,6 +34,12 @@ const englishKeyword: string[] = [
   "ERP",
   "enterprise resource planning",
   "website development",
+  "Roa",
+  "ROA",
+  "ROa",
+  "rOA",
+  "Roa.com",
+  "roa.co.th",
 ];
 const thaiKeyword: string[] = [
   "ที่ปรึกษาด้านบัญชี",
@@ -154,6 +160,12 @@ const thaiKeyword: string[] = [
   "ภาษีบุคคลธรรมดา",
   "VAT บุคคลธรรมดา",
   "ยื่นภาษีบุคคลธรรมดา",
+  "บ.โรจน์",
+  "บ.โรจ",
+  "บริษัทโรจน์",
+  "บริษัทโรจ",
+  "บริษัท ROA",
+  "บริษัท roa",
 ];
 
 export const metadata: Metadata = {

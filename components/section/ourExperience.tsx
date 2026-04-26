@@ -4,12 +4,22 @@ import Link from "next/link";
 import { useTranslation } from "react-i18next";
 import { useParams } from "next/navigation";
 import Image from "next/image";
+import { useEffect, useState } from "react";
 
 export function OurExperience() {
   const { t } = useTranslation("ourExperience");
 
   const params = useParams();
   const locale = (params?.locale as string) || "th";
+
+  // ✅ fix hydration mismatch
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
+  if (!mounted) return null;
 
   const imageDatas = [
     { path: "/images/works/innovation/2.png", option: "rounded-tl-4xl" },
@@ -48,7 +58,7 @@ export function OurExperience() {
 
       {/* images */}
       <div className="grid grid-cols-2 md:grid-cols-3 gap-2 md:gap-4 mb-4 md:px-0">
-        {imageDatas.map(({ path, option }, index: number) => (
+        {imageDatas.map(({ path, option }, index) => (
           <div
             key={index}
             className={`relative w-full size-40 md:size-104 2xl:size-120 mx-auto ${option}`}
