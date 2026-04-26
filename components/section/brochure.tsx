@@ -2,8 +2,19 @@
 
 import { useTranslation } from "react-i18next";
 import Image from "next/image";
+import { useEffect, useState } from "react";
+
 export function BrochureSection() {
   const { t } = useTranslation("brochureSection");
+
+  // ✅ fix hydration mismatch
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
+  if (!mounted) return null;
 
   return (
     <section className="brochure-section mt-16 px-4 lg:px-20 xl:px-50">

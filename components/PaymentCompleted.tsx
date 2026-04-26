@@ -44,7 +44,7 @@ export default function PaymentCompleted() {
                 {/* Optional small link */}
                 <div className="mt-3">
                     <Link
-                        href="/contact"
+                        href="/contact/contact"
                         className="text-xs text-blue-500 hover:underline"
                     >
                         ติดต่อสอบถามเพิ่มเติม
