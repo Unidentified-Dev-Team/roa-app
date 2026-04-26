@@ -5,6 +5,7 @@ import { OurWorldSectionCard } from "@/components/card/ourWorldSectionCard/ourWo
 import { useRouter } from "next/navigation";
 import "react-multi-carousel/lib/styles.css";
 import Image from "next/image";
+import { useParams } from "next/navigation";
 
 export function OurWorldCarousel() {
   const sections = [
@@ -43,6 +44,8 @@ export function OurWorldCarousel() {
   const router = useRouter();
   const [current, setCurrent] = useState(0);
   const carouselRef = useRef<any>(null);
+  const params = useParams();
+  const locale = (params?.locale as string) || "th";
 
   return (
     <div className="h-full relative">
@@ -73,7 +76,7 @@ export function OurWorldCarousel() {
         }
       >
         {sections.map((item, index) => (
-          <div key={index} onClick={() => router.push(item.path)}>
+          <div key={index} onClick={() => router.push(`/${locale}${item.path}`)}>
             <OurWorldSectionCard
               title={item.title}
               description={item.description}

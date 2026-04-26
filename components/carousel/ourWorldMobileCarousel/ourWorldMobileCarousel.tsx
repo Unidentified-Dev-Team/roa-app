@@ -7,12 +7,15 @@ import Carousel from "react-multi-carousel";
 import "react-multi-carousel/lib/styles.css";
 import { useTranslation } from "react-i18next";
 import Image from "next/image";
+import { useParams } from "next/navigation";
 
 export function OurWorldMobileCarousel() {
   const router = useRouter();
   const { t } = useTranslation("ourWorldCarousel");
-  const [current, setCurrent] = useState(0);
   const carouselRef = useRef<any>(null);
+  const params = useParams();
+  const locale = (params?.locale as string) || "th";
+  const [current, setCurrent] = useState(0);
 
   const sections = [
     {
@@ -70,7 +73,7 @@ export function OurWorldMobileCarousel() {
         }
       >
         {sections.map((item, index) => (
-          <div key={index} onClick={() => router.push(item.path)}>
+          <div key={index} onClick={() => router.push(`/${locale}${item.path}`)}>
             <OurWorldSectionCard
               title={item.title}
               description={item.description}
