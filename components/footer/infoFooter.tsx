@@ -36,8 +36,11 @@ export function InfoFooter() {
             />
           ))}
         </div>
+        {/* horizontal line for mobile*/}
+        <div className="block md:hidden my-2 md:my-0 border-3 mx-4 lg:px-20"></div>
       </div>
       {/* company infos */}
+
       <div className="flex flex-col md:flex-row px-4 lg:px-20 xl:px-50 justify-between md:py-4">
         {/* name and logo */}
         <div className="lg:flex gap-3 items-center py-2">

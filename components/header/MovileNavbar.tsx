@@ -50,7 +50,7 @@ export default function MovileNavbar() {
   };
 
   return (
-    <div className="relative lg:hidden bg-white shadown-xl py-4 px-4 flex justify-between">
+    <div className="relative lg:hidden bg-white shadow-2xl py-4 px-4 flex justify-between">
       <Link href={`/${currentLocale}` as `/${string}`}>
         <Image
           src="/images/websitelogo.png"
