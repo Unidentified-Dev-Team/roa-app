@@ -39,7 +39,7 @@ export function OurWorldMobileCarousel() {
     {
       title: t("sections.healthanddrink.title"),
       description: t("sections.healthanddrink.description"),
-      imagePath: "/images/SEO/6.png",
+      imagePath: "/images/SEO/6.jpg",
       path: "/ourworld/healthanddrink",
     },
     {
@@ -73,7 +73,10 @@ export function OurWorldMobileCarousel() {
         }
       >
         {sections.map((item, index) => (
-          <div key={index} onClick={() => router.push(`/${locale}${item.path}`)}>
+          <div
+            key={index}
+            onClick={() => router.push(`/${locale}${item.path}`)}
+          >
             <OurWorldSectionCard
               title={item.title}
               description={item.description}
@@ -107,8 +110,9 @@ export function OurWorldMobileCarousel() {
         {sections.map((_, index) => (
           <div
             key={index}
-            className={`w-4 h-4 rounded-full mx-1 ${index === current ? "bg-[#676767]" : "bg-[#D9D9D9]"
-              }`}
+            className={`w-4 h-4 rounded-full mx-1 ${
+              index === current ? "bg-[#676767]" : "bg-[#D9D9D9]"
+            }`}
           ></div>
         ))}
 
