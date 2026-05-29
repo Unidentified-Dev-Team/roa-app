@@ -3,6 +3,7 @@ import Image from "next/image";
 import CloseIcon from "@mui/icons-material/Close";
 import { useRef, useState } from "react";
 import Link from "next/link";
+import { useParams } from "next/navigation";
 
 interface props {
   showModal: boolean;
@@ -11,6 +12,7 @@ interface props {
 export function WelcomeModal({ showModal }: props) {
   const [isVisible, setIsVisible] = useState<boolean>(true);
   const inputRef = useRef<HTMLInputElement>(null);
+  const params = useParams<{ locale: string }>();
 
   function handleClose() {
     if (inputRef.current?.checked) {
@@ -32,7 +34,10 @@ export function WelcomeModal({ showModal }: props) {
           >
             <CloseIcon className="" />
           </div>
-          <Link href={"/payment"} onClick={() => setIsVisible(false)}>
+          <Link
+            href={`/${params.locale}/payment`}
+            onClick={() => setIsVisible(false)}
+          >
             <Image
               src={"/images/popupimage.png"}
               width={700}
