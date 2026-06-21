@@ -59,11 +59,6 @@ const PHOTO_DATA: Record<string, Photo[]> = {
       alt: "Consultant 9",
     },
     {
-      id: 10,
-      src: "/images/works/workCredits/consultant/consultant10.jpg",
-      alt: "Consultant 10",
-    },
-    {
       id: 11,
       src: "/images/works/workCredits/consultant/consultant11.jpg",
       alt: "Consultant 11",
@@ -554,9 +549,7 @@ export default function WorkCreditsPage() {
       {/* TITLE */}
       <div className="flex justify-center items-center mb-4 mt-18">
         <div className="w-[40px] border-t-2 border-black/50"></div>
-        <h1 className="text-center mx-3 text-3xl font-bold">
-          {t("title")}
-        </h1>
+        <h1 className="text-center mx-3 text-3xl font-bold">{t("title")}</h1>
         <div className="w-[40px] border-t-2 border-black/50"></div>
       </div>
 
@@ -598,9 +591,7 @@ export default function WorkCreditsPage() {
             {t(`categories.${category}`)}
           </h3>
 
-          <p className="text-xs text-gray-500">
-            {t("category_label")}
-          </p>
+          <p className="text-xs text-gray-500">{t("category_label")}</p>
         </div>
         <div className="text-sm text-gray-600 ">
           {t("total", { count: photoData?.length || 0 })}
