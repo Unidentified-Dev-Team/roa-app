@@ -38,7 +38,7 @@ export default function ConstructionPage() {
               <div className="flex items-center gap-4 mb-6">
                 <div className="rounded-full border-2 p-2">
                   <Image
-                    src="/images/SEO/shutterstock_2599183011_0.jpg"
+                    src="/images/bulbandbook.png"
                     alt="bulb and book"
                     width={48}
                     height={48}
