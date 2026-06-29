@@ -26,6 +26,7 @@ import enOurExperience from "@/locales/en/ourExperience.json";
 import enOurWorldCarousel from "@/locales/en/ourWorldCarousel.json";
 import enNavbar from "@/locales/en/navbar.json";
 import enPaymentCompleted from "@/locales/en/paymentCompleted.json";
+import enBecomeParter from "@/locales/en/becomepartner.json";
 
 // ===== TH =====
 import thCommon from "@/locales/th/common.json";
@@ -53,8 +54,7 @@ import thOurWorldCarousel from "@/locales/th/ourWorldCarousel.json";
 import thNavbar from "@/locales/th/navbar.json";
 import thPaymentCompleted from "@/locales/th/paymentCompleted.json";
 import PaymentCompleted from "./components/PaymentCompleted";
-
-
+import thBecomeParter from "@/locales/th/becomepartner.json";
 
 // ✅ กัน init ซ้ำ
 if (!i18n.isInitialized) {
@@ -85,6 +85,7 @@ if (!i18n.isInitialized) {
         ourWorldCarousel: enOurWorldCarousel,
         navbar: enNavbar,
         paymentCompleted: enPaymentCompleted,
+        becomepartner: enBecomeParter,
       },
       th: {
         common: thCommon,
@@ -111,6 +112,7 @@ if (!i18n.isInitialized) {
         ourWorldCarousel: thOurWorldCarousel,
         navbar: thNavbar,
         paymentCompleted: thPaymentCompleted,
+        becomepartner: thBecomeParter,
       },
     },
 
@@ -134,6 +136,7 @@ if (!i18n.isInitialized) {
       "beginnercourse",
       "accountandfinancecourse",
       "financeandbusinesscourse",
+      "becomepartner",
     ],
 
     defaultNS: "common",

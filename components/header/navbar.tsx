@@ -21,6 +21,7 @@ export function NavBar() {
     { link: "/ourworld", name: t("menu.ourworld") },
     { link: "/futurevision", name: t("menu.futurevision") },
     { link: "/workcredits", name: t("menu.workcredits") },
+    { link: "/becomepartner", name: t("menu.becomepartner") },
     { link: "/improvement", name: t("menu.improvement") },
     { link: "/contact", name: t("menu.contact") },
   ];
