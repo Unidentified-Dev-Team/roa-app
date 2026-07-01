@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
 import ArrowDropDownIcon from "@mui/icons-material/ArrowDropDown";
+import { submitPartnerForm } from "@/app/[locale]/becomepartner/actions";
 
 const PROVINCES = [
   "กรุงเทพมหานคร",
@@ -104,7 +105,10 @@ export function BecomePartnerForm() {
       {/* Divider */}
       <div className="w-full h-px bg-gray-300 my-6"></div>
 
-      <form className="flex flex-col gap-5 text-gray-700">
+      <form
+        className="flex flex-col gap-5 text-gray-700"
+        action={submitPartnerForm}
+      >
         {/* Position Selector */}
         <div className="flex flex-col gap-2">
           <label className="font-semibold text-lg">
@@ -120,9 +124,9 @@ export function BecomePartnerForm() {
               <option value="" disabled hidden>
                 เลือกตำแหน่งของคุณที่สนใจ
               </option>
-              <option value="auditor">ผู้สอบบัญชี</option>
-              <option value="bookkeeper">ผู้ทำบัญชี</option>
-              <option value="vendor">ผู้จำหน่าย</option>
+              <option value="ผู้สอบบัญชี">ผู้สอบบัญชี</option>
+              <option value="ผู้ทำบัญชี">ผู้ทำบัญชี</option>
+              <option value="ผู้จำหน่าย">ผู้จำหน่าย</option>
             </select>
             <ArrowDropDownIcon
               fontSize="large"
@@ -202,19 +206,19 @@ export function BecomePartnerForm() {
         </div>
 
         {/* Submit Button */}
-        {/* <button
+        <button
           type="submit"
           className="border-2 border-white bg-[#007BFF] text-white rounded-full h-12 px-8 mx-auto mt-4 cursor-pointer font-bold transition-all shadow-md hover:shadow-lg active:scale-95"
         >
           ส่งข้อมูล
-        </button> */}
-        <button
+        </button>
+        {/* <button
           type="submit"
           disabled
           className="border-2 border-white bg-gray-300 text-white rounded-full h-12 px-8 mx-auto mt-4 cursor-not-allowed font-bold shadow-md"
         >
           กำลังปรับปรุง
-        </button>
+        </button> */}
       </form>
     </div>
   );
