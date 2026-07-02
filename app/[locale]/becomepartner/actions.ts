@@ -58,7 +58,7 @@ export async function submitPartnerForm(data: FormData) {
   await transporter.verify();
   await transporter.sendMail({
     from: '"ROA" <noreply@roa.co.th>',
-    to: "icettt123497@gmail.com",
+    to: "kitjapong123@gmail.com",
     subject: "Partner Application Received",
     html: html,
   });
