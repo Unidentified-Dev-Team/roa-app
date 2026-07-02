@@ -2,13 +2,21 @@
 import nodemailer from "nodemailer";
 import { format } from "date-fns";
 
-export async function submitPartnerForm(data: FormData) {
+export type SubmitPartnerFormState = {
+  success: boolean;
+  submittedAt?: number;
+};
+
+export async function submitPartnerForm(
+  _prevState: SubmitPartnerFormState,
+  data: FormData
+): Promise<SubmitPartnerFormState> {
   const name = data.get("name");
   const email = data.get("email");
   const phone = data.get("phone");
   const position = data.get("position");
   const province = data.get("province");
-  const html: string = `
+  const html: string = `"
   <h2>New Partner Application Submitted</h2>
 
   <p>
@@ -65,4 +73,9 @@ export async function submitPartnerForm(data: FormData) {
     subject: "Partner Application Received",
     html: html,
   });
+
+  return {
+    success: true,
+    submittedAt: Date.now(),
+  };
 }

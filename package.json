@@ -43,6 +43,11 @@
   "pnpm": {
     "overrides": {
       "baseline-browser-mapping": "latest"
-    }
+    },
+    "ignoredBuiltDependencies": [
+      "core-js",
+      "sharp",
+      "unrs-resolver"
+    ]
   }
 }
