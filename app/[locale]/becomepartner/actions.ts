@@ -47,18 +47,21 @@ export async function submitPartnerForm(data: FormData) {
   </p>
 `;
   const transporter = nodemailer.createTransport({
-    host: "thsv71.hostatom.com",
-    port: 587,
-    secure: false,
+    host: "rom-medical.com",
+    port: 465,
+    secure: true,
     auth: {
       user: process.env.NO_REPLY_EMAIL_ADDRESS,
       pass: process.env.NO_REPLY_EMAIL_PASS,
     },
+    tls: {
+      rejectUnauthorized: false,
+    },
   });
   await transporter.verify();
   await transporter.sendMail({
-    from: '"ROA" <noreply@roa.co.th>',
-    to: "kitjapong123@gmail.com",
+    from: `"ROA Partnership Application" <${process.env.NO_REPLY_EMAIL_ADDRESS}>`,
+    to: process.env.EMAIL_TO_RECEIVE_PARTNER_APPLICATION,
     subject: "Partner Application Received",
     html: html,
   });
