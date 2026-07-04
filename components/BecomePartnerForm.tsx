@@ -1,5 +1,4 @@
 "use client";
-
 import { useActionState, useEffect, useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { useParams } from "next/navigation";
@@ -28,12 +27,16 @@ export function BecomePartnerForm() {
   const [showCompletedPopup, setShowCompletedPopup] = useState(false);
   const [formState, formAction, isPending] = useActionState(
     submitPartnerForm,
-    initialPartnerFormState
+    initialPartnerFormState,
   );
   const formRef = useRef<HTMLFormElement>(null);
-
+  const [position, setPosition] = useState("");
   const positions = asStringList(t("positions", { returnObjects: true }));
   const provinces = asStringList(t("provinces", { returnObjects: true }));
+  const isDistributor =
+    position === "ผู้จัดจำหน่าย" ||
+    position === "Distributor" ||
+    (positions.length > 2 && position === positions[2]);
 
   useEffect(() => {
     setMounted(true);
@@ -73,7 +76,8 @@ export function BecomePartnerForm() {
             <select
               className="border border-gray-300 rounded-xl w-full h-12 px-4 pr-10 appearance-none bg-white focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-colors"
               name="position"
-              defaultValue=""
+              value={position}
+              onChange={(e) => setPosition(e.target.value)}
               required
             >
               <option value="" disabled hidden>
@@ -92,47 +96,108 @@ export function BecomePartnerForm() {
           </div>
         </div>
 
-        <div className="flex flex-col gap-2">
-          <label className="font-semibold text-lg">
-            {t("form.nameLabel")}
-            <span className="text-red-500">*</span>
-          </label>
-          <input
-            className="border border-gray-300 rounded-xl w-full h-12 px-4 focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-colors"
-            placeholder={t("form.namePlaceholder")}
-            name="name"
-            type="text"
-            required
-          />
-        </div>
+        {isDistributor ? (
+          <>
+            <div className="flex flex-col gap-2">
+              <label className="font-semibold text-lg">
+                {t("form.companyNameThLabel")}
+                <span className="text-red-500">*</span>
+              </label>
+              <input
+                className="border border-gray-300 rounded-xl w-full h-12 px-4 focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-colors"
+                placeholder={t("form.companyNameThPlaceholder")}
+                name="companyNameTh"
+                type="text"
+                required
+              />
+            </div>
 
-        <div className="flex flex-col gap-2">
-          <label className="font-semibold text-lg">
-            {t("form.phoneLabel")}
-            <span className="text-red-500">*</span>
-          </label>
-          <input
-            className="border border-gray-300 rounded-xl w-full h-12 px-4 focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-colors"
-            placeholder={t("form.phonePlaceholder")}
-            name="phone"
-            type="tel"
-            required
-          />
-        </div>
+            <div className="flex flex-col gap-2">
+              <label className="font-semibold text-lg">
+                {t("form.companyNameEnLabel")}
+                <span className="text-red-500">*</span>
+              </label>
+              <input
+                className="border border-gray-300 rounded-xl w-full h-12 px-4 focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-colors"
+                placeholder={t("form.companyNameEnPlaceholder")}
+                name="companyNameEn"
+                type="text"
+                required
+              />
+            </div>
 
-        <div className="flex flex-col gap-2">
-          <label className="font-semibold text-lg">
-            {t("form.emailLabel")}
-            <span className="text-red-500">*</span>
-          </label>
-          <input
-            className="border border-gray-300 rounded-xl w-full h-12 px-4 focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-colors"
-            placeholder={t("form.emailPlaceholder")}
-            name="email"
-            type="email"
-            required
-          />
-        </div>
+            <div className="flex flex-col gap-2">
+              <label className="font-semibold text-lg">
+                {t("form.contactNameLabel")}
+                <span className="text-red-500">*</span>
+              </label>
+              <input
+                className="border border-gray-300 rounded-xl w-full h-12 px-4 focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-colors"
+                placeholder={t("form.contactNamePlaceholder")}
+                name="contactName"
+                type="text"
+                required
+              />
+            </div>
+
+            <div className="flex flex-col gap-2">
+              <label className="font-semibold text-lg">
+                {t("form.addressLabel")}
+                <span className="text-red-500">*</span>
+              </label>
+              <textarea
+                className="border border-gray-300 rounded-xl w-full h-24 px-4 py-2 focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-colors resize-none"
+                placeholder={t("form.addressPlaceholder")}
+                name="address"
+                required
+              />
+            </div>
+          </>
+        ) : (
+          <>
+            <div className="flex flex-col gap-2">
+              <label className="font-semibold text-lg">
+                {t("form.nameLabel")}
+                <span className="text-red-500">*</span>
+              </label>
+              <input
+                className="border border-gray-300 rounded-xl w-full h-12 px-4 focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-colors"
+                placeholder={t("form.namePlaceholder")}
+                name="name"
+                type="text"
+                required
+              />
+            </div>
+
+            <div className="flex flex-col gap-2">
+              <label className="font-semibold text-lg">
+                {t("form.phoneLabel")}
+                <span className="text-red-500">*</span>
+              </label>
+              <input
+                className="border border-gray-300 rounded-xl w-full h-12 px-4 focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-colors"
+                placeholder={t("form.phonePlaceholder")}
+                name="phone"
+                type="tel"
+                required
+              />
+            </div>
+
+            <div className="flex flex-col gap-2">
+              <label className="font-semibold text-lg">
+                {t("form.emailLabel")}
+                <span className="text-red-500">*</span>
+              </label>
+              <input
+                className="border border-gray-300 rounded-xl w-full h-12 px-4 focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-colors"
+                placeholder={t("form.emailPlaceholder")}
+                name="email"
+                type="email"
+                required
+              />
+            </div>
+          </>
+        )}
 
         <div className="flex flex-col gap-2">
           <label className="font-semibold text-lg">
@@ -161,6 +226,26 @@ export function BecomePartnerForm() {
             />
           </div>
         </div>
+
+        {isDistributor && (
+          <div className="flex flex-col gap-2">
+            <label className="font-semibold text-lg">
+              {t("form.taxIdLabel")}
+              <span className="text-red-500">*</span>
+            </label>
+            <input
+              className="border border-gray-300 rounded-xl w-full h-12 px-4 focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-colors"
+              placeholder={t("form.taxIdPlaceholder")}
+              name="taxId"
+              type="text"
+              pattern="\d{13}"
+              maxLength={13}
+              minLength={13}
+              inputMode="numeric"
+              required
+            />
+          </div>
+        )}
 
         <button
           type="submit"
