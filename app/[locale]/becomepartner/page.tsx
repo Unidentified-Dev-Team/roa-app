@@ -1,4 +1,5 @@
 // app/become-partner/page.tsx
+"use client";
 import { BecomePartner } from "@/components/BecomePartner";
 
 export default function BecomePartnerPage() {
