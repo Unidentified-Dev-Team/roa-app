@@ -7,6 +7,7 @@ import { useParams, usePathname, useRouter } from "next/navigation";
 import { useTranslation } from "react-i18next";
 import ExpandMoreIcon from "@mui/icons-material/ExpandMore";
 import ExpandLessIcon from "@mui/icons-material/ExpandLess";
+import HandshakeIcon from "@mui/icons-material/Handshake";
 
 export function NavBar() {
   const [scrollY, setScrollY] = useState(0);
@@ -21,7 +22,6 @@ export function NavBar() {
     { link: "/ourworld", name: t("menu.ourworld") },
     { link: "/futurevision", name: t("menu.futurevision") },
     { link: "/workcredits", name: t("menu.workcredits") },
-    { link: "/becomepartner", name: t("menu.becomepartner") },
     { link: "/improvement", name: t("menu.improvement") },
     { link: "/contact", name: t("menu.contact") },
   ];
@@ -82,15 +82,16 @@ export function NavBar() {
 
         {/* main nav */}
         <div
-          className={`flex px-20 xl:px-50 h-15 py-2 bg-white shadow-sm relative
+          className={`flex px-20 xl:px-50 h-15 py-2 bg-white shadow-sm relative gap-4
           ${isScrolled ? "justify-between" : "justify-around"}
           `}
         >
           {/* logo */}
-          <div
-            className={`flex items-center ${isScrolled ? "block" : "hidden"}`}
-          >
-            <Link href={`/${locale}`}>
+          <div className="flex-1 flex items-center justify-start">
+            <Link
+              href={`/${locale}`}
+              className={`transition-opacity duration-300 ${isScrolled ? "opacity-100" : "opacity-0 pointer-events-none"}`}
+            >
               <Image
                 src="/images/websitelogo.png"
                 alt="website logo"
@@ -102,79 +103,90 @@ export function NavBar() {
           </div>
 
           {/* navigations */}
-          <div
-            className={`flex gap-5 items-center ${isScrolled ? "" : "relative"}`}
-          >
+          <div className="flex gap-5 items-center justify-center">
             {navLinks.map((link) => (
               <Link
                 href={`/${locale}${link.link}`}
-                className="font-bold transition delay-100 duration-200 ease-in-out hover:scale-110"
+                className="font-bold transition delay-100 duration-200 ease-in-out hover:scale-110 whitespace-nowrap"
                 key={link.name}
               >
                 {link.name}
               </Link>
             ))}
+          </div>
 
-            <div
-              className={`${isScrolled ? "" : "absolute -right-50 2xl:-right-110 flex items-center gap-2"}`}
+          {/* actions */}
+          <div className="flex-1 flex items-center gap-2 justify-end">
+            {/* Become partner */}
+            <Link
+              className={`flex bg-[#007BFF] border border-[#FFFFFF] items-center justify-center rounded-full w-10 p-1 text-lg gap-2 cursor-pointer transition delay-100 duration-200 ease-in-out hover:scale-105 ${isScrolled ? "" : "xl:w-55"}`}
+              href={`/${locale}/becomepartner`}
             >
-              <Link
-                className="flex bg-[#00896E] border border-[#FFFFFF] items-center justify-center rounded-full w-10 2xl:w-40 py-1 text-lg gap-2 cursor-pointer transition delay-100 duration-200 ease-in-out hover:scale-110"
-                href={`/${locale}/payment`}
-              >
-                <div className="rounded-full p-1.5 bg-white">
-                  <Image
-                    src={"/images/paymentmethod.png"}
-                    alt="payment section logo"
-                    width={20}
-                    height={20}
-                    className="object-contain"
-                  />
-                </div>
-                <p className="text-white hidden 2xl:block">
-                  {t("menu.payment")}
-                </p>
-              </Link>
-              {/* language selector */}
-              <div
-                className={`flex items-center gap-2 cursor-pointer relative ${isScrolled ? "hidden" : "block"}`}
-                onClick={() =>
-                  setLanguageTray((prev) => {
-                    console.log(prev);
-                    if (prev == true) {
-                      return false;
-                    } else {
-                      return true;
-                    }
-                  })
-                }
-              >
+              <div className="rounded-full p-1.5 bg-white">
                 <Image
-                  src={"/images/globe.png"}
-                  alt={"language logo"}
-                  width={25}
-                  height={25}
+                  src={"/images/handshake.png"}
+                  alt="payment section logo"
+                  width={20}
+                  height={20}
+                  className="object-contain"
                 />
-                <p>{pathName.includes("/en") ? "ENG" : "TH"}</p>
-                {isLanguageOpen ? <ExpandLessIcon /> : <ExpandMoreIcon />}
+              </div>
+              <p
+                className={`text-white ${isScrolled ? "hidden" : "hidden 2xl:block"}`}
+              >
+                {t("menu.becomepartner")}
+              </p>
+            </Link>
+            {/* Payments */}
+            <Link
+              className={`flex bg-[#00896E] border border-[#FFFFFF] items-center justify-center rounded-full w-10 p-1 text-lg gap-2 cursor-pointer transition delay-100 duration-200 ease-in-out hover:scale-105 ${isScrolled ? "" : "xl:w-40"}`}
+              href={`/${locale}/payment`}
+            >
+              <div className="rounded-full p-1.5 bg-white">
+                <Image
+                  src={"/images/paymentmethod.png"}
+                  alt="payment section logo"
+                  width={20}
+                  height={20}
+                  className="object-contain"
+                />
+              </div>
+              <p
+                className={`text-white ${isScrolled ? "hidden" : "hidden 2xl:block"}`}
+              >
+                {t("menu.payment")}
+              </p>
+            </Link>
+            {/* language selector */}
+            <div
+              className={`flex items-center gap-2 cursor-pointer relative ${isScrolled ? "hidden" : "block"}`}
+              onClick={() => setLanguageTray((prev) => !prev)}
+            >
+              <Image
+                src={"/images/globe.png"}
+                alt={"language logo"}
+                width={25}
+                height={25}
+              />
+              <p>{pathName.includes("/en") ? "ENG" : "TH"}</p>
+              {isLanguageOpen ? <ExpandLessIcon /> : <ExpandMoreIcon />}
 
-                {/* Languages menu */}
-                <div
-                  className={`absolute bg-white right-0 top-8 rounded-md ${isLanguageOpen ? "block" : "hidden"}`}
+              {/* Languages menu */}
+              <div
+                className={`absolute bg-white right-0 top-8 rounded-md ${isLanguageOpen ? "block" : "hidden"}`}
+              >
+                <p
+                  className="text-center px-6 py-1 hover:bg-gray-200 rounded-md"
+                  onClick={() => changeLanguage("th")}
                 >
-                  <p
-                    className="text-center px-6 py-1 hover:bg-gray-200 rounded-md"
-                    onClick={() => changeLanguage("th")}
-                  >
-                    Thai
-                  </p>
-                  <p
-                    className="text-center px-6 py-1 hover:bg-gray-200 rounded-md"
-                    onClick={() => changeLanguage("en")}
-                  >
-                    English
-                  </p>
-                </div>
+                  Thai
+                </p>
+                <p
+                  className="text-center px-6 py-1 hover:bg-gray-200 rounded-md"
+                  onClick={() => changeLanguage("en")}
+                >
+                  English
+                </p>
               </div>
             </div>
           </div>
