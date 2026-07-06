@@ -48,27 +48,18 @@ export function OurExperience() {
   return (
     <div className="min-w-full py-10 flex flex-col bg-gradient-to-b from-white via-[#007BFF]/15 to-white px-4 lg:px-20 xl:px-50">
       {/* headers */}
-      <h1 className="text-center mx-2 text-3xl font-bold">
-        {t("title")}
-      </h1>
+      <h1 className="text-center mx-2 text-3xl font-bold">{t("title")}</h1>
 
-      <p className="text-center mb-4 text-lg">
-        {t("description")}
-      </p>
+      <p className="text-center mb-4 text-lg">{t("description")}</p>
 
       {/* images */}
       <div className="grid grid-cols-2 md:grid-cols-3 gap-2 md:gap-4 mb-4 md:px-0">
         {imageDatas.map(({ path, option }, index) => (
           <div
             key={index}
-            className={`relative w-full size-40 md:size-104 2xl:size-120 mx-auto ${option}`}
+            className={`relative w-full h-40 md:h-60 lg:h-70 xl:h-80 2xl:h-100 mx-auto ${option}`}
           >
-            <Image
-              src={path}
-              alt="experience"
-              fill
-              className="object-cover"
-            />
+            <Image src={path} alt="experience" fill className="object-cover" />
           </div>
         ))}
       </div>

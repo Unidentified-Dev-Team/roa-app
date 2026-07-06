@@ -132,7 +132,7 @@ export function NavBar() {
                 />
               </div>
               <p
-                className={`text-white ${isScrolled ? "hidden" : "hidden 2xl:block"}`}
+                className={`text-white ${isScrolled ? "hidden" : "hidden xl:block"}`}
               >
                 {t("menu.becomepartner")}
               </p>
@@ -152,7 +152,7 @@ export function NavBar() {
                 />
               </div>
               <p
-                className={`text-white ${isScrolled ? "hidden" : "hidden 2xl:block"}`}
+                className={`text-white ${isScrolled ? "hidden" : "hidden xl:block"}`}
               >
                 {t("menu.payment")}
               </p>
