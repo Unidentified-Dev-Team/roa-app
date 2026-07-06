@@ -31,9 +31,9 @@ export default function MovileNavbar() {
     { link: "/ourworld", name: t("menu.ourworld") },
     { link: "/futurevision", name: t("menu.futurevision") },
     { link: "/workcredits", name: t("menu.workcredits") },
-    { link: "/becomepartner", name: t("menu.becomepartner") },
     { link: "/improvement", name: t("menu.improvement") },
     { link: "/contact", name: t("menu.contact") },
+    { link: "/becomepartner", name: t("menu.becomepartner") },
     { link: "/payment", name: t("menu.payment") },
   ];
 
@@ -51,13 +51,14 @@ export default function MovileNavbar() {
   };
 
   return (
-    <div className="relative lg:hidden bg-white shadow-2xl py-4 px-4 flex justify-between">
+    <div className="relative lg:hidden bg-white shadow-2xl py-2 px-4 flex justify-between">
       <Link href={`/${currentLocale}` as `/${string}`}>
         <Image
           src="/images/websitelogo.png"
           alt="website logo"
           width={90}
           height={90}
+          className="my-2"
         />
       </Link>
 

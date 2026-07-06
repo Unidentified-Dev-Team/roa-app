@@ -37,7 +37,7 @@ export function ValueSection() {
   return (
     <div className="min-w-full py-18 px-4 lg:px-20 xl:px-50">
       {/* header */}
-      <div className="flex justify-center items-center mb-4 px-8">
+      <div className="flex justify-center items-center mb-4 px-4">
         <div className="w-[40px] md:w-[60px] border-t-2 border-black/50"></div>
 
         <h1 className="text-center mx-2 text-2xl md:text-3xl font-bold">
@@ -48,7 +48,7 @@ export function ValueSection() {
       </div>
 
       {/* description */}
-      <p className="text-center px-6 md:px-20 lg:px-60 mb-6 text-lg">
+      <p className="text-center px-6 lg:px-60 mb-6 text-lg">
         {t("description")}
       </p>
 
@@ -59,7 +59,7 @@ export function ValueSection() {
             key={index}
             className="w-full md:w-1/3 flex flex-col items-center"
           >
-            <div className="relative w-[200px] h-[300px] md:w-[300px] md:h-[410px] 2xl:w-[500px] 2xl:h-[610px] mx-auto mb-3">
+            <div className="relative w-full h-100 lg:h-110 xl:h-120 2xl:h-140 mx-auto mb-3">
               <Image
                 src={item.imageUrl}
                 alt={item.title}
@@ -68,9 +68,7 @@ export function ValueSection() {
               />
             </div>
 
-            <p className="text-center text-xl font-semibold">
-              {item.title}
-            </p>
+            <p className="text-center text-xl font-semibold">{item.title}</p>
 
             <p className="text-center px-6 md:px-4 lg:px-8 max-w-[320px] md:max-w-[360px] mx-auto">
               {item.description}
