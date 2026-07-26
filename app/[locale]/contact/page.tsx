@@ -3,14 +3,32 @@
 import Image from "next/image";
 import { useTranslation } from "react-i18next";
 
+const images = [
+  { path: "/images/contact/contact1.jpg", option: "rounded-tl-4xl" },
+  {
+    path: "/images/contact/contact2.jpg",
+    option: "rounded-tr-4xl",
+  },
+  {
+    path: "/images/contact/contact3.jpg",
+    option: "rounded-bl-4xl",
+  },
+  {
+    path: "/images/contact/contact4.jpg",
+    option: "rounded-br-4xl",
+  },
+];
+
 function TextWithIcon({
   icon,
   text,
   gradient,
+  link,
 }: {
   icon: string;
   text: string;
   gradient?: string;
+  link?: string;
 }) {
   return (
     <div className="flex flex-col lg:flex-row justify-center lg:justify-start items-center">
@@ -34,7 +52,8 @@ function TextWithIcon({
           alt="icon"
           width={56}
           height={56}
-          className="w-14 mb-2 lg:mr-4"
+          className={`w-14 mb-2 lg:mr-4 ${link ? "cursor-pointer" : ""}`}
+          onClick={link ? () => (window.location.href = link) : undefined}
         />
       )}
       <p>{text}</p>
@@ -47,13 +66,9 @@ export default function ContactPage() {
 
   return (
     <div className="px-4 lg:px-20 xl:px-50 mt-18 bg-gradient-to-b from-white via-[#007BFF]/15 to-white">
-      <h1 className="text-center text-3xl font-bold mb-4">
-        {t("title")}
-      </h1>
+      <h1 className="text-center text-3xl font-bold mb-4">{t("title")}</h1>
 
-      <p className="text-center mb-10 font-semibold">
-        {t("description")}
-      </p>
+      <p className="text-center mb-10 font-semibold">{t("description")}</p>
 
       {/* google maps */}
       <div className="border rounded-3xl overflow-hidden">
@@ -69,13 +84,28 @@ export default function ContactPage() {
 
       <div className="lg:grid grid-cols-2 gap-20 w-full my-10">
         {/* images */}
-        <div className="relative w-full h-full">
+        {/* <div className="relative w-full h-full">
           <Image
             src="/images/mockupcontactimage.png"
             alt="contact mockup"
             fill
             className="object-cover"
           />
+        </div> */}
+        <div className="grid grid-cols-2 md:grid-cols-2 gap-2 md:gap-4 mb-4 md:px-0">
+          {images.map(({ path, option }, index) => (
+            <div
+              key={index}
+              className={`relative w-full h-30 sm:h-40 md:h-40 lg:h-50 xl:h-55 2xl:h-60 mx-auto`}
+            >
+              <Image
+                src={path}
+                alt="experience"
+                fill
+                className={`object-cover ${option}`}
+              />
+            </div>
+          ))}
         </div>
 
         {/* infos */}
@@ -84,12 +114,14 @@ export default function ContactPage() {
             {t("office_title")}
           </h3>
 
-          <p className="text-center xl:text-start">
-            {t("address")}
-          </p>
+          <p className="text-center xl:text-start">{t("address")}</p>
 
           <div className="grid grid-cols-2 md:px-40 lg:px-0 lg:flex lg:flex-col justify-center gap-3 mt-4">
-            <TextWithIcon icon={"/images/facebook.png"} text={t("facebook")} />
+            <TextWithIcon
+              icon={"/images/facebook.png"}
+              text={t("facebook")}
+              link="https://www.facebook.com/profile.php?id=61585627382541"
+            />
             <TextWithIcon icon={"/images/line.png"} text={t("line")} />
             <TextWithIcon
               icon={"/images/unreadmail.svg"}

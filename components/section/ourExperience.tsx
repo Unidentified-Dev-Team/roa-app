@@ -57,9 +57,14 @@ export function OurExperience() {
         {imageDatas.map(({ path, option }, index) => (
           <div
             key={index}
-            className={`relative w-full h-40 md:h-60 lg:h-70 xl:h-80 2xl:h-100 mx-auto ${option}`}
+            className={`relative w-full h-40 md:h-60 lg:h-70 xl:h-80 2xl:h-100 mx-auto`}
           >
-            <Image src={path} alt="experience" fill className="object-cover" />
+            <Image
+              src={path}
+              alt="experience"
+              fill
+              className={`object-cover ${option}`}
+            />
           </div>
         ))}
       </div>

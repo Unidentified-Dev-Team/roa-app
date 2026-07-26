@@ -1,5 +1,6 @@
 "use client";
 import Image from "next/image";
+import Link from "next/link";
 
 const paymentImages: string[] = [
   "/images/paymentlogos/Visa.png",
@@ -91,12 +92,14 @@ export function InfoFooter() {
             height={40}
           />
 
-          <Image
-            src="/images/facebook.png"
-            alt="facebook icon"
-            width={40}
-            height={40}
-          />
+          <Link href={"https://www.facebook.com/profile.php?id=61585627382541"}>
+            <Image
+              src="/images/facebook.png"
+              alt="facebook icon"
+              width={40}
+              height={40}
+            />
+          </Link>
         </div>
       </div>
 
